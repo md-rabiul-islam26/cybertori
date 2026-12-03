@@ -40,7 +40,7 @@ In `alerts.json`, copy this block to the **top** (right after the first `[`), fi
 `c` = which guide to open: social, money, malware, phone, blackmail, breach, job, shop, bully, link, sim, voice, page, romance, pc, child.
 
 ### After ANY change
-In `sw.js`, change `cybertori-v4` to `cybertori-v5` (then v6, v7 …). This makes visitors' phones download the new version.
+In `sw.js`, change `cybertori-v5` to `cybertori-v6` (then v7, v7 …). This makes visitors' phones download the new version.
 
 ## Visitor counting (optional, no cookies)
 1. Create a free account at goatcounter.com (e.g. code `cybertori`).
