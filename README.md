@@ -1,36 +1,47 @@
-# সাইবারতরী — Website
+# সাইবারতরী — Website (PWA)
 
 Free Bangla cyber-emergency help website for Bangladesh.
+Live: https://md-rabiul-islam26.github.io/cybertori/
 
 ## Files
-| File / folder | What it is |
+| File | What it is |
 |---|---|
-| `index.html` | The main website (all tools, guides, alerts, poster) |
-| `guide/*.html` | 16 separate guide pages — these are what Google shows in search results |
-| `fonts/`, `icons/`, `js/` | Bangla font, app icons, QR code library |
-| `manifest.webmanifest`, `sw.js` | Lets visitors "Add to Home screen" and use the site offline |
+| `index.html` | The app: design + code. You normally don't need to edit this. |
+| **`*.json`** | **All the content** — edit these to change text (see below). |
+| `*-protarona.html`, `*-hack.html` … | 16 separate guide pages for Google search |
+| `*.woff2` | Bangla font |
+| `qrcode.js`, `html2canvas.min.js`, `jspdf.umd.min.js` | QR poster and PDF download |
+| `manifest.webmanifest`, `sw.js`, `icon-*.png` | Install on phone + offline use |
 | `sitemap.xml`, `robots.txt` | Help Google find every page |
 
-## Put it online (GitHub Pages, free)
-1. Create a GitHub repository named `cybertori` (Public).
-2. **Add file → Upload files** → drag in *everything inside this folder* (keep the folders) → **Commit changes**.
-3. **Settings → Pages → Branch: `main` / `(root)` → Save.**
-4. After 1–2 minutes the site is live at `https://YOUR-USERNAME.github.io/cybertori/`.
-5. Open `sitemap.xml` and `robots.txt` on GitHub (✏️ pencil) and replace `YOUR-USERNAME` with your real GitHub username. (Or send me the address and I'll regenerate them.)
+## Editing content (JSON files)
+Open the file on GitHub → click ✏️ → edit → **Commit changes**.
+Keep the quotes `"..."` and commas exactly as they are — only change the Bangla text inside the quotes.
 
-## Get found on Google
-1. Go to Google Search Console → add your site address → verify (choose "HTML tag", paste the tag into `index.html` `<head>`).
-2. **Sitemaps** → submit `sitemap.xml`.
+| File | Contains |
+|---|---|
+| `alerts.json` | New scam alerts (newest first) |
+| `categories.json` | The 16 problems: steps, "don't" list, evidence list, helplines |
+| `helplines.json` | All helpline names and numbers |
+| `examples.json` | Sample scam messages |
+| `questions.json` | "এটা কি প্রতারণা?" questions (`w` = how risky a "yes" is) |
+| `articles.json` | শিখুন page articles |
+| `faq.json` | Common questions |
+| `evidence_guides.json` | Screenshot / link / transaction / rights guides |
+| `twofa.json` | Two-step verification guides |
+| `urgent.json` | "কী ঘটছে এখন?" emergency list |
+| `site.json` | Last-checked date, contact email, visitor-counter code |
+
+### Add a new scam alert
+In `alerts.json`, copy this block to the **top** (right after the first `[`), fill it in, and keep the comma after `}`:
+```
+ {"d": "জানুয়ারি ২০২৭", "t": "শিরোনাম", "p": "এক-দুই লাইনের বিবরণ ও করণীয়।", "s": "সূত্রের নাম, তারিখ", "c": "money"},
+```
+`c` = which guide to open: social, money, malware, phone, blackmail, breach, job, shop, bully, link, sim, voice, page, romance, pc, child.
+
+### After ANY change
+In `sw.js`, change `cybertori-v4` to `cybertori-v5` (then v6, v7 …). This makes visitors' phones download the new version.
 
 ## Visitor counting (optional, no cookies)
-1. Create a free account at goatcounter.com (pick a code, e.g. `cybertori`).
-2. In `index.html`, find `const GOATCOUNTER_CODE="";` and put your code inside the quotes.
-3. You will then see visits per page and the "এই গাইড কি কাজে লেগেছে? হ্যাঁ/না" answers as events.
-
-## Monthly updates
-- **New scam alert:** in `index.html`, find `const ALERTS=[` and copy one `{d:..., t:..., p:..., s:..., c:...}` block to the top. Fill in date, title, text, source and the related guide id.
-- **After any change:** in `sw.js`, change `cybertori-v1` to `cybertori-v2` (v3, …) so visitors' phones get the new version.
-- Re-check helpline numbers every 3 months and update `const VERIFIED=` in `index.html`.
-
-## Poster
-Open your live site → menu → **প্রচারের পোস্টার** → the QR code uses your real address automatically → **প্রিন্ট করুন** (A4).
+1. Create a free account at goatcounter.com (e.g. code `cybertori`).
+2. In `site.json`, set `"goatcounter": "cybertori"`.

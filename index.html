@@ -62,10 +62,14 @@ header p{margin:0;font-size:13px;opacity:.8;line-height:1.3}
 h3.sec{font-size:19px;margin:22px 2px 10px;line-height:1.3}
 .cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(min-width:620px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:8px;min-height:132px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;text-align:center;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;min-height:138px;justify-content:center;transition:transform .15s}
+.cat:active{transform:scale(.97)}
+.cat .ico{width:60px;height:60px;border-radius:18px;background:color-mix(in srgb,var(--c,#1d4673) 14%,transparent);color:var(--c,var(--nv))}
+.cat .ico svg{width:32px;height:32px}
+.cats.sm .cat{min-height:118px;padding:12px 8px}.cats.sm .cat .ico{width:50px;height:50px;border-radius:15px}.cats.sm .cat .ico svg{width:26px;height:26px}.cats.sm .cat b{font-size:14.5px}
 .ico{width:44px;height:44px;border-radius:12px;background:var(--navy-soft);color:var(--nv);display:grid;place-items:center;flex:none}
 .ico.r{background:var(--red-soft);color:var(--red)}
-.cat b{font-size:16px;line-height:1.4}
+.cat b{font-size:16px;line-height:1.35}
 .cat .pg{font-size:13px;color:var(--ok);font-weight:600}
 .tools4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;gap:10px;align-items:center;text-align:left;cursor:pointer;min-height:64px;font-weight:600;font-size:15px;line-height:1.35}
@@ -213,7 +217,10 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
 .mlist button{display:flex;width:100%;gap:12px;align-items:center;padding:12px 4px;border:0;border-top:1px solid var(--line);background:none;cursor:pointer;font-weight:600;font-size:16px;min-height:52px}
 .mlist button:first-child{border-top:0}
 .art p{margin:0 0 8px}
-.alert{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line)}.alert:first-child{border-top:0}
+.alert{padding:12px 0;border-top:1px solid var(--line)}.alert:first-child{border-top:0}
+.alert summary{display:flex;gap:10px;align-items:flex-start;cursor:pointer;list-style:none;min-height:44px}.alert summary::-webkit-details-marker{display:none}
+.alert summary b{flex:1}.alert summary::after{content:"▾";color:var(--nv);font-weight:700}.alert[open] summary::after{content:"▴"}
+.alert .ab{padding:6px 0 0}
 .alert .dt{flex:none;font-size:13px;font-weight:700;color:var(--red);background:var(--red-soft);border-radius:8px;padding:2px 8px;height:fit-content;white-space:nowrap}
 .alert b{display:block;line-height:1.4}.alert p{margin:4px 0;font-size:15px}.alert small{color:var(--muted);font-size:13px}
 .helpful{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
@@ -224,7 +231,49 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
 .poster #qr{display:inline-block;padding:10px;background:#fff;border:2px solid #0f2a4a;border-radius:12px}.poster #qr svg,.poster #qr img{display:block;width:200px;height:200px}
 .poster .url{font-size:15px;font-weight:600;word-break:break-all;margin:8px 0}
 .poster .sos{display:inline-block;background:#d6362b;color:#fff;border-radius:10px;padding:6px 16px;font-weight:700;font-size:20px;margin-top:8px}
-@media print{header,nav.bot,footer.site,.noprint,.toast,.sheet{display:none!important}body{background:#fff;padding:0}.wrap{max-width:none;padding:0;zoom:1}.view:not(#v-poster){display:none!important}#v-poster{display:block!important;max-width:none}.poster{border:0;max-width:none;padding:0}}
+@media print{header,nav.bot,footer.site,.noprint,.toast,.sheet,.sosbar{display:none!important}body{background:#fff;padding:0!important}.wrap{max-width:none;padding:0;zoom:1}body:not(.print-letter) .view:not(#v-poster){display:none!important}body:not(.print-letter) #v-poster{display:block!important;max-width:none}.poster{border:0;max-width:none;padding:0}body.print-letter .wrap{display:none!important}body.print-letter #pdfStage{position:static;width:auto;padding:0;font-size:13pt}}
+.calls{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:12px}
+.calls a{display:flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;border-radius:14px;padding:10px 12px;font-weight:700;min-height:54px;line-height:1.25;font-size:15px}
+.calls a small{display:block;font-weight:500;opacity:.9;font-size:13px}
+.calls a svg{width:22px;height:22px}
+.step .h{display:block;font-weight:700;font-size:17px;line-height:1.45}
+.step .more[hidden]{display:none}
+.step .more{display:block;color:var(--muted);font-size:15.5px;margin-top:4px}
+.step .tg{background:none;border:0;color:var(--nv);font-weight:600;font-size:14px;padding:4px 0;cursor:pointer;min-height:32px}
+.nolist{list-style:none;margin:0;padding:0}
+.nolist li{display:flex;gap:10px;align-items:flex-start;padding:7px 0}
+.nolist li::before{content:"✕";flex:none;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center;margin-top:3px}
+.how2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
+.how2 div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 8px}
+.how2 .bub{width:56px;height:56px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;background:var(--navy2);color:#fff;position:relative}
+.how2 .bub svg{width:28px;height:28px}
+.how2 .bub i{position:absolute;top:-4px;right:-4px;width:22px;height:22px;border-radius:50%;background:var(--red);font-style:normal;font-size:13px;font-weight:700;display:grid;place-items:center}
+.how2 b{font-size:15px;line-height:1.35;display:block}
+.qa{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.qa .btn{min-height:44px}
+.sosbar{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));z-index:29;background:#b42318;color:#fff;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:6px max(2vw,6px)}
+.sosbar .lb,.sosbar .first5{display:none}
+.sosbar a,.sosbar button{display:flex;align-items:center;justify-content:center;gap:4px;background:rgba(255,255,255,.15);color:#fff;text-decoration:none;border:0;border-radius:10px;min-height:42px;padding:2px 4px;font:inherit;font-weight:700;font-size:13.5px;line-height:1.2;text-align:center;cursor:pointer}
+.sosbar a svg{width:15px;height:15px;flex:none}
+.sosbar .first5{background:#fff;color:#b42318}
+.sosbar .num{display:none}
+body{padding-bottom:calc(126px + env(safe-area-inset-bottom))}
+@media(min-width:700px){.sosbar{display:flex;justify-content:center;gap:10px}.sosbar .lb,.sosbar .first5,.sosbar .num{display:inline-flex}.sosbar a,.sosbar button{padding:4px 16px;font-size:14.5px}}
+@media(min-width:1100px){.sosbar{bottom:0}body{padding-bottom:56px}footer.site{padding-bottom:76px!important}.toast{bottom:80px}}
+.toast{bottom:140px}
+.wiz .qn{font-size:14px;color:var(--muted);font-weight:600}
+.wiz h4.qq{font-size:21px;line-height:1.45;margin:6px 0 16px}
+.wiz .yn3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.wiz .yn3 button{min-height:64px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:18px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.wiz .yn3 button svg{width:24px;height:24px}
+.wiz .yn3 .y{border-color:var(--red);color:var(--red)}.wiz .yn3 .n{border-color:var(--ok);color:var(--ok)}
+.wiz .yn3 button.sel{color:#fff}.wiz .yn3 .y.sel{background:var(--red)}.wiz .yn3 .n.sel{background:var(--ok)}.wiz .yn3 .u.sel{background:var(--muted);color:#fff;border-color:var(--muted)}
+.res{transition:background .25s}
+.res.idle{background:var(--navy-soft);border:1px solid var(--line)}
+.res .big{font-size:20px;font-weight:700;line-height:1.4;margin:0 0 6px}
+.evd{list-style:none;margin:0;padding:0}.evd li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.evd li::before{content:"";flex:none;width:22px;height:22px;margin-top:4px;border-radius:6px;background:var(--nv) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='6' width='18' height='14' rx='2'/%3E%3Ccircle cx='12' cy='13' r='3.5'/%3E%3Cpath d='M8 6l1.5-2h5L16 6'/%3E%3C/svg%3E") center/15px no-repeat}
+#pdfStage{position:fixed;left:-10000px;top:0;width:794px;background:#fff;color:#111;padding:72px 76px;font:16px/1.9 "Hind Siliguri","Noto Sans Bengali",sans-serif;white-space:pre-wrap}
 @media(prefers-reduced-motion:no-preference){.view.on{animation:in .2s ease}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
 </style>
 </head>
@@ -247,7 +296,7 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
    <div class="hgrid">
     <div>
      <h2>সাইবার বিপদে, সহজ বাংলায় তাৎক্ষণিক সমাধান</h2>
-     <p class="lead">হ্যাক, প্রতারণা বা হুমকির শিকার হলে আতঙ্কিত হবেন না। সমস্যাটি লিখুন বা বেছে নিন — এখনই কী করতে হবে, ধাপে ধাপে দেখিয়ে দেব।</p>
+     <p class="lead">সমস্যা বেছে নিন — এখনই কী করতে হবে, ধাপে ধাপে দেখাব।</p>
      <div class="search">
       <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" autocomplete="off" placeholder="আপনার কী সমস্যা হয়েছে? (যেমন: ফেসবুক হ্যাক, বিকাশ প্রতারণা, অচেনা লিংক...)" aria-label="সমস্যা খুঁজুন">
@@ -271,22 +320,22 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
    <p class="sub">প্রতিটি সমস্যার জন্য রয়েছে জরুরিতার ক্রমে সাজানো করণীয়, ‘কী করবেন না’ সতর্কতা আর সঠিক হেল্পলাইন।</p>
    <div class="cats" id="cats"></div>
    <h3 style="font-size:19px;margin:22px 0 10px">আরও সমস্যা</h3>
-   <div class="list" id="more"></div>
+   <div class="cats sm" id="more"></div>
   </div>
 
   <div class="band2">
    <h3>নতুন প্রতারণা সতর্কতা</h3>
-   <p class="sub">সাম্প্রতিক প্রতারণার ধরন — আগে জেনে রাখুন, পরিবারকে জানান।</p>
+   <p class="sub">চাপ দিয়ে বিস্তারিত দেখুন</p>
    <div class="card" id="alertsHome"></div>
    <button class="btn line" data-nav="alerts">সব সতর্কতা দেখুন</button>
   </div>
 
   <div class="band2">
    <h3>যেভাবে কাজ করে</h3>
-   <div class="how">
-    <div class="card"><div class="n2">১</div><h4>সমস্যা বেছে নিন</h4><p class="muted" style="margin:0">নিজের ভাষায় লিখে খুঁজুন বা তালিকা থেকে বেছে নিন। জরুরি হলে লাল বোতাম চাপুন।</p></div>
-    <div class="card"><div class="n2">২</div><h4>ধাপে ধাপে করুন</h4><p class="muted" style="margin:0">প্রতিটি ধাপ শেষে টিক দিন। কী করবেন না, সেটিও জেনে নিন। চাইলে শুনেও নিতে পারেন।</p></div>
-    <div class="card"><div class="n2">৩</div><h4>প্রমাণসহ অভিযোগ করুন</h4><p class="muted" style="margin:0">স্ক্রিনশট ও লেনদেন নম্বর সংরক্ষণ করুন, তৈরি খসড়া দিয়ে থানা বা সাইবার পুলিশে অভিযোগ দিন।</p></div>
+   <div class="how2">
+    <div><span class="bub"><i>১</i><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><b>সমস্যা বেছে নিন</b></div>
+    <div><span class="bub"><i>২</i><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><b>ধাপে ধাপে টিক দিন</b></div>
+    <div><span class="bub"><i>৩</i><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><b>কল ও অভিযোগ করুন</b></div>
    </div>
   </div>
 
@@ -331,7 +380,7 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
       <li><b>কোনো কোড, পিন বা টাকা দেবেন না</b> — যত চাপই দিক।</li>
       <li><b>স্ক্রিনশট নিন</b>, তারপর নিচ থেকে আপনার পরিস্থিতি বেছে নিন।</li>
     </ol>
-    <div class="row"><a class="btn red" href="tel:999">৯৯৯-এ কল করুন</a></div>
+    <div class="row"><a class="btn red" href="tel:999">৯৯৯-এ কল করুন</a><button class="btn line" id="urgSay" data-say>শুনুন</button></div>
   </div>
   <h3 class="sec">কী ঘটছে এখন?</h3>
   <div class="list" id="urgList"></div>
@@ -343,9 +392,9 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
 <!-- CHECKER -->
 <section class="view" id="v-checker">
   <div class="card"><h4>এটা কি প্রতারণা?</h4><p class="muted" style="margin:0">কোনো কল, মেসেজ, অফার বা লিংক নিয়ে সন্দেহ হলে নিচের প্রশ্নগুলোর উত্তর দিন। উত্তর দিতে দিতেই ফলাফল দেখতে পাবেন।</p></div>
-  <div id="ckRes"></div>
-  <div class="card" id="ckQ"></div>
-  <button class="btn line full" id="ckReset">আবার শুরু করুন</button>
+  <div id="ckRes" aria-live="polite"></div>
+  <div class="card wiz" id="ckQ"></div>
+  <div class="row"><button class="btn line" id="ckBack">← আগের প্রশ্ন</button><button class="btn line" id="ckReset">আবার শুরু করুন</button><button class="btn line" id="ckSay" data-say>শুনুন</button></div>
 </section>
 
 <!-- EXAMPLES -->
@@ -483,6 +532,14 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
   <div><h5>আরও</h5><button data-nav="learn">সচেতনতা ও শিক্ষা</button><button data-nav="examples">প্রতারণার নমুনা</button><button data-nav="alerts">নতুন প্রতারণা সতর্কতা</button><button data-nav="train">প্রশিক্ষণ</button><button data-nav="poster">প্রচারের পোস্টার</button><button data-nav="about">আমাদের সম্পর্কে ও যোগাযোগ</button></div>
  </div><div class="fine">এটি একটি স্বাধীন সচেতনতা উদ্যোগ, কোনো সরকারি সেবা নয়; তথ্যগুলো আইনি পরামর্শ নয়। নির্মাতা: মোঃ রবিউল ইসলাম। <span id="fyr"></span></div></footer>
 
+<div class="sosbar noprint" role="region" aria-label="জরুরি হেল্পলাইন">
+  <span class="lb" style="align-items:center">জরুরি:</span>
+  <a href="tel:999"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>৯৯৯</a>
+  <a href="tel:01320010148"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.6 8 9.8 4.6-1.2 8-4.8 8-9.8V6z"/></svg>সাইবার পুলিশ</a>
+  <a href="tel:16247">বিকাশ<span class="num">&nbsp;১৬২৪৭</span></a>
+  <a href="tel:16167">নগদ<span class="num">&nbsp;১৬১৬৭</span></a>
+  <button class="first5" data-nav="urgent">প্রথম ৫ মিনিট</button>
+</div>
 <nav class="bot">
   <button data-nav="home" class="on"><svg class="i" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>হোম</button>
   <button data-nav="urgent" class="sos"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>জরুরি</button>
@@ -505,7 +562,16 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
 <div class="toast" id="toast"></div>
 
 <script>
-{
+(async()=>{
+const DATA_FILES=["site","helplines","categories","urgent","examples","evidence_guides","twofa","questions","articles","faq","alerts"];
+let D={};
+try{
+  const got=await Promise.all(DATA_FILES.map(f=>fetch(""+f+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(f);return r.json();})));
+  DATA_FILES.forEach((f,i)=>D[f]=got[i]);
+}catch(e){
+  document.querySelector(".wrap").innerHTML='<div class="card" style="margin-top:20px"><h4>তথ্য লোড করা যায়নি</h4><p style="margin:0 0 10px">ইন্টারনেট সংযোগ দেখে পাতাটি আবার খুলুন। জরুরি প্রয়োজনে সরাসরি কল করুন:</p><a class="btn red" href="tel:999">৯৯৯</a></div>';
+  return;
+}
 /* ================= ICONS ================= */
 const ICON={
  social:'<rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18c1.2-2.4 3.2-3.5 5.5-3.5s4.3 1.1 5.5 3.5"/>',
@@ -530,361 +596,76 @@ const CALL='<svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11
 const CHEV='<svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>';
 
 /* ================= HELPLINES ================= */
-const VERIFIED="ডিসেম্বর ২০২৬";
-const HL={
- e999:{n:"জাতীয় জরুরি সেবা",d:"পুলিশ, অ্যাম্বুলেন্স, ফায়ার — ২৪ ঘণ্টা, বিনামূল্যে",t:"999"},
- cid:{n:"সাইবার পুলিশ সেন্টার, সিআইডি",d:"সব ধরনের সাইবার অপরাধের অভিযোগ",t:"01320010148"},
- pcsw:{n:"পুলিশ সাইবার সাপোর্ট ফর উইমেন",d:"নারীদের সাইবার হয়রানি ও ব্ল্যাকমেইলে সহায়তা — নারী কর্মকর্তারা কথা বলেন, পরিচয় গোপন রাখা হয়",t:"01320000888",m:"cybersupport.women@police.gov.bd"},
- gd:{n:"অনলাইন জিডি সহায়তা",d:"পুলিশের ‘অনলাইন জিডি’ অ্যাপে নিবন্ধন বা জিডি করতে সমস্যা হলে — ২৪ ঘণ্টা",t:"01320001428"},
- btrc:{n:"বিটিআরসি অভিযোগ কেন্দ্র",d:"মোবাইল অপারেটর ও সিম সংক্রান্ত অভিযোগ",t:"100"},
- bkash:{n:"বিকাশ হেল্পলাইন",d:"অফিসিয়াল নম্বর — তবে প্রতারকেরা এই নম্বরও নকল করে কল করতে পারে, তাই কোনো কলেই পিন বা কোড দেবেন না",t:"16247"},
- nagad:{n:"নগদ হেল্পলাইন",d:"অফিসিয়াল নম্বর — তবে এই নম্বরও নকল করা যায়; কোনো কলেই পিন বা কোড দেবেন না",t:"16167"},
- rocket:{n:"রকেট হেল্পলাইন",d:"ডাচ-বাংলা ব্যাংকের মোবাইল ব্যাংকিং",t:"16216"},
- bb:{n:"বাংলাদেশ ব্যাংক — গ্রাহক অভিযোগ",d:"ব্যাংক বা মোবাইল ব্যাংকিং সমাধান না দিলে (অফিস সময়ে)",t:"16236",m:"bb.cipc@bb.org.bd"},
- consumer:{n:"জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তর",d:"অনলাইন কেনাকাটায় প্রতারণা — ঘটনার ৩০ দিনের মধ্যে অভিযোগ করুন",t:"16121"},
- h109:{n:"নারী ও শিশু নির্যাতন প্রতিরোধ হেল্পলাইন",d:"২৪ ঘণ্টা, বিনামূল্যে",t:"109"},
- child:{n:"চাইল্ড হেল্পলাইন",d:"শিশুদের সুরক্ষায় — ২৪ ঘণ্টা, বিনামূল্যে",t:"1098"},
- kpr:{n:"কান পেতে রই — মানসিক সহায়তা",d:"মন খারাপ, ভয় বা দুশ্চিন্তায় গোপনে কথা বলুন — প্রতিদিন বিকেল ৩টা থেকে রাত ৩টা",t:"09612119911"},
- h333:{n:"জাতীয় তথ্য ও সেবা",d:"সরকারি তথ্য, পরামর্শ ও অভিযোগ",t:"333"},
- cirt:{n:"বিজিডি ই-গভ সার্ট (জাতীয় সাইবার ঘটনা প্রতিক্রিয়া দল)",d:"প্রতিষ্ঠান, ওয়েবসাইট বা সার্ভারে সাইবার আক্রমণ রিপোর্ট",u:"https://www.cirt.gov.bd/incident-reporting/"}
-};
-const HL_ORDER=["e999","cid","pcsw","gd","bkash","nagad","rocket","bb","btrc","consumer","h109","child","kpr","h333","cirt"];
+const VERIFIED=D.site.verified;
+const HL=D.helplines.list;
+const HL_ORDER=D.helplines.order;
 const bn=s=>String(s).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
 const hlHTML=k=>{const h=HL[k];return `<div class="hl"><div class="tx"><b>${h.n}</b><span>${h.d}</span></div>${h.t?`<span class="num">${bn(h.t)}</span><a class="btn red" href="tel:${h.t}" aria-label="${h.n} — কল করুন">${CALL}</a>`:""}${h.u?`<a class="btn navy" href="${h.u}" target="_blank" rel="noopener">রিপোর্ট পেজ খুলুন</a>`:""}${h.m?`<a class="btn line" href="mailto:${h.m}">ইমেইল</a>`:""}</div>`};
 
 /* ================= CATEGORIES ================= */
-const CATS=[
-{id:"social",main:1,title:"ফেসবুক / সোশ্যাল মিডিয়া হ্যাক",sub:"ফেসবুক, ইনস্টাগ্রাম, হোয়াটসঅ্যাপ বা ইমেইলে ঢুকতে পারছেন না",ct:"সামাজিক যোগাযোগমাধ্যম/ইমেইল অ্যাকাউন্ট হ্যাক ও অপব্যবহার",
- intro:"বেশিরভাগ হ্যাক হওয়া অ্যাকাউন্ট সঠিক ধাপে ফেরত আনা যায়। আগে ইমেইল সুরক্ষিত করুন, কারণ ইমেইল দিয়েই বাকি সব অ্যাকাউন্ট উদ্ধার হয়।",
- kw:"ফেসবুক হ্যাক আইডি অ্যাকাউন্ট একাউন্ট ইনস্টাগ্রাম হোয়াটসঅ্যাপ মেসেঞ্জার ইমেইল জিমেইল লগইন কোড facebook fb hack insta whatsapp gmail email id account",
- steps:[
-  "<b>ইমেইল আগে সুরক্ষিত করুন।</b> আপনার জিমেইল বা ইমেইলের পাসওয়ার্ড এখনই বদলান। ইমেইলও হ্যাক হলে গুগলের অ্যাকাউন্ট উদ্ধার পেজে গিয়ে আগে সেটা উদ্ধার করুন।",
-  "<b>ফেসবুকের অফিসিয়াল উদ্ধার পেজে যান</b> (নিচের বোতাম)। সম্ভব হলে অন্য কোনো নিরাপদ ফোন বা কম্পিউটার থেকে করুন।",
-  "<b>ইমেইলে ফেসবুকের পাঠানো বার্তা খুঁজুন।</b> ইমেইল বা পাসওয়ার্ড বদলানোর বার্তায় ‘এটা আমি করিনি’ ধরনের লিংক থাকলে তাতে চাপ দিন — এতে পরিবর্তন বাতিল হতে পারে।",
-  "<b>হোয়াটসঅ্যাপ হ্যাক হলে</b> নিজের নম্বর দিয়ে আবার লগইন করে এসএমএসে আসা ছয় সংখ্যার কোড দিন — এতে হ্যাকার বের হয়ে যাবে। হ্যাকার দুই ধাপের পিন দিয়ে থাকলে কিছুদিন অপেক্ষা করতে হতে পারে।",
-  "<b>ঢুকতে পারলে সঙ্গে সঙ্গে নতুন শক্তিশালী পাসওয়ার্ড দিন</b> এবং ‘কোথায় লগইন আছে’ বা ‘লিংকড ডিভাইস’ অংশ থেকে অচেনা সব ডিভাইস লগআউট করুন।",
-  "<b>হ্যাকারের যোগ করা ইমেইল বা ফোন নম্বর মুছে দিন</b> এবং দুই ধাপের যাচাই চালু করুন (টুলস ট্যাবে নির্দেশনা আছে)।",
-  "<b>বন্ধু ও পরিবারকে অন্য মাধ্যমে জানান</b> — আপনার নামে কেউ টাকা বা কোড চাইলে যেন না দেয়।",
-  "<b>উদ্ধার না হলে</b> পরিচয়পত্র দিয়ে যাচাইয়ের অপশন ব্যবহার করুন। অ্যাকাউন্ট দিয়ে প্রতারণা বা হয়রানি হলে সাইবার পুলিশে অভিযোগ করুন।"],
- donts:["হ্যাকারকে ‘আইডি ফেরত দেওয়ার’ জন্য কোনো টাকা দেবেন না — সে ফেরত দেয় না।","‘আইডি উদ্ধার করে দেব’ বলা অচেনা ব্যক্তি বা পেজকে পাসওয়ার্ড বা কোড দেবেন না।","একই পাসওয়ার্ড আবার ব্যবহার করবেন না।","‘কপিরাইট লঙ্ঘন — পেজ বন্ধ হবে’ বা ‘নীল ব্যাজ পাবেন’ ধরনের মেসেজের লিংকে লগইন করবেন না।"],
- links:[["ফেসবুকের অফিসিয়াল উদ্ধার পেজ","https://www.facebook.com/hacked"],["গুগল অ্যাকাউন্ট উদ্ধার পেজ","https://accounts.google.com/signin/recovery"]],
- hl:["cid","pcsw"]},
+const CATS=D.categories;
 
-{id:"money",main:1,urgent:1,title:"বিকাশ / নগদ / ব্যাংক প্রতারণা",sub:"টাকা চলে গেছে, বা পিন-ওটিপি দিয়ে ফেলেছি",ct:"মোবাইল ব্যাংকিং/ব্যাংকের মাধ্যমে আর্থিক প্রতারণা",
- intro:"যত দ্রুত জানাবেন, টাকা আটকানোর সম্ভাবনা তত বেশি। প্রথম কয়েক ঘণ্টাই সবচেয়ে গুরুত্বপূর্ণ — এখনই ধাপ ১ শুরু করুন।",
- kw:"বিকাশ নগদ রকেট উপায় ব্যাংক টাকা প্রতারণা প্রতারক পিন ওটিপি কার্ড লেনদেন ট্রানজেকশন হেড অফিস ক্যাশব্যাক ভুল করে টাকা bkash nagad rocket bank money otp pin card fraud scam taka",
- steps:[
-  "<b>এখনই নিজের সেবাদাতার হেল্পলাইনে কল করুন</b> — বিকাশ ১৬২৪৭, নগদ ১৬১৬৭, রকেট ১৬২১৬, ব্যাংক হলে কার্ডের পেছনের নম্বর। টাকার পরিমাণ, সময়, প্রতারকের নম্বর ও লেনদেন নম্বর জানিয়ে টাকা আটকানোর অনুরোধ করুন।",
-  "<b>পিন বা ওটিপি কাউকে বলে থাকলে সঙ্গে সঙ্গে পিন বদলান।</b> ব্যাংক কার্ড হলে কার্ডটি বন্ধ (ব্লক) করতে বলুন।",
-  "<b>সব প্রমাণ রাখুন</b> — টাকা পাঠানোর এসএমএস, লেনদেন নম্বর, কল তালিকা ও চ্যাটের স্ক্রিনশট।",
-  "<b>থানায় সাধারণ ডায়েরি (জিডি) বা অভিযোগ করুন</b> — থানায় গিয়ে বা পুলিশের ‘অনলাইন জিডি’ অ্যাপে। সাইবার পুলিশ সেন্টারেও জানান।",
-  "<b>সেবাদাতা সমাধান না দিলে</b> বাংলাদেশ ব্যাংকের অভিযোগ কেন্দ্রে (১৬২৩৬) অভিযোগ করুন।",
-  "<b>প্রতারকের নম্বরটি সেবাদাতাকে জানিয়ে রিপোর্ট করুন</b>, যাতে অন্যরা প্রতারিত না হয়।"],
- donts:["প্রতারককে আর কোনো টাকা পাঠাবেন না — ‘ফেরত দিচ্ছি, আগে চার্জ দিন’ একটি পুরোনো ফাঁদ।","কাউকে পিন, ওটিপি বা কার্ডের পেছনের তিন সংখ্যা বলবেন না।","মেসেজ বা কল তালিকা ডিলিট করবেন না — প্রমাণ হিসেবে স্ক্রিনশট রাখুন।","‘টাকা উদ্ধার করে দেব’ বলা অচেনা লোক থেকে সাবধান — এটি দ্বিতীয় প্রতারণা।","‘হেড অফিস’ পরিচয়ে কল এলে বিশ্বাস করবেন না — স্ক্রিনে অফিসিয়াল নম্বর দেখালেও সেটি নকল হতে পারে।"],
- hl:["bkash","nagad","rocket","bb","cid","e999"]},
-
-{id:"malware",main:1,title:"মোবাইলে ভাইরাস বা র‍্যানসমওয়্যার",sub:"ফোন অদ্ভুত আচরণ করছে, অচেনা অ্যাপ বা ফাইল লক",ct:"ক্ষতিকর অ্যাপ/ভাইরাসের মাধ্যমে তথ্য চুরি",
- intro:"ভুয়া অ্যাপ আপনার এসএমএস ও ওটিপি পড়ে নিতে পারে। দ্রুত ইন্টারনেট বন্ধ করে ক্ষতিকর অ্যাপ সরিয়ে ফেলুন।",
- kw:"ভাইরাস ম্যালওয়্যার র‍্যানসমওয়্যার অ্যাপ এপিকে ফাইল লক বিজ্ঞাপন ধীর হ্যাং স্ক্রিন শেয়ার রিমোট virus malware ransomware apk app slow hang",
- steps:[
-  "<b>মোবাইল ডেটা ও ওয়াইফাই এখনই বন্ধ করুন</b>, যাতে অ্যাপটি আর তথ্য পাঠাতে না পারে।",
-  "<b>সেটিংস → অ্যাপস-এ গিয়ে অচেনা বা সম্প্রতি ইনস্টল করা অ্যাপ মুছে দিন।</b> লিংক থেকে নামানো অ্যাপ এবং নিজে না নামানো স্ক্রিন-শেয়ার বা রিমোট কন্ট্রোল অ্যাপ অবশ্যই মুছুন।",
-  "<b>কোনো অ্যাপ মোছা না গেলে</b> সেটিংস → নিরাপত্তা → ‘ডিভাইস অ্যাডমিন অ্যাপ’-এ গিয়ে তার অনুমতি বন্ধ করে তারপর মুছুন।",
-  "<b>প্লে স্টোর খুলে প্রোফাইল ছবি → প্লে প্রোটেক্ট → স্ক্যান চালান।</b>",
-  "<b>অন্য নিরাপদ ডিভাইস থেকে</b> বিকাশ/নগদ পিন, ব্যাংক, ইমেইল ও ফেসবুকের পাসওয়ার্ড বদলান।",
-  "<b>ফাইল লক করে টাকা চাইলে (র‍্যানসমওয়্যার)</b> স্ক্রিনের ছবি তুলে রাখুন, তারপর জরুরি ফাইলের ব্যাকআপ থাকলে ফোন ফ্যাক্টরি রিসেট করুন।",
-  "<b>বিকাশ, নগদ ও ব্যাংকের সাম্প্রতিক লেনদেন চেক করুন।</b> অচেনা লেনদেন থাকলে ‘বিকাশ / নগদ / ব্যাংক প্রতারণা’ গাইড অনুসরণ করুন।"],
- donts:["র‍্যানসমওয়্যারের দাবি করা টাকা পাঠাবেন না — টাকা দিলেও ফাইল ফেরত পাওয়ার নিশ্চয়তা নেই।","অচেনা লিংক থেকে কোনো অ্যাপ (এপিকে ফাইল) ইনস্টল করবেন না।","‘অজানা উৎস থেকে অ্যাপ ইনস্টল’ অনুমতি চালু রাখবেন না।","আক্রান্ত ফোন দিয়ে ব্যাংক বা বিকাশে লগইন করবেন না।"],
- hl:["cid","bkash","nagad"]},
-
-{id:"phone",main:1,urgent:1,title:"মোবাইল ফোন হারানো বা চুরি",sub:"ফোনে বিকাশ, ফেসবুক, ছবি সব আছে",ct:"মোবাইল ফোন হারানো/চুরি",
- intro:"ফোনের সাথে সিম ও অ্যাকাউন্টগুলোও ঝুঁকিতে। আগে সিম আর টাকার অ্যাকাউন্ট বন্ধ করুন, তারপর বাকিগুলো।",
- kw:"ফোন মোবাইল হারানো হারিয়ে চুরি ছিনতাই আইএমইআই খুঁজে phone mobile lost stolen imei",
- steps:[
-  "<b>মোবাইল অপারেটরের কাস্টমার কেয়ারে কল করে সিম বন্ধ করুন।</b> এতে কেউ আপনার নম্বরে ওটিপি পাবে না।",
-  "<b>বিকাশ, নগদ, রকেট ও ব্যাংকের হেল্পলাইনে কল করে অ্যাকাউন্ট সাময়িক বন্ধ করুন।</b>",
-  "<b>অন্য ডিভাইস থেকে গুগলের ‘ফাইন্ড মাই ডিভাইস’ খুলুন</b> (নিচের বোতাম)। ফোন লক করুন, স্ক্রিনে একটি যোগাযোগ নম্বর দিন; ফেরত পাওয়ার আশা না থাকলে সব মুছে দিন।",
-  "<b>ইমেইল, ফেসবুক ও হোয়াটসঅ্যাপের পাসওয়ার্ড বদলান</b> এবং সব ডিভাইস থেকে লগআউট করুন।",
-  "<b>সাধারণ ডায়েরি (জিডি) করুন</b> — থানায় গিয়ে বা পুলিশের ‘অনলাইন জিডি’ অ্যাপে। ফোনের আইএমইআই নম্বর দিন — এটি ফোনের বাক্স বা কেনার রসিদে থাকে।",
-  "<b>অপারেটরের কেন্দ্রে গিয়ে একই নম্বরে নতুন সিম তুলুন।</b>"],
- donts:["‘ফোন পাওয়া গেছে, টাকা পাঠান’ বলা অচেনা কলে টাকা পাঠাবেন না।","ফোন ফেরত দেওয়ার কথা বলে কেউ ওটিপি বা পিন চাইলে দেবেন না।","সিম বন্ধ করতে দেরি করবেন না।"],
- links:[["গুগল ফাইন্ড মাই ডিভাইস","https://www.google.com/android/find"]],
- tip:"এখনই <b>*#০৬#</b> ডায়াল করে আপনার ফোনের আইএমইআই নম্বর লিখে রাখুন।",
- hl:["e999","gd","btrc","bkash","nagad","rocket"]},
-
-{id:"blackmail",main:1,urgent:1,title:"অনলাইন ব্ল্যাকমেইল বা হুমকি",sub:"ছবি-ভিডিও ফাঁসের ভয় দেখিয়ে টাকা বা আরও কিছু চাইছে",ct:"ব্যক্তিগত ছবি/ভিডিও প্রকাশের হুমকি দিয়ে ব্ল্যাকমেইল",
- intro:"এটা আপনার দোষ নয়, আর আপনি একা নন। শান্ত থাকুন — সঠিক ধাপে আপনাকে রক্ষা করা যায়, এবং পুলিশ এ ধরনের অভিযোগে পরিচয় গোপন রাখে।",
- kw:"ব্ল্যাকমেইল হুমকি ছবি ভিডিও ফাঁস ভিডিও কল ব্যক্তিগত blackmail threat photo video sextortion",
- steps:[
-  "<b>কোনো টাকা, ছবি বা ভিডিও দেবেন না।</b> একবার দিলে চাহিদা শুধু বাড়তেই থাকে।",
-  "<b>চ্যাট ডিলিট করবেন না।</b> আগে হুমকিদাতার প্রোফাইল লিংক, নাম, মেসেজ ও তারিখের স্ক্রিনশট নিন (‘অভিযোগ’ ট্যাবে নির্দেশনা)।",
-  "<b>এরপর তাকে ব্লক করুন</b> এবং ফেসবুক, ইনস্টাগ্রাম বা হোয়াটসঅ্যাপে রিপোর্ট করুন।",
-  "<b>পুলিশকে জানান।</b> নারী হলে পুলিশ সাইবার সাপোর্ট ফর উইমেন (০১৩২০০০০৮৮৮) — সেখানে নারী কর্মকর্তারা কথা বলেন। অন্যথায় সাইবার পুলিশ সেন্টার বা ৯৯৯।",
-  "<b>বয়স ১৮ বা তার বেশি হলে</b> ‘স্টপএনসিআইআই’ সেবা ব্যবহার করুন — আপনার ছবি কোথাও আপলোড না করেই বড় প্ল্যাটফর্মগুলোতে ছড়ানো আটকানো যায়।",
-  "<b>বয়স ১৮-এর কম হলে</b> মা-বাবা বা বিশ্বস্ত শিক্ষককে জানান এবং ১০৯৮ বা ১০৯-এ কল করুন।",
-  "<b>বিশ্বস্ত কারো সাথে কথা বলুন।</b> খুব খারাপ লাগলে ‘কান পেতে রই’-এ গোপনে কথা বলতে পারেন।"],
- donts:["হুমকিদাতাকে টাকা বা আরও ছবি পাঠাবেন না।","মেসেজ বা চ্যাট ডিলিট করবেন না — প্রমাণ হিসেবে স্ক্রিনশট রাখুন।","রাগ করে পাল্টা হুমকি বা গালি দেবেন না।","‘ছবি মুছে দেব’ বলা অচেনা ‘হ্যাকার’-কে টাকা দেবেন না — এটিও প্রতারণা।"],
- links:[["স্টপএনসিআইআই (১৮+)","https://stopncii.org"],["টেক ইট ডাউন (১৮-এর কম বয়সীদের জন্য)","https://takeitdown.ncmec.org"]],
- hl:["pcsw","cid","e999","h109","child","kpr"]},
-
-{id:"breach",main:1,title:"পাসওয়ার্ড ফাঁস বা ডেটা ব্রিচ",sub:"পাসওয়ার্ড বা ব্যক্তিগত তথ্য ফাঁস হয়েছে",ct:"পাসওয়ার্ড/ব্যক্তিগত তথ্য ফাঁস ও অপব্যবহার",
- intro:"কোনো ওয়েবসাইট থেকে তথ্য ফাঁস হলে প্রতারকেরা সেই পাসওয়ার্ড দিয়ে আপনার অন্য অ্যাকাউন্টে ঢোকার চেষ্টা করে। দ্রুত পাসওয়ার্ড বদলালে ঝুঁকি কমে।",
- kw:"পাসওয়ার্ড ফাঁস ডেটা ব্রিচ তথ্য ফাঁস এনআইডি লিক password leak breach data nid",
- steps:[
-  "<b>যে সাইট বা অ্যাপের তথ্য ফাঁস হয়েছে, সেখানকার পাসওয়ার্ড এখনই বদলান।</b>",
-  "<b>একই পাসওয়ার্ড অন্য যেখানে ব্যবহার করেছেন, সব জায়গায় বদলান</b> — বিশেষ করে ইমেইল, ফেসবুক ও ব্যাংক।",
-  "<b>প্রতিটি অ্যাকাউন্টের জন্য আলাদা, লম্বা পাসওয়ার্ড দিন।</b> মনে রাখতে পাসওয়ার্ড ম্যানেজার অ্যাপ ব্যবহার করতে পারেন।",
-  "<b>ইমেইল, ফেসবুক ও হোয়াটসঅ্যাপে দুই ধাপের যাচাই চালু করুন।</b>",
-  "<b>অ্যাকাউন্টগুলোর ‘কোথায় লগইন আছে’ অংশ দেখুন</b> এবং অচেনা ডিভাইস লগআউট করুন।",
-  "<b>পরিচয়পত্র ফাঁস হলে</b> *১৬০০১# ডায়াল করে দেখুন আপনার নামে অচেনা সিম আছে কি না; ব্যাংকের তথ্য ফাঁস হলে ব্যাংককে জানান।",
-  "<b>সতর্ক থাকুন</b> — তথ্য ফাঁসের পর প্রতারকেরা আপনার নাম-ঠিকানা জেনে বিশ্বাসযোগ্য ভুয়া কল বা মেসেজ পাঠাতে পারে।"],
- donts:["‘আপনার তথ্য ফাঁস হয়েছে, এখানে লগইন করুন’ ধরনের মেসেজের লিংকে চাপ দেবেন না — সরাসরি অফিসিয়াল অ্যাপে যান।","পুরোনো পাসওয়ার্ডে সামান্য পরিবর্তন করে (যেমন শেষে একটা সংখ্যা যোগ করে) নতুন পাসওয়ার্ড বানাবেন না।","ফাঁস হওয়া তথ্য ‘মুছে দেওয়ার’ নামে কাউকে টাকা দেবেন না।"],
- hl:["cid","bb","h333"]},
-
-{id:"job",title:"ভুয়া চাকরি / বিনিয়োগ / লটারি",sub:"আগে টাকা নিয়ে আর যোগাযোগ নেই",ct:"ভুয়া চাকরি/বিনিয়োগ/লটারির প্রলোভনে আর্থিক প্রতারণা",
- intro:"‘ঘরে বসে আয়’, ‘নিশ্চিত লাভ’ বা ‘পুরস্কার জিতেছেন’ — এগুলো প্রায় সবসময়ই প্রতারণা। এখনই থামুন, আর টাকা দেবেন না।",
- kw:"চাকরি জব বিনিয়োগ লাভ লটারি পুরস্কার উপহার ঘরে বসে আয় অনলাইন আয় টাস্ক ক্রিপ্টো রেফার কমিশন job investment lottery prize crypto task earn",
- steps:[
-  "<b>আর কোনো টাকা পাঠাবেন না</b> — ‘রেজিস্ট্রেশন ফি’, ‘ট্যাক্স’, ‘আনলক চার্জ’, ‘উত্তোলন ফি’ যে নামেই চাক।",
-  "<b>টাকা পাঠিয়ে থাকলে এখনই সেবাদাতার হেল্পলাইনে জানান</b> (বিকাশ ১৬২৪৭, নগদ ১৬১৬৭, রকেট ১৬২১৬) এবং প্রতারকের নম্বর রিপোর্ট করুন।",
-  "<b>বিজ্ঞাপন, পেজ, গ্রুপ, চ্যাট ও লেনদেনের সব প্রমাণ সংরক্ষণ করুন।</b>",
-  "<b>থানায় অভিযোগ বা অনলাইন জিডি করুন</b> এবং সাইবার পুলিশ সেন্টারে জানান।",
-  "<b>পেজ বা গ্রুপটি ফেসবুকে ‘প্রতারণা’ হিসেবে রিপোর্ট করুন।</b>",
-  "<b>পরিচয়পত্রের ছবি বা সেলফি দিয়ে থাকলে</b> *১৬০০১# ডায়াল করে দেখুন আপনার নামে নতুন সিম খোলা হয়েছে কি না।"],
- donts:["প্রথমে অল্প লাভ ফেরত দিলেও বিশ্বাস করবেন না — এটি বড় অঙ্ক নেওয়ার কৌশল।","আসল চাকরিদাতা নিয়োগের আগে টাকা চায় না।","অন্যদের যুক্ত করে কমিশন পাওয়ার স্কিমে কাউকে টেনে আনবেন না।","‘টাকা উদ্ধার করে দেব’ বলা নতুন কাউকে টাকা দেবেন না — এটি দ্বিতীয় প্রতারণা।"],
- hl:["bkash","nagad","rocket","cid","gd"]},
-
-{id:"shop",title:"অনলাইন কেনাকাটায় প্রতারণা",sub:"পণ্য পাইনি, ভুয়া পণ্য দিয়েছে বা পেজ উধাও",ct:"অনলাইন কেনাকাটায় প্রতারণা",
- intro:"ভোক্তা অধিকার আইনে অভিযোগ করতে হয় ঘটনার ৩০ দিনের মধ্যে — দেরি করবেন না।",
- kw:"অনলাইন কেনাকাটা শপিং অর্ডার পণ্য পেজ ডেলিভারি পার্সেল অগ্রিম ভুয়া পণ্য ফেসবুক পেজ shop shopping order product delivery parcel",
- steps:[
-  "<b>বিক্রেতার সাথে লিখিতভাবে (মেসেজে) যোগাযোগ করুন</b> এবং পণ্য বা টাকা ফেরত চান।",
-  "<b>প্রমাণ রাখুন</b> — পেজের লিংক, বিজ্ঞাপন, অর্ডারের স্ক্রিনশট, টাকা পরিশোধের প্রমাণ ও প্রাপ্ত পণ্যের ছবি।",
-  "<b>জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরে অভিযোগ করুন</b> — হটলাইন ১৬১২১-এ পরামর্শ নিন এবং লিখিত অভিযোগ দিন।",
-  "<b>অগ্রিম টাকা নিয়ে পেজ উধাও হলে</b> থানায় অভিযোগ করুন এবং বিকাশ/নগদ হেল্পলাইনে প্রতারকের নম্বর রিপোর্ট করুন।",
-  "<b>পেজটি ফেসবুকে রিপোর্ট করুন</b> এবং রিভিউ দিয়ে অন্যদের সতর্ক করুন।"],
- donts:["অচেনা বা নতুন পেজে পুরো টাকা অগ্রিম দেবেন না — সম্ভব হলে পণ্য হাতে পেয়ে টাকা দিন।","‘ডেলিভারি চার্জ বাকি’ বলে লিংক পাঠালে তাতে কার্ড বা পিন দেবেন না।","খুব কম দামের অফার দেখে তাড়াহুড়া করবেন না।"],
- hl:["consumer","cid","bkash","nagad"]},
-
-{id:"bully",title:"ভুয়া আইডি / হয়রানি / বুলিং",sub:"আমার নামে ভুয়া আইডি, বাজে কমেন্ট বা অনলাইনে হয়রানি",ct:"অনলাইনে হয়রানি ও ভুয়া আইডি খুলে পরিচয় ব্যবহার",
- intro:"প্রত্যুত্তর না দিয়ে প্রমাণ রাখুন ও রিপোর্ট করুন। হয়রানি কখনোই আপনার দোষ নয়।",
- kw:"ভুয়া আইডি ফেক আইডি হয়রানি বুলিং গালি কমেন্ট অপমান ছবি এডিট বদনাম fake id bully harass troll",
- steps:[
-  "<b>উত্তর দেবেন না বা তর্কে জড়াবেন না।</b> হয়রানিকারী প্রতিক্রিয়াই চায়।",
-  "<b>প্রমাণ রাখুন</b> — প্রোফাইল লিংক, পোস্ট বা কমেন্টের লিংক ও তারিখসহ স্ক্রিনশট।",
-  "<b>ভুয়া আইডি হলে</b> প্রোফাইলে গিয়ে তিন বিন্দু (⋯) → ‘রিপোর্ট’ → ‘অন্য কেউ সেজে আছে’ → ‘আমি’ বেছে নিন। বন্ধুদেরও রিপোর্ট করতে বলুন।",
-  "<b>ব্লক করুন</b> এবং প্রাইভেসি সেটিংস কঠোর করুন — বন্ধু তালিকা, ফোন নম্বর ও ছবি ‘শুধু আমি’ বা ‘বন্ধুরা’ করুন।",
-  "<b>অভিযোগ করুন</b> — নারী হলে পুলিশ সাইবার সাপোর্ট ফর উইমেন, অন্যথায় সাইবার পুলিশ সেন্টার বা থানা।",
-  "<b>মানসিক চাপ লাগলে</b> পরিবার বা বিশ্বস্ত কারো সাথে কথা বলুন; ‘কান পেতে রই’-এও গোপনে কথা বলা যায়।"],
- donts:["পাল্টা গালি বা হুমকি দেবেন না — এতে আপনিই আইনি ঝামেলায় পড়তে পারেন।","প্রমাণ না রেখে কিছু ডিলিট বা রিপোর্ট করবেন না।","নিজের ফোন নম্বর ও ঠিকানা পাবলিক রাখবেন না।"],
- hl:["pcsw","cid","e999","kpr"]},
-
-{id:"link",title:"অচেনা লিংকে চাপ দিয়েছি",sub:"লিংকে পাসওয়ার্ড, পিন বা কার্ডের তথ্য দিয়ে ফেলেছি",ct:"ভুয়া লিংকের (ফিশিং) মাধ্যমে তথ্য চুরি",
- intro:"শুধু লিংক খুললে সাধারণত বড় ক্ষতি হয় না। ঝুঁকি বাড়ে যদি সেখানে কিছু লিখে দেন বা কিছু নামান — সেই অনুযায়ী নিচের ধাপ নিন।",
- kw:"লিংক অচেনা লিংক ফিশিং ভুয়া ওয়েবসাইট ক্লিক লগইন পেজ মেসেজ লিংক link phishing click website url",
- steps:[
-  "<b>পেজটি এখনই বন্ধ করুন।</b> শুধু খুলেছেন, কিছু লেখেননি বা নামাননি — তাহলে সাধারণত বড় ঝুঁকি নেই; তবু পরের ধাপগুলো দেখে নিন।",
-  "<b>পাসওয়ার্ড দিয়ে থাকলে</b> সেই অ্যাকাউন্টের পাসওয়ার্ড অফিসিয়াল অ্যাপ থেকে এখনই বদলান এবং সব ডিভাইস থেকে লগআউট করুন।",
-  "<b>পিন, ওটিপি বা কার্ডের তথ্য দিয়ে থাকলে</b> সঙ্গে সঙ্গে হেল্পলাইনে কল করে অ্যাকাউন্ট বা কার্ড বন্ধ করুন।",
-  "<b>কোনো ফাইল বা অ্যাপ নেমে থাকলে</b> ‘মোবাইলে ভাইরাস বা র‍্যানসমওয়্যার’ গাইড অনুসরণ করুন।",
-  "<b>দুই ধাপের যাচাই চালু করুন</b> — পাসওয়ার্ড চুরি হলেও অ্যাকাউন্ট সুরক্ষিত থাকবে।",
-  "<b>যে পাঠিয়েছে তাকে অন্যভাবে জানান</b> — পরিচিত কেউ পাঠালে তার আইডিও হ্যাক হয়ে থাকতে পারে। মেসেজটি রিপোর্ট করুন।"],
- donts:["লিংকের পেজে আর কোনো তথ্য দেবেন না।","‘যাচাই করতে আবার লগইন করুন’ বললে লিংক থেকে নয়, সরাসরি অফিসিয়াল অ্যাপে যান।","লিংকটি অন্য কাউকে পাঠাবেন না।"],
- hl:["bkash","nagad","cid"]},
-
-{id:"sim",title:"আমার নামে অচেনা সিম / সিম জালিয়াতি",sub:"পরিচয়পত্রে অচেনা সিম, বা হঠাৎ সিম কাজ করছে না",ct:"জাতীয় পরিচয়পত্রের অপব্যবহার করে সিম নিবন্ধন/সিম জালিয়াতি",
- intro:"অন্য কেউ আপনার পরিচয়পত্র দিয়ে সিম তুললে সেই সিম দিয়ে করা অপরাধের দায় আপনার ওপর আসতে পারে। তাই দ্রুত যাচাই ও ব্যবস্থা নিন।",
- kw:"সিম অচেনা সিম পরিচয়পত্র এনআইডি নিবন্ধন রেজিস্ট্রেশন সিম বন্ধ নেটওয়ার্ক নেই আঙুলের ছাপ sim nid registration swap",
- steps:[
-  "<b>*১৬০০১# ডায়াল করুন</b> এবং জাতীয় পরিচয়পত্রের শেষ ৪ সংখ্যা দিন। ফিরতি এসএমএসে আপনার নামে নিবন্ধিত সব নম্বর দেখাবে (বিনামূল্যে)।",
-  "<b>অচেনা নম্বর থাকলে</b> পরিচয়পত্র নিয়ে সংশ্লিষ্ট অপারেটরের কাস্টমার কেয়ার সেন্টারে গিয়ে সেটি বাতিল (নিবন্ধনমুক্ত) করুন।",
-  "<b>থানায় সাধারণ ডায়েরি (জিডি) করুন</b> — আপনার নামে তোলা সিম দিয়ে কোনো অপরাধ হলে এটি আপনাকে রক্ষা করবে।",
-  "<b>হঠাৎ নিজের সিম কাজ না করলে</b> (অন্যদের নেটওয়ার্ক আছে, আপনার নেই) — এটি সিম বদল জালিয়াতি হতে পারে। সঙ্গে সঙ্গে অপারেটরকে কল করুন এবং বিকাশ, নগদ ও ব্যাংক অ্যাকাউন্ট বন্ধ করান।",
-  "<b>অপারেটর সমাধান না দিলে</b> বিটিআরসির অভিযোগ কেন্দ্র ১০০-তে অভিযোগ করুন।",
-  "<b>পরিচয়পত্রের ছবি বা আঙুলের ছাপ কাকে দিয়েছেন</b> মনে করে লিখে রাখুন — অভিযোগে কাজে লাগবে।"],
- donts:["‘সিম নবায়ন’, ‘উপহার’ বা ‘সহায়তা’র নামে অচেনা কাউকে পরিচয়পত্রের ছবি বা আঙুলের ছাপ দেবেন না।","রাস্তার বিক্রেতা ‘আবার আঙুল দিন, হয়নি’ বললে সতর্ক হোন — একবারের ছাপে দুটি সিম তোলা হতে পারে।","অন্যকে নিজের নামে সিম তুলে দেবেন না।"],
- hl:["btrc","gd","e999","bkash","nagad"]},
-
-{id:"voice",urgent:1,title:"ভুয়া আত্মীয় / পুলিশ পরিচয়ে কল",sub:"পরিচিত কণ্ঠে জরুরি টাকা চাইছে, বা মামলার ভয় দেখাচ্ছে",ct:"আত্মীয়/আইনশৃঙ্খলা বাহিনীর পরিচয় দিয়ে প্রতারণা",
- intro:"এখন কৃত্রিম বুদ্ধিমত্তা দিয়ে পরিচিত কারো কণ্ঠ, এমনকি ভিডিওতে চেহারাও নকল করা যায়। তাই কণ্ঠ শুনে নয়, যাচাই করে বিশ্বাস করুন।",
- kw:"আত্মীয় ছেলে মেয়ে ভাই বিপদে দুর্ঘটনা হাসপাতাল পুলিশ র‍্যাব মামলা গ্রেপ্তার আদালত কণ্ঠ ভয়েস ভিডিও কল এআই নকল voice call police relative ai deepfake",
- steps:[
-  "<b>কল কেটে দিন — তাড়াহুড়া করবেন না।</b> ‘এখনই না পাঠালে বিপদ’ — এই চাপই প্রতারণার মূল কৌশল।",
-  "<b>আত্মীয়ের পুরোনো, জানা নম্বরে নিজে কল করে নিশ্চিত হোন।</b> না পেলে পরিবারের অন্য কাউকে বা তার কাছের মানুষকে ফোন করুন।",
-  "<b>পরিবারে একটি গোপন ‘সংকেত শব্দ’ ঠিক করে রাখুন।</b> বিপদের কল এলে সেটি জিজ্ঞেস করুন — প্রতারক জানবে না।",
-  "<b>পুলিশ, র‍্যাব বা আদালত পরিচয়ে ‘মামলা হবে, টাকা দিন’ বললে</b> জেনে রাখুন — তারা ফোনে টাকা চায় না। নিকটস্থ থানায় নিজে যোগাযোগ করুন বা ৯৯৯-এ জানান।",
-  "<b>টাকা পাঠিয়ে ফেললে</b> সঙ্গে সঙ্গে ‘বিকাশ / নগদ / ব্যাংক প্রতারণা’ গাইড অনুসরণ করুন।",
-  "<b>নম্বর, সময় ও কী বলেছিল লিখে রাখুন</b> এবং সাইবার পুলিশ সেন্টারে জানান।"],
- donts:["শুধু কণ্ঠ বা ভিডিও দেখে বিশ্বাস করবেন না — নকল করা সম্ভব।","‘কাউকে বলবেন না’ বললে আরও বেশি সন্দেহ করুন এবং পরিবারকে জানান।","অচেনা নম্বরের কথায় কোনো ‘জামিন’, ‘জরিমানা’ বা ‘চিকিৎসা খরচ’ পাঠাবেন না।"],
- hl:["e999","cid","bkash","nagad"]},
-
-{id:"page",title:"ফেসবুক পেজ / ইউটিউব চ্যানেল হ্যাক",sub:"ব্যবসার পেজ বা চ্যানেলের নিয়ন্ত্রণ হারিয়েছি",ct:"ফেসবুক পেজ/ইউটিউব চ্যানেল হ্যাক ও অপব্যবহার",
- intro:"পেজ বা চ্যানেল চলে আপনার ব্যক্তিগত অ্যাকাউন্টের মাধ্যমে। তাই আগে নিজের অ্যাকাউন্ট ও ইমেইল উদ্ধার করুন, তারপর পেজ বা চ্যানেল।",
- kw:"পেজ ফেসবুক পেজ ইউটিউব চ্যানেল ব্যবসা অ্যাডমিন বিজনেস স্পনসর ক্রিপ্টো লাইভ youtube channel page admin business",
- steps:[
-  "<b>নিজের ফেসবুক প্রোফাইল বা গুগল অ্যাকাউন্ট আগে উদ্ধার করুন</b> (‘ফেসবুক / সোশ্যাল মিডিয়া হ্যাক’ গাইড দেখুন) এবং ইমেইলের পাসওয়ার্ড বদলান।",
-  "<b>ফেসবুক পেজের ক্ষেত্রে</b> অফিসিয়াল উদ্ধার পেজ থেকে রিপোর্ট করুন। পেজে অন্য কোনো বিশ্বস্ত অ্যাডমিন থাকলে তাকে দিয়ে অচেনা অ্যাডমিন সরান।",
-  "<b>ইউটিউব চ্যানেলের ক্ষেত্রে</b> চ্যানেলের গুগল অ্যাকাউন্ট উদ্ধার করুন, তারপর ইউটিউব সহায়তা কেন্দ্রের ‘হ্যাক হওয়া চ্যানেল’ নির্দেশনা অনুসরণ করুন।",
-  "<b>ফিরে পেলে</b> নতুন পাসওয়ার্ড দিন, দুই ধাপের যাচাই চালু করুন, অচেনা অ্যাডমিন, ম্যানেজার ও সংযুক্ত অ্যাপ সরিয়ে দিন।",
-  "<b>দর্শক ও গ্রাহকদের অন্য মাধ্যমে জানান</b> — হ্যাকাররা প্রায়ই ভুয়া বিনিয়োগ বা ক্রিপ্টোর লাইভ চালিয়ে মানুষ ঠকায়।",
-  "<b>পেজ বা চ্যানেল দিয়ে প্রতারণা হলে</b> সাইবার পুলিশ সেন্টারে অভিযোগ করুন।"],
- donts:["‘স্পনসরশিপ’ বা ‘ব্র্যান্ড চুক্তি’র নামে পাঠানো ফাইল (পিডিএফ, ভিডিও এডিটর, গেম) খুলবেন না — চ্যানেল চুরির প্রধান কৌশল এটি।","‘কপিরাইট’ বা ‘সাপোর্ট টিম’-এর মেসেজের লিংকে লগইন করবেন না।","টাকার বিনিময়ে ‘পেজ ফিরিয়ে দেওয়া’ সেবা নেবেন না।"],
- links:[["ফেসবুকের অফিসিয়াল উদ্ধার পেজ","https://www.facebook.com/hacked"],["গুগল অ্যাকাউন্ট উদ্ধার পেজ","https://accounts.google.com/signin/recovery"],["ইউটিউব সহায়তা কেন্দ্র","https://support.google.com/youtube"]],
- hl:["cid"]},
-
-{id:"romance",title:"প্রেম বা বন্ধুত্বের ফাঁদে প্রতারণা",sub:"অনলাইনে পরিচয়, এখন উপহার বা বিপদের নামে টাকা চাইছে",ct:"অনলাইন সম্পর্কের ফাঁদে ফেলে আর্থিক প্রতারণা",
- intro:"প্রতারকেরা মাসের পর মাস বিশ্বাস তৈরি করে, তারপর টাকা চায়। এটা বুঝতে পারা বুদ্ধিমানের কাজ — লজ্জার কিছু নেই।",
- kw:"প্রেম বন্ধু সম্পর্ক বিদেশি উপহার কাস্টমস বিমানবন্দর পার্সেল বিয়ে ডেটিং romance love friend gift customs dating",
- steps:[
-  "<b>আর টাকা পাঠাবেন না।</b> ‘কাস্টমসে উপহার আটকে আছে’, ‘বিমানবন্দরে বিপদে আছি’, ‘একসাথে বিনিয়োগ করি’ — সবই প্রচলিত কৌশল।",
-  "<b>প্রোফাইল ছবি যাচাই করুন</b> — গুগল লেন্সে ছবিটি দিয়ে খুঁজুন। অন্য নামে বা অন্য কারো ছবি হিসেবে পাওয়া গেলে আইডিটি ভুয়া।",
-  "<b>সব প্রমাণ রাখুন</b> — চ্যাট, প্রোফাইল লিংক ও লেনদেনের তথ্য।",
-  "<b>টাকা পাঠিয়ে থাকলে</b> সেবাদাতার হেল্পলাইনে জানান এবং থানা বা সাইবার পুলিশে অভিযোগ করুন।",
-  "<b>ব্যক্তিগত ছবি দিয়ে থাকলে এবং এখন হুমকি দিলে</b> ‘অনলাইন ব্ল্যাকমেইল বা হুমকি’ গাইড অনুসরণ করুন।",
-  "<b>বিশ্বস্ত কারো সাথে কথা বলুন।</b> কষ্ট লাগা স্বাভাবিক; প্রয়োজনে ‘কান পেতে রই’-এ কথা বলুন।"],
- donts:["কখনো সামনাসামনি বা ভিডিও কলে দেখা না করা মানুষকে টাকা পাঠাবেন না।","ব্যক্তিগত ছবি বা ভিডিও পাঠাবেন না।","‘শেষবার টাকা দিলেই সব ঠিক হবে’ — এ কথায় বিশ্বাস করবেন না।"],
- hl:["cid","pcsw","bkash","nagad","kpr"]},
-
-{id:"pc",urgent:1,title:"অফিস বা ব্যবসার কম্পিউটারে আক্রমণ",sub:"র‍্যানসমওয়্যার — ফাইল লক, টাকা চাওয়ার নোটিশ",ct:"প্রতিষ্ঠানের কম্পিউটারে র‍্যানসমওয়্যার/সাইবার আক্রমণ",
- intro:"দ্রুত আক্রান্ত কম্পিউটার আলাদা করলে অন্য কম্পিউটার ও ব্যাকআপ রক্ষা পায়। আতঙ্কিত হয়ে মুক্তিপণ দেবেন না।",
- kw:"কম্পিউটার অফিস ব্যবসা প্রতিষ্ঠান সার্ভার ল্যাপটপ র‍্যানসমওয়্যার ফাইল লক মুক্তিপণ ওয়েবসাইট হ্যাক computer office server ransomware website",
- steps:[
-  "<b>আক্রান্ত কম্পিউটার নেটওয়ার্ক থেকে আলাদা করুন</b> — নেটওয়ার্ক তার খুলুন, ওয়াইফাই বন্ধ করুন। তবে কম্পিউটার বন্ধ (শাট ডাউন) করবেন না — তদন্তের প্রয়োজনীয় তথ্য থাকতে পারে।",
-  "<b>অন্য কম্পিউটার, সার্ভার ও ব্যাকআপ ড্রাইভ</b> নেটওয়ার্ক থেকে বিচ্ছিন্ন করুন।",
-  "<b>টাকা চাওয়ার নোটিশ ও ফাইলের নতুন নামের ছবি তুলুন।</b>",
-  "<b>প্রতিষ্ঠানের আইটি দায়িত্বপ্রাপ্তকে জানান।</b> সরকারি বা গুরুত্বপূর্ণ প্রতিষ্ঠান হলে বিজিডি ই-গভ সার্ট-এ রিপোর্ট করুন।",
-  "<b>সাইবার পুলিশ সেন্টারে অভিযোগ করুন।</b>",
-  "<b>পরিষ্কার ব্যাকআপ থেকে তথ্য ফেরত আনুন</b> এবং সব পাসওয়ার্ড বদলান।",
-  "<b>ভবিষ্যতের জন্য</b> নিয়মিত অফলাইন ব্যাকআপ, সফটওয়্যার আপডেট ও অ্যান্টিভাইরাস নিশ্চিত করুন।"],
- donts:["মুক্তিপণ দেবেন না — দিলেও ফাইল ফেরতের নিশ্চয়তা নেই।","ব্যাকআপ ড্রাইভ আক্রান্ত কম্পিউটারে লাগাবেন না।","অচেনা সাইট থেকে ‘ফাইল খোলার সফটওয়্যার’ নামাবেন না।"],
- hl:["cirt","cid","e999"]},
-
-{id:"child",title:"শিশুর অনলাইন নিরাপত্তা (অভিভাবকদের জন্য)",sub:"সন্তান অনলাইনে হয়রানি, ফাঁদ বা বিপদের শিকার",ct:"শিশুর বিরুদ্ধে অনলাইন অপরাধ",
- intro:"শিশু বিপদের কথা বললে সবচেয়ে জরুরি হলো শান্ত থেকে তার পাশে থাকা। বকাঝকা করলে সে পরে আর কিছু বলবে না।",
- kw:"শিশু সন্তান বাচ্চা ছেলে মেয়ে স্কুল গেম অভিভাবক মা বাবা child kid parent game school",
- steps:[
-  "<b>শান্ত থাকুন, সন্তানকে বকবেন না।</b> তাকে বলুন সে ঠিক কাজ করেছে আপনাকে জানিয়ে।",
-  "<b>অপরাধীর প্রোফাইল লিংক ও চ্যাটের স্ক্রিনশট রাখুন।</b> তবে শিশুর কোনো আপত্তিকর ছবি নিজে সংরক্ষণ বা কাউকে পাঠাবেন না — সরাসরি পুলিশকে দেখান।",
-  "<b>অপরাধীকে ব্লক ও রিপোর্ট করুন।</b>",
-  "<b>সাহায্য নিন</b> — চাইল্ড হেল্পলাইন ১০৯৮, ১০৯, ৯৯৯ বা সাইবার পুলিশ সেন্টার।",
-  "<b>শিশুর ব্যক্তিগত ছবি ছড়ালে</b> ‘টেক ইট ডাউন’ সেবা ব্যবহার করুন।",
-  "<b>শিশু ভয় বা কষ্টে থাকলে</b> প্রয়োজনে কাউন্সেলরের সাহায্য নিন।",
-  "<b>প্রতিরোধের জন্য</b> বয়স অনুযায়ী অ্যাপ দিন, গুগল ফ্যামিলি লিংক দিয়ে নিয়ন্ত্রণ রাখুন এবং অপরিচিতের সাথে কথা না বলা ও ছবি না পাঠানোর নিয়ম নিয়ে খোলামেলা আলাপ করুন।"],
- donts:["শিশুর ফোন কেড়ে নিয়ে শাস্তি দেবেন না — তাহলে সে ভবিষ্যতে লুকাবে।","অপরাধীর সাথে নিজে যোগাযোগ বা দর-কষাকষি করবেন না।","শিশুর ছবি বা ঘটনা সামাজিক মাধ্যমে পোস্ট করবেন না।"],
- links:[["টেক ইট ডাউন","https://takeitdown.ncmec.org"]],
- hl:["child","h109","e999","cid"]}
-];
-
-const URG=[
- {c:"money",t:"টাকা চলে যাচ্ছে বা এইমাত্র চলে গেছে",d:"বিকাশ, নগদ, রকেট বা ব্যাংক থেকে"},
- {c:"blackmail",t:"কেউ এখন ব্ল্যাকমেইল বা হুমকি দিচ্ছে",d:"ছবি-ভিডিও ফাঁসের ভয় দেখিয়ে টাকা চাইছে"},
- {c:"money",t:"কেউ ফোনে পিন বা ওটিপি চাইছে",d:"কল কেটে দিন, তারপর এখানে চাপ দিন"},
- {c:"voice",t:"আত্মীয় বা পুলিশ পরিচয়ে জরুরি টাকা চাইছে",d:"আগে যাচাই করুন, তারপর অন্য কিছু"},
- {c:"social",t:"অ্যাকাউন্ট এইমাত্র হ্যাক হয়েছে",d:"ফেসবুক, হোয়াটসঅ্যাপ বা ইমেইল"},
- {c:"phone",t:"ফোন এইমাত্র চুরি বা ছিনতাই হয়েছে",d:"সিম ও টাকার অ্যাকাউন্ট আগে বন্ধ করুন"},
- {c:"link",t:"লিংকে পাসওয়ার্ড বা কার্ডের তথ্য দিয়ে ফেলেছি",d:"এখনই পাসওয়ার্ড বদলান"},
- {c:"pc",t:"অফিসের কম্পিউটারের ফাইল লক হয়ে গেছে",d:"নেটওয়ার্ক থেকে আলাদা করুন"}
-];
+const URG=D.urgent;
 
 /* ================= EXAMPLES ================= */
-const EX=[
- {src:"এসএমএস — সাধারণ মোবাইল নম্বর থেকে",msg:"প্রিয় গ্রাহক, আপনার বিকাশ অ্যাকাউন্টটি সাময়িকভাবে বন্ধ করা হয়েছে। পুনরায় চালু করতে ২৪ ঘণ্টার মধ্যে এই নম্বরে যোগাযোগ করুন: ০১৭××××××××",
-  flags:["সাধারণ মোবাইল নম্বর থেকে এসেছে — আসল বিকাশ এসএমএস ‘বিকাশ’ নামে আসে","‘২৪ ঘণ্টার মধ্যে’ — তাড়াহুড়া তৈরি করা","অন্য নম্বরে কল করতে বলছে"],
-  right:"বিকাশ অ্যাপ খুলে দেখুন বা নিজে ১৬২৪৭-এ কল করুন।",cat:"money"},
- {src:"ফোন কল — ‘বিকাশ হেড অফিস’ পরিচয়ে",msg:"আসসালামু আলাইকুম, আমি বিকাশ হেড অফিস থেকে বলছি। আপনার অ্যাকাউন্টে ভুলবশত ৫,০০০ টাকা ক্যাশব্যাক জমা হয়েছে। এখন আপনার ফোনে একটি কোড যাবে, সেটা বললেই টাকাটা নিশ্চিত হবে।",
-  flags:["হেড অফিস কখনো সাধারণ নম্বর থেকে কল করে না","‘কোড বললেই’ — ওটিপি চাওয়া মানেই প্রতারণা","অপ্রত্যাশিত টাকার লোভ"],
-  right:"কল কেটে দিন। কোনো কোড কাউকে বলবেন না।",cat:"money"},
- {src:"এসএমএস ও তারপর কল",msg:"(ভুয়া এসএমএস) আপনার অ্যাকাউন্টে ৩,০০০ টাকা ক্যাশ ইন হয়েছে।\n(কিছুক্ষণ পর কল) ভাই, ভুল করে আপনার নম্বরে টাকা চলে গেছে, দয়া করে ফেরত দিন, খুব বিপদে আছি।",
-  flags:["এসএমএসটি সাধারণ নম্বর থেকে এসেছে","আপনার আসল ব্যালেন্সে কোনো টাকা আসেনি","আবেগ দিয়ে চাপ দেওয়া"],
-  right:"অ্যাপে নিজের ব্যালেন্স দেখুন। সত্যিই টাকা এলে হেল্পলাইনের মাধ্যমে ফেরত দিন, সরাসরি নয়।",cat:"money"},
- {src:"ফেসবুক বিজ্ঞাপন",msg:"ঘরে বসে মোবাইলে দৈনিক ২,০০০–৫,০০০ টাকা আয় করুন! শুধু ভিডিও লাইক দিন। রেজিস্ট্রেশন ফি মাত্র ৫০০ টাকা। আজই যোগ দিন, আসন সীমিত!",
-  flags:["অল্প কাজে অস্বাভাবিক বেশি আয়","আগে ‘রেজিস্ট্রেশন ফি’ চাওয়া","‘আসন সীমিত’ — তাড়াহুড়া"],
-  right:"আসল চাকরিতে আগে টাকা দিতে হয় না। বিজ্ঞাপনটি রিপোর্ট করুন।",cat:"job"},
- {src:"এসএমএস বা ফোন কল",msg:"অভিনন্দন! আপনার নম্বরটি মোবাইল অপারেটরের বার্ষিক লটারিতে ১০ লাখ টাকা জিতেছে। পুরস্কার পেতে ট্যাক্স বাবদ ২,৫০০ টাকা এই নম্বরে পাঠান।",
-  flags:["আপনি কোনো লটারিতে অংশ নেননি","পুরস্কার পেতে আগে টাকা চাওয়া","অপরিচিত নম্বরে টাকা পাঠাতে বলা"],
-  right:"উত্তর দেবেন না, নম্বরটি ব্লক করুন।",cat:"job"},
- {src:"ফেসবুক মেসেঞ্জার — ‘সাপোর্ট টিম’ নামের আইডি থেকে",msg:"সতর্কবার্তা: কপিরাইট লঙ্ঘনের কারণে আপনার পেজটি ২৪ ঘণ্টার মধ্যে স্থায়ীভাবে বন্ধ করা হবে। আপিল করতে নিচের লিংকে লগইন করুন। [ভুয়া লিংক]",
-  flags:["ফেসবুক মেসেঞ্জারে এভাবে লিংক পাঠিয়ে লগইন চায় না","পেজ বন্ধের ভয় দেখানো","অফিসিয়াল নয় এমন লিংক"],
-  right:"লিংকে চাপ দেবেন না। সমস্যা আছে কি না ফেসবুক অ্যাপের ‘সাপোর্ট ইনবক্স’-এ দেখুন।",cat:"page"},
- {src:"হোয়াটসঅ্যাপ — বন্ধুর আইডি থেকে",msg:"দোস্ত, ভুল করে তোর নম্বরে আমার একটা ছয় সংখ্যার কোড চলে গেছে। একটু পাঠা তো, খুব জরুরি।",
-  flags:["কোডটি আসলে আপনার হোয়াটসঅ্যাপের যাচাই কোড","বন্ধুর আইডি আগেই হ্যাক হয়েছে","‘খুব জরুরি’ — চাপ"],
-  right:"কোড দেবেন না। বন্ধুকে সরাসরি ফোন করে জানান তার আইডি হ্যাক হয়েছে।",cat:"social"},
- {src:"ফোন কল — পরিচিত কণ্ঠে",msg:"আম্মু, আমি খুব বিপদে আছি, একটা দুর্ঘটনা হয়েছে। এই নম্বরে এখনই বিশ হাজার টাকা পাঠাও। কাউকে বলো না, প্লিজ।",
-  flags:["অচেনা নম্বর থেকে কল","‘এখনই’ ও ‘কাউকে বলো না’ — চাপ ও গোপনীয়তা","কণ্ঠ নকল করা সম্ভব"],
-  right:"কল কেটে সন্তানের নিজের নম্বরে কল করুন। পরিবারের সংকেত শব্দ জিজ্ঞেস করুন।",cat:"voice"},
- {src:"এসএমএস",msg:"আপনার পার্সেল ঠিকানা অসম্পূর্ণ থাকায় আটকে আছে। ৫০ টাকা ডেলিভারি চার্জ দিয়ে ঠিকানা হালনাগাদ করুন: [ভুয়া লিংক]",
-  flags:["আপনি কোনো পার্সেলের অপেক্ষায় নেই","ছোট অঙ্কের টাকা চেয়ে কার্ড বা পিন নেওয়ার কৌশল","অচেনা লিংক"],
-  right:"লিংকে চাপ দেবেন না। কিছু অর্ডার করে থাকলে সরাসরি দোকান বা কুরিয়ারের অফিসিয়াল নম্বরে জানুন।",cat:"link"},
- {src:"ফোন কল — ‘থানা থেকে’ পরিচয়ে",msg:"আমি থানা থেকে বলছি। আপনার নামে একটি মামলা হয়েছে, আজ রাতেই গ্রেপ্তারি পরোয়ানা যাবে। ঝামেলা এড়াতে চাইলে এখনই এই বিকাশ নম্বরে টাকা পাঠান।",
-  flags:["পুলিশ ফোনে টাকা চায় না","গ্রেপ্তারের ভয় দেখানো","বিকাশ নম্বরে টাকা চাওয়া"],
-  right:"কল কেটে দিন। সন্দেহ থাকলে নিকটস্থ থানায় নিজে যোগাযোগ করুন বা ৯৯৯-এ জানান।",cat:"voice"}
-];
+const EX=D.examples;
+
+/* ---- print & PDF ---- */
+function printLetter(t){
+  let st2=$("#pdfStage");if(!st2){st2=document.createElement("div");st2.id="pdfStage";document.body.appendChild(st2);}
+  st2.textContent=t;document.body.classList.add("print-letter");
+  try{window.print();}catch(e){toast("এখান থেকে প্রিন্ট করা যাচ্ছে না");}
+  setTimeout(()=>document.body.classList.remove("print-letter"),800);
+}
+const loadJS=src=>new Promise((ok,no)=>{if(document.querySelector(`script[src="${src}"]`))return ok();const sc=document.createElement("script");sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc);});
+async function pdfLetter(t,btn){
+  const old=btn.textContent;btn.textContent="তৈরি হচ্ছে…";btn.disabled=true;
+  try{
+    await loadJS("html2canvas.min.js");await loadJS("jspdf.umd.min.js");
+    let st2=$("#pdfStage");if(!st2){st2=document.createElement("div");st2.id="pdfStage";document.body.appendChild(st2);}
+    st2.textContent=t;try{await document.fonts.ready}catch(e){}
+    const cv=await html2canvas(st2,{scale:2,backgroundColor:"#ffffff"});
+    const{jsPDF}=window.jspdf;const pdf=new jsPDF({unit:"pt",format:"a4"});
+    const W=pdf.internal.pageSize.getWidth(),H=pdf.internal.pageSize.getHeight(),pxPerPage=Math.floor(cv.width*H/W);
+    for(let y=0,p=0;y<cv.height;y+=pxPerPage,p++){
+      const part=document.createElement("canvas");part.width=cv.width;part.height=Math.min(pxPerPage,cv.height-y);
+      part.getContext("2d").drawImage(cv,0,y,cv.width,part.height,0,0,cv.width,part.height);
+      if(p)pdf.addPage();pdf.addImage(part.toDataURL("image/jpeg",.92),"JPEG",0,0,W,part.height*W/cv.width);
+    }
+    const d=new Date();pdf.save(`obhijog-${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}.pdf`);
+    toast("PDF ডাউনলোড হয়েছে");
+  }catch(e){toast("PDF তৈরি করা গেল না — ‘প্রিন্ট করুন’ চাপুন, তারপর ‘PDF হিসেবে সংরক্ষণ’ বেছে নিন");}
+  btn.textContent=old;btn.disabled=false;
+}
 
 /* ================= EVIDENCE ================= */
-const EV=[
- {k:"shot",t:"স্ক্রিনশট",s:["অ্যান্ড্রয়েডে পাওয়ার ও ভলিউম কমানোর বোতাম একসাথে চাপুন; আইফোনে পাশের বোতাম ও ভলিউম বাড়ানোর বোতাম একসাথে চাপুন।","চ্যাটের স্ক্রিনশটে প্রতারকের নাম, ছবি ও প্রতিটি মেসেজের সময় যেন দেখা যায়।","লম্বা চ্যাট হলে শুরু থেকে শেষ পর্যন্ত ধারাবাহিকভাবে একাধিক স্ক্রিনশট নিন — মাঝের কোনোটা বাদ দেবেন না।","কল তালিকার স্ক্রিনশট নিন, যাতে নম্বর, তারিখ ও সময় দেখা যায়।","ছবিগুলো ফোনের একটি আলাদা ফোল্ডারে এবং গুগল ড্রাইভ বা অন্য কোথাও কপি করে রাখুন।"]},
- {k:"link",t:"লিংক ও প্রোফাইল",s:["প্রতারকের ফেসবুক প্রোফাইলে যান → নামের পাশে তিন বিন্দু (⋯) → ‘লিংক কপি করুন’।","কপি করা লিংকটি নিজের কাছে একটি নোটে বা নিজেকে মেসেজ করে সংরক্ষণ করুন।","শুধু নাম যথেষ্ট নয় — নাম বদলানো যায়, কিন্তু প্রোফাইল লিংক সহজে বদলায় না।","ভুয়া ওয়েবসাইট হলে ব্রাউজারের ঠিকানা বার থেকে পুরো ঠিকানা কপি করে রাখুন এবং পেজের স্ক্রিনশট নিন।","প্রতারকেরা প্রায়ই দ্রুত আইডি বন্ধ করে দেয় — তাই দেরি না করে এখনই সংরক্ষণ করুন।"]},
- {k:"trx",t:"লেনদেন নম্বর",s:["বিকাশ, নগদ বা রকেট থেকে টাকা পাঠালে যে এসএমএস আসে, তাতে লেনদেন নম্বর থাকে — সেটির স্ক্রিনশট নিন।","অ্যাপের ‘লেনদেনের তালিকা’ বা ‘স্টেটমেন্ট’ অংশ থেকেও লেনদেনের বিস্তারিত স্ক্রিনশট নিন।","লিখে রাখুন: টাকার পরিমাণ, তারিখ ও সময়, যে নম্বরে পাঠিয়েছেন, এবং লেনদেন নম্বর।","ব্যাংক কার্ড হলে অনলাইন ব্যাংকিং বা ব্যাংক স্টেটমেন্টের সংশ্লিষ্ট লাইনটি সংরক্ষণ করুন।","হেল্পলাইনে কল করলে তারা যে অভিযোগ নম্বর দেয়, সেটিও লিখে রাখুন।"]},
- {k:"report",t:"অভিযোগ করবেন যেভাবে",s:["সব প্রমাণ (স্ক্রিনশট, লিংক, লেনদেন নম্বর) একসাথে গুছিয়ে নিন; সম্ভব হলে প্রিন্ট করুন।","থানায় গিয়ে সাধারণ ডায়েরি (জিডি) বা লিখিত অভিযোগ দিন। জাতীয় পরিচয়পত্র সঙ্গে নিন।","অভিযোগে ঘটনার তারিখ, সময়, কীভাবে যোগাযোগ হলো, কত টাকা ক্ষতি হলো — সব পরিষ্কার লিখুন। এই অ্যাপের ‘অভিযোগের খসড়া’ ব্যবহার করতে পারেন।","জিডি বা অভিযোগের নম্বরসহ রিসিভ কপি অবশ্যই নিন।","সাইবার পুলিশ সেন্টার বা (নারী হলে) পুলিশ সাইবার সাপোর্ট ফর উইমেন-এ হেল্পলাইন বা তাদের ফেসবুক পেজের মাধ্যমেও অভিযোগ করা যায়।","টাকা সংক্রান্ত হলে সেবাদাতা ও প্রয়োজনে বাংলাদেশ ব্যাংকেও আলাদা অভিযোগ দিন।"]},
- {k:"rights",t:"আপনার অধিকার",s:["যে কেউ থানায় সাধারণ ডায়েরি (জিডি) করতে পারেন — এর জন্য কোনো ফি লাগে না।","বেশিরভাগ এলাকায় এখন পুলিশের ‘অনলাইন জিডি’ অ্যাপ বা ওয়েবসাইটের মাধ্যমে ঘরে বসেই জিডি করা যায়। প্রথমবার অ্যাপে নিবন্ধন করতে হয়; সমস্যা হলে সহায়তা নম্বর ০১৩২০০০১৪২৮।","জিডি করার পর জিডি নম্বর ও রিসিভ কপি পাওয়া আপনার অধিকার — এটি দিয়ে পরে অগ্রগতি জানতে পারবেন।","থানায় সহায়তা না পেলে ৯৯৯-এ জানান বা জেলার পুলিশ সুপার কার্যালয়ে যোগাযোগ করুন।","ব্ল্যাকমেইল বা হয়রানির অভিযোগে আপনি পরিচয় গোপন রাখার অনুরোধ করতে পারেন; নারীদের জন্য পুলিশ সাইবার সাপোর্ট ফর উইমেন গোপনীয়তা বজায় রাখে।","এই তথ্য সাধারণ ধারণার জন্য — মামলা বা আইনি পদক্ষেপের আগে আইনজীবীর পরামর্শ নিন।"]}
-];
+const EV=D.evidence_guides;
 
 /* ================= 2FA ================= */
-const FA={
- fb:{t:"ফেসবুক",s:["ফেসবুক অ্যাপ খুলে প্রোফাইল ছবি বা মেনুতে চাপ দিন।","‘সেটিংস ও গোপনীয়তা’ → ‘সেটিংস’ → ‘অ্যাকাউন্টস সেন্টার’-এ যান।","‘পাসওয়ার্ড ও নিরাপত্তা’ → ‘দুই ধাপের যাচাই’ বেছে নিন।","আপনার অ্যাকাউন্ট বেছে নিয়ে ‘অথেনটিকেটর অ্যাপ’ পদ্ধতি নিন (এসএমএসের চেয়ে নিরাপদ)।","গুগল অথেনটিকেটর অ্যাপে কোড স্ক্যান করে ছয় সংখ্যার কোড দিয়ে নিশ্চিত করুন।","‘রিকভারি কোড’ লিখে নিরাপদ জায়গায় (কাগজে) রেখে দিন।"]},
- wa:{t:"হোয়াটসঅ্যাপ",s:["হোয়াটসঅ্যাপ খুলে তিন বিন্দু (⋮) → ‘সেটিংস’-এ যান।","‘অ্যাকাউন্ট’ → ‘দুই ধাপের যাচাই’ বেছে নিন।","‘চালু করুন’ চাপুন এবং মনে রাখার মতো একটি ছয় সংখ্যার পিন দিন।","একটি ইমেইল ঠিকানা দিন, যাতে পিন ভুলে গেলে রিসেট করা যায়।","‘সেটিংস’ → ‘লিংকড ডিভাইস’-এ গিয়ে অচেনা কোনো ডিভাইস থাকলে লগআউট করুন।","কাউকে কখনো হোয়াটসঅ্যাপের ছয় সংখ্যার যাচাই কোড বলবেন না।"]},
- gm:{t:"জিমেইল",s:["জিমেইল অ্যাপে প্রোফাইল ছবি → ‘আপনার গুগল অ্যাকাউন্ট ম্যানেজ করুন’-এ যান।","‘নিরাপত্তা’ ট্যাব খুলুন।","‘গুগলে কীভাবে সাইন ইন করেন’ অংশে ‘দুই ধাপের যাচাই’ চাপুন।","নির্দেশনা অনুসরণ করে ফোন নম্বর যাচাই করুন এবং চালু করুন।","অতিরিক্ত নিরাপত্তার জন্য ‘অথেনটিকেটর’ বা ‘পাসকি’ যোগ করুন।","‘ব্যাকআপ কোড’ নিয়ে কাগজে লিখে নিরাপদে রাখুন।","একই পেজে ‘আপনার ডিভাইস’ অংশে অচেনা ডিভাইস থাকলে সরিয়ে দিন।"]}
-};
+const FA=D.twofa;
 
 /* ================= CHECKER ================= */
-const QS=[
- {q:"কেউ কি আপনার ওটিপি, পিন বা পাসওয়ার্ড চাইছে?",w:10},
- {q:"অচেনা লিংকে চাপ দিতে, অ্যাপ নামাতে বা স্ক্রিন শেয়ার করতে বলছে?",w:6},
- {q:"আগে টাকা পাঠাতে বলছে (ফি, চার্জ, ট্যাক্স, ডেলিভারি খরচ)?",w:6},
- {q:"সাধারণ মোবাইল নম্বর থেকে ব্যাংক, বিকাশ, অফিস বা পুলিশ পরিচয় দিচ্ছে?",w:5},
- {q:"তাড়াহুড়া করছে বা ভয় দেখাচ্ছে (অ্যাকাউন্ট বন্ধ, মামলা, গ্রেপ্তার)?",w:4},
- {q:"অপ্রত্যাশিত পুরস্কার, লটারি বা অল্প কাজে বেশি আয়ের প্রস্তাব?",w:4},
- {q:"‘ভুল করে টাকা চলে গেছে, ফেরত দিন’ বলছে?",w:4},
- {q:"আত্মীয় বা বন্ধু পরিচয়ে নতুন নম্বর বা আইডি থেকে জরুরি টাকা চাইছে?",w:4},
- {q:"পরিচয়পত্রের ছবি, সেলফি বা আঙুলের ছাপ চাইছে?",w:4},
- {q:"বিষয়টা কাউকে না জানাতে বা গোপন রাখতে বলছে?",w:3}
-];
+const QS=D.questions;
 
 /* ================= ARTICLES & FAQ ================= */
-const CONTACT="mdrabiulislam0608@gmail.com";
-const ART=[
- {t:"ওটিপি ও পিন কেন কাউকে বলবেন না",p:["ওটিপি হলো একবারের গোপন চাবি। আপনার অ্যাকাউন্টে কেউ ঢুকতে বা টাকা তুলতে চাইলে সেই চাবি লাগে — তাই প্রতারকেরা নানা গল্প বানিয়ে এটাই চায়।","বিকাশ, নগদ, রকেট, ব্যাংক, পুলিশ বা মোবাইল অপারেটর — কেউই কখনো ফোনে আপনার ওটিপি বা পিন চায় না।","‘ভুল করে আপনার নম্বরে কোড গেছে’, ‘ক্যাশব্যাক পেতে কোড বলুন’, ‘অ্যাকাউন্ট চালু রাখতে কোড দিন’ — এগুলো সবই প্রতারণার পরিচিত কথা।","মনে রাখার সহজ নিয়ম: কোড আপনার, কোড শুধু আপনিই ব্যবহার করবেন।"]},
- {t:"শক্তিশালী পাসওয়ার্ড বানানোর সহজ কৌশল",p:["পাসওয়ার্ড যত লম্বা, তত নিরাপদ। কমপক্ষে ১২ অক্ষর রাখুন।","তিন-চারটি এলোমেলো শব্দ জুড়ে দিন এবং মাঝে সংখ্যা ও চিহ্ন যোগ করুন — লম্বা হবে, কিন্তু মনে রাখা সহজ।","নিজের নাম, জন্মসাল, মোবাইল নম্বর বা ‘১২৩৪৫৬’ ধরনের পাসওয়ার্ড কখনো ব্যবহার করবেন না।","প্রতিটি অ্যাকাউন্টে আলাদা পাসওয়ার্ড দিন — একটি ফাঁস হলেও বাকিগুলো নিরাপদ থাকবে।","সবচেয়ে জরুরি অ্যাকাউন্টে (ইমেইল, ফেসবুক, হোয়াটসঅ্যাপ) দুই ধাপের যাচাই চালু করুন।"]},
- {t:"ভুয়া লিংক ও ওয়েবসাইট চেনার উপায়",p:["লিংকে চাপ দেওয়ার আগে থামুন: মেসেজটি কি তাড়াহুড়া করাচ্ছে, ভয় দেখাচ্ছে বা লোভ দেখাচ্ছে?","ওয়েবসাইটের ঠিকানা ভালো করে দেখুন — আসল নামের সাথে অতিরিক্ত অক্ষর, সংখ্যা বা অদ্ভুত শেষাংশ থাকলে সন্দেহ করুন।","লগইন করতে বললে লিংক থেকে নয়, সরাসরি অফিসিয়াল অ্যাপ বা নিজে টাইপ করা ঠিকানা থেকে ঢুকুন।","অচেনা লিংক থেকে কখনো অ্যাপ (এপিকে ফাইল) নামাবেন না।","ভুল করে তথ্য দিয়ে ফেললে সঙ্গে সঙ্গে ‘অচেনা লিংকে চাপ দিয়েছি’ গাইড অনুসরণ করুন।"]},
- {t:"সামাজিক মাধ্যমে নিজেকে সুরক্ষিত রাখুন",p:["ফোন নম্বর, ঠিকানা, জন্মতারিখ ও বন্ধু তালিকা ‘শুধু আমি’ বা ‘বন্ধুরা’ করে রাখুন।","অচেনা মানুষের বন্ধুত্বের অনুরোধ গ্রহণ করার আগে ভাবুন — ভুয়া আইডি দিয়েই অনেক প্রতারণা শুরু হয়।","অপরিচিত কারো সাথে ভিডিও কলে বা মেসেজে ব্যক্তিগত ছবি শেয়ার করবেন না।","ভ্রমণের সময় ‘এখন বাড়ির বাইরে’ ধরনের পোস্ট ফিরে এসে দিন।","মাঝে মাঝে ‘কোথায় লগইন আছে’ অংশ দেখে অচেনা ডিভাইস সরিয়ে দিন।"]},
- {t:"এআই দিয়ে কণ্ঠ ও চেহারা নকল — সতর্ক থাকুন",p:["এখন কৃত্রিম বুদ্ধিমত্তা দিয়ে অল্প কিছু ভিডিও বা ভয়েস থেকেই কারো কণ্ঠ, এমনকি ভিডিওতে চেহারাও নকল করা যায়।","তাই ‘আমি বিপদে আছি, এখনই টাকা পাঠাও’ ধরনের কল এলে কণ্ঠ শুনে নয়, যাচাই করে বিশ্বাস করুন।","কল কেটে পরিচিত পুরোনো নম্বরে নিজে ফোন করুন।","পরিবারে একটি গোপন ‘সংকেত শব্দ’ ঠিক করে রাখুন — বিপদের কলে সেটি জিজ্ঞেস করুন।","নিজের ও সন্তানের ভিডিও, কণ্ঠ ও ফোন নম্বর সবার জন্য খোলা রাখবেন না।"]},
- {t:"শিশুদের অনলাইন নিরাপত্তা — অভিভাবকদের জন্য",p:["সন্তানের সাথে খোলামেলা কথা বলুন, যাতে অনলাইনে কিছু খারাপ ঘটলে সে ভয় না পেয়ে আপনাকে জানায়।","বয়স অনুযায়ী অ্যাপ ও গেম দিন; গুগল ফ্যামিলি লিংক দিয়ে সময় ও অ্যাপ নিয়ন্ত্রণ করতে পারেন।","শেখান: অপরিচিতের সাথে কথা বলা, ছবি পাঠানো বা দেখা করা যাবে না।","স্কুলের নাম, ঠিকানা বা নিয়মিত যাতায়াতের তথ্য যেন সামাজিক মাধ্যমে না দেয়।","বিপদ হলে চাইল্ড হেল্পলাইন ১০৯৮-এ কল করুন এবং ‘শিশুর অনলাইন নিরাপত্তা’ গাইড দেখুন।"]},
- {t:"মোবাইল ব্যাংকিং নিরাপদে ব্যবহারের নিয়ম",p:["পিন নিয়মিত বদলান এবং কারো সামনে পিন দেবেন না।","অ্যাপ শুধু প্লে স্টোর বা অ্যাপ স্টোর থেকে নামান।","টাকা পাঠানোর আগে নম্বর দুবার মিলিয়ে নিন।","‘ভুল করে টাকা গেছে’ বললে নিজের ব্যালেন্স যাচাই করুন; ফেরত দিতে হলে হেল্পলাইনের মাধ্যমে দিন।","বিকাশের অফিসিয়াল নম্বর ১৬২৪৭, নগদের ১৬১৬৭, রকেটের ১৬২১৬। তবে প্রতারকেরা এই নম্বরগুলোও নকল করে কল করতে পারে — তাই নম্বর যা-ই দেখাক, কেউ পিন বা কোড চাইলে কল কেটে নিজে হেল্পলাইনে ফোন করুন।"]}
-];
-const FAQ=[
- ["সাইবারতরী কি বিনামূল্যে?","হ্যাঁ। সব সেবা সম্পূর্ণ বিনামূল্যে এবং বিজ্ঞাপনমুক্ত।"],
- ["আমার তথ্য কি কোথাও পাঠানো হয়?","না। আপনার টিক চিহ্ন, ফর্মের লেখা বা পাসওয়ার্ড কিছুই কোথাও পাঠানো হয় না — যা সংরক্ষিত হয়, তা শুধু আপনার নিজের ব্রাউজারে থাকে।"],
- ["এটি কি পুলিশ বা সরকারের অফিসিয়াল সেবা?","না। সাইবারতরী একটি স্বাধীন সচেতনতা উদ্যোগ। অভিযোগ করতে হবে সরাসরি থানা, সাইবার পুলিশ বা সংশ্লিষ্ট প্রতিষ্ঠানে — এখানে দেওয়া হেল্পলাইন ও খসড়া সেই কাজ সহজ করে।"],
- ["সাইবারতরী কি আমার হারানো টাকা ফেরত এনে দেবে?","না, আমরা টাকা উদ্ধার করি না। কেউ ‘টাকা উদ্ধার করে দেব’ বলে টাকা চাইলে সেটিও প্রতারণা। দ্রুত সেবাদাতা ও পুলিশকে জানালে টাকা আটকানোর সম্ভাবনা বাড়ে।"],
- ["হেল্পলাইন নম্বরগুলো কি সঠিক?","নম্বরগুলো সরকারি ও প্রাতিষ্ঠানিক উৎস থেকে যাচাই করা এবং প্রতিটি পাতায় সর্বশেষ যাচাইয়ের তারিখ দেওয়া আছে। তবু নম্বর পরিবর্তন হতে পারে — ভুল পেলে আমাদের জানান।"],
- ["প্রতিষ্ঠানে প্রশিক্ষণ নিতে চাইলে কী করব?","‘প্রশিক্ষণ’ পাতায় ফর্ম পূরণ করে অনুরোধ পাঠান।"]
-];
+const CONTACT=D.site.contact;
+const ART=D.articles;
+const FAQ=D.faq;
+
+/* ================= VISUAL HELPERS ================= */
+const COL=Object.fromEntries(CATS.map(c=>[c.id,c.color]));
+const SHORT=Object.fromEntries(Object.entries(HL).map(([k,v])=>[k,v.short||v.n]));
+const splitStep=h=>{const m=h.match(/^<b>([\s\S]*?)<\/b>\s*([\s\S]*)$/);return m?[m[1].replace(/।$/,""),m[2].replace(/^[—–-]\s*/,"")]:[h,""];};
 
 /* ================= ALERTS (newest first — add new ones at the top) ================= */
-const ALERTS=[
- {d:"আগস্ট ২০২৬",t:"ব্যাংক, বিকাশ ও মোবাইল অপারেটর পরিচয়ে ওটিপি প্রতারণা বাড়ছে",p:"প্রতারকেরা ব্যাংক, বিকাশ, নগদ, রকেট, মোবাইল অপারেটর এবং বিভিন্ন সরকারি-বেসরকারি প্রতিষ্ঠানের প্রতিনিধি সেজে ফোন করে ওটিপি নিচ্ছে। যে পরিচয়ই দিক, কোড চাইলে কল কেটে দিন।",s:"দ্য ডেইলি অবজারভার, ৩১ আগস্ট ২০২৬",c:"money"},
- {d:"নভেম্বর ২০২৫",t:"৯৯৯ নম্বর নকল করে পিন চাওয়া হচ্ছে",p:"জাতীয় জরুরি সেবা ৯৯৯-এর নম্বর নকল (ক্লোন) করে ফোন করে মোবাইল ব্যাংকিংয়ের পিন চাওয়া বা ‘মামলা হয়েছে’ বলে টাকা চাওয়া হচ্ছে। পুলিশ জানিয়েছে, ৯৯৯ কখনো পিন বা ব্যাংকের তথ্য চায় না।",s:"পুলিশ সদর দপ্তর, বাসস, ৫ নভেম্বর ২০২৫",c:"voice"},
- {d:"সাম্প্রতিক",t:"অফিসিয়াল নম্বরও নকল করা যায়",p:"প্রতারকেরা বিকাশের হেল্পলাইন, পুলিশ কর্মকর্তা, ইউএনও বা জেলা প্রশাসকের নম্বর নকল করে কল করার ঘটনা ঘটেছে। স্ক্রিনে চেনা নম্বর দেখালেই বিশ্বাস করবেন না — পিন, কোড বা টাকা চাইলে কল কেটে নিজে যোগাযোগ করুন।",s:"ডিএমপি, প্রথম আলো ও বিডিনিউজ২৪-এর প্রতিবেদন",c:"voice"},
- {d:"সাম্প্রতিক",t:"পুলিশ ও সরকারি কর্মকর্তার ছবি দিয়ে ভুয়া আইডি",p:"সামাজিক মাধ্যমে ঊর্ধ্বতন পুলিশ বা সরকারি কর্মকর্তার নাম ও ছবি ব্যবহার করে মেসেজ পাঠিয়ে টাকা বা সুবিধা চাওয়া হচ্ছে। প্রোফাইলে কর্মকর্তার ছবি থাকা মানেই আইডিটি তার নয়।",s:"পুলিশ সদর দপ্তর, দ্য ফাইন্যান্সিয়াল এক্সপ্রেস",c:"bully"},
- {d:"সাম্প্রতিক",t:"ট্রাফিক মামলার ভুয়া জরিমানার এসএমএস",p:"ডিজিটাল ট্রাফিক মামলার জরিমানা দিতে বলে ভুয়া এসএমএস ও লিংক পাঠানো হচ্ছে। ডিএমপির ট্রাফিক বিভাগ জানিয়েছে, তারা কখনো পিন, পাসওয়ার্ড বা ওটিপি চায় না।",s:"ঢাকা মেট্রোপলিটন পুলিশ, বিডিনিউজ২৪",c:"link"}
-];
+const ALERTS=D.alerts;
 
 /* ================= GUIDE PAGES, ANALYTICS ================= */
-const SLUG={social:"facebook-social-media-hack",money:"bkash-nagad-bank-protarona",malware:"mobile-virus-ransomware",phone:"phone-harano-churi",blackmail:"online-blackmail-humki",breach:"password-data-breach",job:"vuya-chakri-biniyog-lottery",shop:"online-shopping-protarona",bully:"vuya-id-hoyrani-bullying",link:"ochena-link",sim:"sim-jaliyati",voice:"vuya-attiyo-police-call",page:"facebook-page-youtube-hack",romance:"prem-bondhutto-protarona",pc:"office-computer-ransomware",child:"shishur-online-nirapotta"};
+const SLUG=Object.fromEntries(CATS.map(c=>[c.id,c.slug]));
 const siteBase=()=>location.href.split("#")[0].replace(/index\.html$/,"");
 const guideUrl=c=>siteBase()+""+SLUG[c.id]+".html";
 /* Visitor counting (optional, privacy-friendly, no cookies): create a free GoatCounter account and put its code here, e.g. "cybertori" */
-const GOATCOUNTER_CODE="";
+const GOATCOUNTER_CODE=D.site.goatcounter||"";
 const hosted=()=>/^https:$/.test(location.protocol)&&!/claude\.(ai|site)|claudeusercontent/.test(location.hostname);
 function track(path,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path,title:title||path,event:true});}catch(e){}}
 if(GOATCOUNTER_CODE&&hosted()){const sc=document.createElement("script");sc.async=true;sc.src="https://gc.zgo.at/count.js";sc.dataset.goatcounter="https://"+GOATCOUNTER_CODE+".goatcounter.com/count";sc.dataset.goatcounterSettings='{"no_onload":true}';sc.onload=()=>track("/"+(location.hash||"#home").slice(1),document.title);document.head.appendChild(sc);}
@@ -962,9 +743,11 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-nav]");if(
 /* ================= HOME ================= */
 function progress(c){const d=st.get("done_"+c.id,[]).length;return d?`<span class="pg">${bn(c.steps.length)}টির মধ্যে ${bn(d)}টি ধাপ সম্পন্ন</span>`:"";}
 function renderHome(){
-  $("#cats").innerHTML=CATS.filter(c=>c.main).map(c=>`<button class="cat" data-cat="${c.id}"><span class="ico">${svg(c.id)}</span><b>${c.title}</b>${progress(c)}</button>`).join("");
-  $("#more").innerHTML=CATS.filter(c=>!c.main).map(c=>`<button data-cat="${c.id}"><span class="ico">${svg(c.id,22)}</span><span style="flex:1"><b>${c.title}</b><span class="s">${c.sub}</span>${progress(c)}</span>${CHEV}</button>`).join("");
+  const card=c=>`<button class="cat" data-cat="${c.id}" style="--c:${COL[c.id]}"><span class="ico">${svg(c.id)}</span><b>${c.title}</b>${progress(c)}</button>`;
+  $("#cats").innerHTML=CATS.filter(c=>c.main).map(card).join("");
+  $("#more").innerHTML=CATS.filter(c=>!c.main).map(card).join("");
 }
+$("#urgSay").onclick=e=>speak("প্রথম ৫ মিনিটে এই তিনটি কাজ করুন। এক, যোগাযোগ বন্ধ করুন। কল কেটে দিন, প্রতারকের মেসেজের উত্তর দেবেন না। দুই, কোনো কোড, পিন বা টাকা দেবেন না, যত চাপই দিক। তিন, স্ক্রিনশট নিন, তারপর আপনার পরিস্থিতি বেছে নিন। জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।",e.currentTarget);
 $("#urgList").innerHTML=URG.map(u=>`<button data-cat="${u.c}"><span class="ico r">${svg(u.c)}</span><span style="flex:1"><b>${u.t}</b><span class="s">${u.d}</span></span>${CHEV}</button>`).join("");
 
 /* search */
@@ -983,15 +766,17 @@ function renderDetail(c){
   const done=st.get("done_"+c.id,[]);
   $("#v-detail").innerHTML=`
    <div class="card"><span class="tag ${c.urgent?'red':'calm'}">${c.urgent?'জরুরি — এখনই শুরু করুন':'ধাপে ধাপে করুন'}</span>
-    <h4><span class="ico">${svg(c.id)}</span>${c.title}</h4><p class="muted" style="margin:0 0 12px">${c.intro}</p>
-    <div class="row"><button class="btn line" data-say>শুনুন</button><button class="btn line" id="dShare">পরিবারকে পাঠান</button></div></div>
+    <h4><span class="ico" style="background:color-mix(in srgb,${COL[c.id]} 14%,transparent);color:${COL[c.id]}">${svg(c.id)}</span>${c.title}</h4><p class="muted" style="margin:0">${c.intro}</p>
+    <div class="calls">${c.hl.filter(k=>HL[k].t).slice(0,3).map(k=>`<a href="tel:${HL[k].t}">${CALL}<span>${SHORT[k]||HL[k].n}<small>${bn(HL[k].t)}</small></span></a>`).join("")}</div>
+    <div class="qa"><button class="btn line" data-say>শুনুন</button><button class="btn line" id="dShare">পরিবারকে পাঠান</button></div></div>
    <div class="card"><h4>করণীয় তালিকা</h4>
     <div class="bar"><i id="dBar"></i></div><p class="muted" id="dTxt" style="margin:0 0 4px"></p>
-    <ol class="steps" id="dSteps">${c.steps.map((s,i)=>`<li class="step ${done.includes(i)?'done':''}"><input type="checkbox" id="s${i}" data-i="${i}" ${done.includes(i)?'checked':''}><label for="s${i}"><span class="n">ধাপ ${bn(i+1)}</span><span class="t">${s}</span></label></li>`).join("")}</ol>
+    <ol class="steps" id="dSteps">${c.steps.map((s,i)=>`<li class="step ${done.includes(i)?'done':''}"><input type="checkbox" id="s${i}" data-i="${i}" ${done.includes(i)?'checked':''}><div style="flex:1"><label for="s${i}"><span class="n">ধাপ ${bn(i+1)}</span><span class="h t">${splitStep(s)[0]}</span></label>${splitStep(s)[1]?`<button class="tg" data-tg="${i}">বিস্তারিত ▾</button><span class="more t" id="m${i}" hidden>${splitStep(s)[1]}</span>`:""}</div></li>`).join("")}</ol>
     ${c.links?`<div class="row" style="margin-top:8px">${c.links.map(l=>`<a class="btn navy" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div>`:""}
     ${c.tip?`<p class="muted" style="margin:12px 0 0">টিপস: ${c.tip}</p>`:""}
    </div>
-   <div class="warn"><h4><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>কী করবেন না (সতর্কতা)</h4><ul>${c.donts.map(d=>`<li>${d}</li>`).join("")}</ul></div>
+   <div class="warn"><h4><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>কী করবেন না (সতর্কতা)</h4><ul class="nolist">${c.donts.map(d=>`<li><span>${d}</span></li>`).join("")}</ul></div>
+   ${c.evidence?`<div class="card"><h4>প্রমাণ সংগ্রহ — যা সংরক্ষণ করবেন</h4><ul class="evd">${c.evidence.map(x=>`<li><span>${x}</span></li>`).join("")}</ul><button class="btn line" data-nav="evidence" style="margin-top:8px">স্ক্রিনশট ও লিংক রাখার নিয়ম</button></div>`:""}
    <div class="card"><h4>যাদের সাথে যোগাযোগ করবেন</h4>${c.hl.map(hlHTML).join("")}</div>
    <div class="card"><div class="helpful"><b style="margin-right:6px">এই গাইড কি কাজে লেগেছে?</b><button class="btn line" data-help="yes">হ্যাঁ</button><button class="btn line" data-help="no">না</button></div><p class="muted" id="hMsg" style="margin:8px 0 0" hidden></p></div>
    <div class="row" style="margin-bottom:8px"><button class="btn navy" id="dComp">অভিযোগের খসড়া তৈরি করুন</button><button class="btn line" data-nav="evidence">প্রমাণ সংগ্রহের নিয়ম</button><button class="btn line" id="dReset">টিক মুছে ফেলুন</button></div>`;
@@ -999,6 +784,7 @@ function renderDetail(c){
   const upd=()=>{const d=st.get("done_"+c.id,[]);$("#dBar").style.width=(d.length/c.steps.length*100)+"%";$("#dTxt").textContent=d.length===c.steps.length?"সব ধাপ সম্পন্ন হয়েছে। নিজের যত্ন নিন।":`${bn(c.steps.length)}টির মধ্যে ${bn(d.length)}টি ধাপ সম্পন্ন`;};
   $("#dSteps").addEventListener("change",e=>{const i=+e.target.dataset.i;let d=st.get("done_"+c.id,[]);d=e.target.checked?[...new Set(d.concat(i))]:d.filter(x=>x!==i);st.set("done_"+c.id,d);e.target.closest(".step").classList.toggle("done",e.target.checked);upd();if(e.target.checked)toast("চমৎকার — পরের ধাপে যান");});
   $("#dReset").onclick=()=>{st.set("done_"+c.id,[]);renderDetail(c);};
+  $("#dSteps").addEventListener("click",e=>{const b=e.target.closest("[data-tg]");if(!b)return;const m=$("#m"+b.dataset.tg);m.hidden=!m.hidden;b.textContent=m.hidden?"বিস্তারিত ▾":"কম দেখান ▴";});
   $("#dShare").onclick=()=>shareText(fullText()+"\n\nবিস্তারিত: "+guideUrl(c)+"\n— সাইবারতরী");
   const hv=st.get("help_"+c.id,null);
   const hShow=v=>{const m=$("#hMsg");m.hidden=false;m.innerHTML=v==="yes"?"ধন্যবাদ! পরিচিতদের সাথে শেয়ার করলে তারাও উপকৃত হবেন।":`দুঃখিত। কোথায় সমস্যা হয়েছে জানালে আমরা গাইডটি উন্নত করব — <a href="mailto:${CONTACT}?subject=${encodeURIComponent("গাইড নিয়ে মতামত: "+c.title)}">মতামত পাঠান</a>।`;document.querySelectorAll("[data-help]").forEach(b=>b.classList.toggle("navy",b.dataset.help===v));};
@@ -1009,21 +795,29 @@ function renderDetail(c){
   upd();
 }
 
-/* ================= CHECKER ================= */
-let ans=st.get("ck",{});
-function renderCk(){
-  $("#ckQ").innerHTML=QS.map((x,i)=>`<div class="q"><p>${bn(i+1)}. ${x.q}</p><div class="yn"><button data-q="${i}" data-a="y" class="${ans[i]==='y'?'y':''}">হ্যাঁ</button><button data-q="${i}" data-a="n" class="${ans[i]==='n'?'n':''}">না</button></div></div>`).join("");
-  const n=Object.keys(ans).length;
-  if(!n){$("#ckRes").innerHTML="";return;}
-  const s=QS.reduce((a,x,i)=>a+(ans[i]==='y'?x.w:0),0);
-  let c,h,b;
-  if(ans[0]==='y'||s>=8){c="high";h="খুব সম্ভবত প্রতারণা!";b="এখনই যোগাযোগ বন্ধ করুন। কোনো কোড, পিন, ছবি বা টাকা দেবেন না। নিশ্চিত হতে চাইলে সংশ্লিষ্ট প্রতিষ্ঠানের অফিসিয়াল হেল্পলাইনে নিজে কল করুন।";}
-  else if(s>=4){c="mid";h="সন্দেহজনক — সাবধান";b="কয়েকটি বিপদ সংকেত আছে। কিছু করার আগে বিশ্বস্ত কারো সাথে কথা বলুন এবং অফিসিয়াল উৎস থেকে যাচাই করুন।";}
-  else{c="low";h="বড় কোনো বিপদ সংকেত পাওয়া যায়নি";b="তবুও সতর্ক থাকুন — কেউ পরে কোড বা টাকা চাইলে সঙ্গে সঙ্গে থেমে যান।";}
-  $("#ckRes").innerHTML=`<div class="res ${c}"><h4>${h}</h4><p style="margin:0 0 6px">${b}</p><p class="muted" style="margin:0 0 10px">${bn(QS.length)}টির মধ্যে ${bn(n)}টি প্রশ্নের উত্তর দিয়েছেন।</p>${c!=='low'?`<div class="row"><a class="btn red" href="tel:999">৯৯৯-এ কল করুন</a><button class="btn line" data-nav="examples">নমুনার সাথে মিলিয়ে দেখুন</button></div>`:""}</div>`;
+/* ================= CHECKER (wizard) ================= */
+let ans=st.get("ck",{}),qi=Math.min(st.get("ckI",0),QS.length);
+const YES='<svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>',NO='<svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',UNK='<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 17h.01"/></svg>';
+function verdict(){
+  const n=Object.keys(ans).length,s=QS.reduce((a,x,i)=>a+(ans[i]==='y'?x.w:0),0);
+  if(ans[0]==='y')return{c:"high",h:"⚠️ সতর্ক থাকুন! এটি নিশ্চিতভাবে প্রতারণা।",b:"কোনো অবস্থাতেই ওটিপি, পিন বা পাসওয়ার্ড দেবেন না। এখনই কল কেটে দিন বা যোগাযোগ বন্ধ করুন।",n};
+  if(s>=8)return{c:"high",h:"⚠️ খুব সম্ভবত প্রতারণা!",b:"যোগাযোগ বন্ধ করুন। কোনো কোড, ছবি বা টাকা দেবেন না। নিশ্চিত হতে চাইলে প্রতিষ্ঠানের অফিসিয়াল হেল্পলাইনে নিজে কল করুন।",n};
+  if(s>=4)return{c:"mid",h:"সন্দেহজনক — সাবধান",b:"কয়েকটি বিপদ সংকেত আছে। কিছু করার আগে বিশ্বস্ত কারো সাথে কথা বলুন এবং অফিসিয়াল উৎস থেকে যাচাই করুন।",n};
+  if(!n)return{c:"idle",h:"প্রশ্নের উত্তর দিন",b:"প্রতিটি উত্তরের সাথে সাথে এখানে ফলাফল দেখাবে।",n};
+  return{c:"low",h:n>=QS.length?"বড় কোনো বিপদ সংকেত পাওয়া যায়নি":"এখন পর্যন্ত বড় বিপদ সংকেত নেই",b:"তবুও সতর্ক থাকুন — কেউ পরে কোড বা টাকা চাইলে সঙ্গে সঙ্গে থেমে যান।",n};
 }
-$("#ckQ").addEventListener("click",e=>{const b=e.target.closest("[data-q]");if(!b)return;ans[b.dataset.q]=b.dataset.a;st.set("ck",ans);renderCk();});
-$("#ckReset").onclick=()=>{ans={};st.set("ck",ans);renderCk();window.scrollTo(0,0);};
+function renderCk(){
+  const v=verdict();
+  $("#ckRes").innerHTML=`<div class="res ${v.c}"><p class="big">${v.h}</p><p style="margin:0 0 8px">${v.b}</p><div class="bar" style="margin:6px 0"><i style="width:${v.n/QS.length*100}%"></i></div><p class="muted" style="margin:0 0 ${v.c==='high'||v.c==='mid'?'10px':'0'}">${bn(QS.length)}টির মধ্যে ${bn(v.n)}টি প্রশ্নের উত্তর দিয়েছেন</p>${v.c==='high'||v.c==='mid'?`<div class="row"><a class="btn red" href="tel:999">৯৯৯-এ কল করুন</a><button class="btn line" data-nav="examples">নমুনার সাথে মেলান</button><button class="btn line" data-cat="money">টাকা চলে গেলে কী করবেন</button></div>`:""}</div>`;
+  if(qi>=QS.length){$("#ckQ").innerHTML=`<p class="qn">সব প্রশ্ন শেষ</p><h4 class="qq">${v.c==='low'?'ধন্যবাদ! তবুও অচেনা কাউকে কখনো কোড বা টাকা দেবেন না।':'উপরের পরামর্শ মেনে চলুন এবং প্রয়োজনে অভিযোগ করুন।'}</h4><div class="row"><button class="btn navy" data-nav="complaint">অভিযোগের খসড়া</button><button class="btn line" data-nav="evidence">হেল্পলাইন</button></div>`;}
+  else{const x=QS[qi],a=ans[qi];
+    $("#ckQ").innerHTML=`<p class="qn">প্রশ্ন ${bn(qi+1)} / ${bn(QS.length)}</p><h4 class="qq">${x.q}</h4><div class="yn3"><button class="y ${a==='y'?'sel':''}" data-a="y">${YES}হ্যাঁ</button><button class="n ${a==='n'?'sel':''}" data-a="n">${NO}না</button><button class="u ${a==='u'?'sel':''}" data-a="u">${UNK}জানি না</button></div>`;}
+  $("#ckBack").disabled=qi===0;
+}
+$("#ckQ").addEventListener("click",e=>{const b=e.target.closest(".yn3 [data-a]");if(!b)return;const a=b.dataset.a;ans[qi]=a;qi=Math.min(qi+1,QS.length);st.set("ck",ans);st.set("ckI",qi);renderCk();});
+$("#ckBack").onclick=()=>{if(qi>0){qi--;st.set("ckI",qi);renderCk();}};
+$("#ckReset").onclick=()=>{ans={};qi=0;st.set("ck",ans);st.set("ckI",0);renderCk();window.scrollTo(0,0);};
+$("#ckSay").onclick=e=>{const v=verdict();speak(qi<QS.length?`প্রশ্ন ${bn(qi+1)}। ${QS[qi].q} ফলাফল: ${v.h.replace("⚠️","")} ${v.b}`:`${v.h.replace("⚠️","")} ${v.b}`,e.currentTarget);};
 renderCk();
 
 /* ================= EXAMPLES ================= */
@@ -1053,7 +847,7 @@ function letter(){
   const ph=v("phone")?bn(v("phone")):B;
   return `তারিখ: ${today()}\n\n${rec}\n\n${subj}\n\nজনাব,\nআমি নিম্নস্বাক্ষরকারী ${v("name")||B}, পিতা/স্বামী: ${v("father")||B}, ঠিকানা: ${v("addr")||B}, মোবাইল: ${ph}। এই মর্মে জানাচ্ছি যে, গত ${fd(v("date"))} তারিখ${tm} আমি ${tt} সংক্রান্ত একটি ঘটনার শিকার হয়েছি।\n\nঘটনার বিবরণ:\n${v("detail")||B}\n${facts.length?"\nসংশ্লিষ্ট তথ্য:\n"+facts.map(f=>"• "+f).join("\n")+"\n":""}\nএ সংক্রান্ত স্ক্রিনশট ও প্রমাণাদি সংযুক্ত করা হলো।\n\n${req}\n\nবিনীত নিবেদক,\n\n(স্বাক্ষর)\n${v("name")||B}\nমোবাইল: ${ph}\n\nসংযুক্তি: স্ক্রিনশট / লেনদেনের এসএমএস / অন্যান্য প্রমাণ`;
 }
-$("#mkL").onclick=()=>{const t=letter();$("#lOut").innerHTML=`<pre class="letter">${esc(t)}</pre><div class="row"><button class="btn navy" id="cpL">কপি করুন</button><button class="btn line" id="shL">শেয়ার করুন</button></div><p class="muted" style="margin:10px 0 0">ফাঁকা (____) জায়গাগুলো পূরণ করে, প্রিন্ট বা হাতে লিখে স্বাক্ষরসহ জমা দিন। জমার রিসিভ কপি রাখুন। পুলিশের ‘অনলাইন জিডি’ অ্যাপে জিডি করলে এই লেখা বিবরণের ঘরে পেস্ট করতে পারেন।</p>`;$("#cpL").onclick=()=>copyText(t);$("#shL").onclick=()=>shareText(t);$("#lOut").scrollIntoView({behavior:"smooth"});};
+$("#mkL").onclick=()=>{const t=letter();$("#lOut").innerHTML=`<pre class="letter" id="letterTxt">${esc(t)}</pre><div class="row"><button class="btn navy" id="pdfL">PDF এ ডাউনলোড করুন</button><button class="btn line" id="prL">প্রিন্ট করুন</button><button class="btn line" id="cpL">কপি করুন</button><button class="btn line" id="shL">শেয়ার করুন</button></div><p class="muted" style="margin:10px 0 0">ফাঁকা (____) জায়গাগুলো পূরণ করে, প্রিন্ট বা হাতে লিখে স্বাক্ষরসহ জমা দিন। জমার রিসিভ কপি রাখুন। পুলিশের ‘অনলাইন জিডি’ অ্যাপে জিডি করলে এই লেখা বিবরণের ঘরে পেস্ট করতে পারেন।</p>`;$("#cpL").onclick=()=>copyText(t);$("#shL").onclick=()=>shareText(t);$("#prL").onclick=()=>printLetter(t);$("#pdfL").onclick=e=>pdfLetter(t,e.currentTarget);$("#lOut").scrollIntoView({behavior:"smooth"});};
 $("#clrF").onclick=()=>{FIELDS.forEach(f=>{const el=$("#f-"+f);if(el.tagName!=="SELECT")el.value="";});saveForm();$("#lOut").innerHTML="";toast("ফর্ম মুছে ফেলা হয়েছে");};
 
 /* ================= EVIDENCE ================= */
@@ -1124,7 +918,7 @@ $("#cMail").href="mailto:"+CONTACT+"?subject="+encodeURIComponent("সাইব�
 const tBody=()=>{const v=k=>$("#t-"+k).value.trim();return `প্রশিক্ষণের অনুরোধ — সাইবারতরী\n\nপ্রতিষ্ঠান: ${v("org")}\nধরন: ${v("type")}\nযোগাযোগকারী: ${v("name")}\nমোবাইল: ${v("phone")}\nআনুমানিক অংশগ্রহণকারী: ${v("count")}\n\nপ্রয়োজন:\n${v("msg")}`;};
 $("#tSend").onclick=()=>{if(!$("#t-org").value.trim()||!$("#t-phone").value.trim()){toast("প্রতিষ্ঠানের নাম ও মোবাইল নম্বর দিন");return;}location.href="mailto:"+CONTACT+"?subject="+encodeURIComponent("প্রশিক্ষণের অনুরোধ — "+$("#t-org").value.trim())+"&body="+encodeURIComponent(tBody());toast("ইমেইল অ্যাপ না খুললে ‘বার্তা কপি করুন’ চাপুন");};
 $("#tCopy").onclick=()=>copyText(tBody());
-const alHTML=a=>`<div class="alert"><span class="dt">${a.d}</span><div><b>${a.t}</b><p>${a.p}</p><small>সূত্র: ${a.s}</small><div style="margin-top:6px"><button class="btn line" data-cat="${a.c}" style="min-height:40px;padding:4px 12px;font-size:15px">কী করবেন দেখুন</button></div></div></div>`;
+const alHTML=a=>`<details class="alert"><summary><span class="dt">${a.d}</span><b>${a.t}</b></summary><div class="ab"><p>${a.p}</p><small>সূত্র: ${a.s}</small><div style="margin-top:6px"><button class="btn line" data-cat="${a.c}" style="min-height:40px;padding:4px 12px;font-size:15px">কী করবেন দেখুন</button></div></div></details>`;
 $("#alertsHome").innerHTML=ALERTS.slice(0,3).map(alHTML).join("");
 $("#alertsAll").innerHTML=ALERTS.map(alHTML).join("");
 $("#alShare").onclick=()=>shareText("নতুন প্রতারণা সতর্কতা — সাইবারতরী\n\n"+ALERTS.map(a=>"• "+a.t+": "+a.p).join("\n\n")+"\n\n"+siteBase());
@@ -1142,7 +936,7 @@ $("#pPrint").onclick=()=>{try{window.print();}catch(e){toast("এখান থ�
 $("#fyr").textContent="© "+bn(new Date().getFullYear());
 
 route();
-}
+})();
 </script>
 </body>
 </html>
