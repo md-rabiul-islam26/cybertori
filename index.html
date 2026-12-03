@@ -28,17 +28,17 @@ COLOUR and TYPE: deep navy #0f2a4a, slate ground, soft green for done, amber/red
 LAYOUT: single calm column up to 720px, sticky header, bottom tab bar.
 */
 :root{color-scheme:light dark;
-  --bg:light-dark(#f2f5f9,#0b1522);--card:light-dark(#ffffff,#13223a);--ink:light-dark(#0f1e33,#e6edf6);
-  --muted:light-dark(#55657a,#9fb0c6);--line:light-dark(#dfe6ee,#24364f);
+  --bg:light-dark(#FFFFFF,#0b1522);--card:light-dark(#F8FAFC,#13223a);--ink:light-dark(#0F172A,#e6edf6);
+  --muted:light-dark(#475569,#9fb0c6);--line:light-dark(#E2E8F0,#24364f);
   --navy:#0f2a4a;--navy2:#1d4673;--nv:light-dark(#1d4673,#8fb8e6);--navy-soft:light-dark(#e8eef6,#1a2d48);
   --ok:light-dark(#1f8a5b,#4cc38a);--ok-soft:light-dark(#e6f5ee,#123326);
   --amber:light-dark(#9a5b00,#f0b44c);--amber-soft:light-dark(#fff5e3,#33270f);--amber-line:light-dark(#f1d29a,#5c4519);
-  --red:#d6362b;--red-soft:light-dark(#fdeceb,#3a1614);--red-line:light-dark(#f3bab5,#6b2621);--z:1}
+  --red:#DC2626;--red-soft:light-dark(#FEF2F2,#3a1614);--red-line:light-dark(#FECACA,#6b2621);--z:1}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 ol{list-style-type:bengali}
 html{scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Hind Siliguri","Noto Sans Bengali","Kalpurush",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Hind Siliguri","Noto Sans Bengali","Kalpurush",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 button,input,select,textarea{font:inherit;color:inherit}
 svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:calc(10px + env(safe-area-inset-top)) max(4vw,14px) 10px;display:flex;align-items:center;gap:10px}
@@ -61,7 +61,7 @@ header p{margin:0;font-size:13px;opacity:.8;line-height:1.3}
 .results .none{padding:12px 14px;color:var(--muted);font-size:15px}
 .list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .list b{display:block;font-size:16px;line-height:1.4}.list span.s{display:block;font-size:14px;color:var(--muted);line-height:1.45}
-.urgent{margin-top:14px;width:100%;min-height:58px;border:0;border-radius:14px;background:var(--red);color:#fff;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;box-shadow:0 6px 18px rgba(214,54,43,.35)}
+.urgent{margin-top:14px;width:100%;min-height:58px;border:0;border-radius:14px;background:var(--red);color:#fff;font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;box-shadow:0 6px 18px rgba(220,38,38,.35)}
 h3.sec{font-size:19px;margin:22px 2px 10px;line-height:1.3}
 .cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(min-width:620px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -84,7 +84,7 @@ h3.sec{font-size:19px;margin:22px 2px 10px;line-height:1.3}
 .bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:10px 0 4px}
 .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
 .steps{list-style:none;margin:0;padding:0}
-.step{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.step{display:flex;gap:12px;border-top:1px solid var(--line)}
 .step:first-child{border-top:0}
 .step input{appearance:none;width:28px;height:28px;border-radius:8px;border:2px solid var(--nv);flex:none;margin-top:3px;cursor:pointer;display:grid;place-items:center;background:var(--card)}
 .step input:checked{background:var(--ok);border-color:var(--ok)}
@@ -233,7 +233,7 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
 .poster ul{text-align:left;font-size:17px;margin:0 0 16px;padding-left:24px}.poster li{margin:4px 0}
 .poster #qr{display:inline-block;padding:10px;background:#fff;border:2px solid #0f2a4a;border-radius:12px}.poster #qr svg,.poster #qr img{display:block;width:200px;height:200px}
 .poster .url{font-size:15px;font-weight:600;word-break:break-all;margin:8px 0}
-.poster .sos{display:inline-block;background:#d6362b;color:#fff;border-radius:10px;padding:6px 16px;font-weight:700;font-size:20px;margin-top:8px}
+.poster .sos{display:inline-block;background:#DC2626;color:#fff;border-radius:10px;padding:6px 16px;font-weight:700;font-size:20px;margin-top:8px}
 @media print{header,nav.bot,footer.site,.noprint,.toast,.sheet,.sosbar{display:none!important}body{background:#fff;padding:0!important}.wrap{max-width:none;padding:0;zoom:1}body:not(.print-letter) .view:not(#v-poster){display:none!important}body:not(.print-letter) #v-poster{display:block!important;max-width:none}.poster{border:0;max-width:none;padding:0}body.print-letter .wrap{display:none!important}body.print-letter #pdfStage{position:static;width:auto;padding:0;font-size:13pt}}
 .calls{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:12px}
 .calls a{display:flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;border-radius:14px;padding:10px 12px;font-weight:700;min-height:54px;line-height:1.25;font-size:15px}
@@ -254,11 +254,11 @@ footer.site .fine{max-width:1120px;margin:20px auto 0;border-top:1px solid rgba(
 .how2 b{font-size:15px;line-height:1.35;display:block}
 .qa{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .qa .btn{min-height:44px}
-.sosbar{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));z-index:29;background:#b42318;color:#fff;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:6px max(2vw,6px)}
+.sosbar{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));z-index:29;background:#B91C1C;color:#fff;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:6px max(2vw,6px)}
 .sosbar .lb,.sosbar .first5{display:none}
 .sosbar a,.sosbar button{display:flex;align-items:center;justify-content:center;gap:4px;background:rgba(255,255,255,.15);color:#fff;text-decoration:none;border:0;border-radius:10px;min-height:42px;padding:2px 4px;font:inherit;font-weight:700;font-size:13.5px;line-height:1.2;text-align:center;cursor:pointer}
 .sosbar a svg{width:15px;height:15px;flex:none}
-.sosbar .first5{background:#fff;color:#b42318}
+.sosbar .first5{background:#fff;color:#B91C1C}
 .sosbar .num{display:none}
 body{padding-bottom:calc(126px + env(safe-area-inset-bottom))}
 @media(min-width:700px){.sosbar{display:flex;justify-content:center;gap:10px}.sosbar .lb,.sosbar .first5,.sosbar .num{display:inline-flex}.sosbar a,.sosbar button{padding:4px 16px;font-size:14.5px}}
@@ -277,16 +277,17 @@ body{padding-bottom:calc(126px + env(safe-area-inset-bottom))}
 .evd{list-style:none;margin:0;padding:0}.evd li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
 .evd li::before{content:"";flex:none;width:22px;height:22px;margin-top:4px;border-radius:6px;background:var(--nv) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='6' width='18' height='14' rx='2'/%3E%3Ccircle cx='12' cy='13' r='3.5'/%3E%3Cpath d='M8 6l1.5-2h5L16 6'/%3E%3C/svg%3E") center/15px no-repeat}
 #pdfStage{position:fixed;left:-10000px;top:0;width:794px;background:#fff;color:#111;padding:72px 76px;font:16px/1.9 "Hind Siliguri","Noto Sans Bengali",sans-serif;white-space:pre-wrap}
-.f5{background:#fff4f2;color:#5c130d;border:2px solid #f3a49b;border-left:8px solid #d6362b;border-radius:16px;padding:12px 14px;margin-top:12px}
-.f5 b{color:#b42318}
+.f5{background:#fff4f2;color:#5c130d;border:2px solid #f3a49b;border-left:8px solid #DC2626;border-radius:16px;padding:12px 14px;margin-top:12px}
+.f5 b{color:#B91C1C}
 .f5 .hd{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .f5 b{font-size:17px}
 .f5 ol{margin:6px 0 0;padding-left:22px;font-size:16px}
-.f5 .sayb{background:#d6362b;color:#fff;border:0;border-radius:99px;min-height:40px;padding:4px 14px;font-weight:700;cursor:pointer;display:flex;gap:6px;align-items:center}
+.f5 .sayb{background:#DC2626;color:#fff;border:0;border-radius:99px;min-height:40px;padding:4px 14px;font-weight:700;cursor:pointer;display:flex;gap:6px;align-items:center}
 .f5 .sayb svg{width:18px;height:18px}
-.tchips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.tchips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
 .tchips button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:14px;min-height:64px;padding:8px 4px;display:flex;flex-direction:column;align-items:center;gap:4px;font-weight:600;font-size:14px;cursor:pointer;line-height:1.25}
 .tchips svg{width:24px;height:24px}
+@media(min-width:560px){.tchips{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .scan-in{width:100%;font-size:17px;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);min-height:54px}
 .scan-in:focus{outline:none;border-color:var(--navy2)}
 textarea.scan-in{min-height:140px;resize:vertical;line-height:1.6}
@@ -296,7 +297,7 @@ textarea.scan-in{min-height:140px;resize:vertical;line-height:1.6}
 .gauge .num{font-size:40px;font-weight:700;line-height:1;min-width:84px;text-align:center}
 .gauge .num small{display:block;font-size:13px;font-weight:600;opacity:.8;margin-top:4px}
 .gauge .lv{font-size:21px;font-weight:700;line-height:1.3}
-.meter2{height:12px;border-radius:99px;background:linear-gradient(90deg,#1f8a5b,#e0a100 45%,#d6362b);position:relative;margin:4px 0 14px}
+.meter2{height:12px;border-radius:99px;background:linear-gradient(90deg,#1f8a5b,#e0a100 45%,#DC2626);position:relative;margin:4px 0 14px}
 .meter2 i{position:absolute;top:-5px;width:6px;height:22px;border-radius:4px;background:var(--ink);box-shadow:0 0 0 2px var(--card);transform:translateX(-3px)}
 .finds{list-style:none;margin:0;padding:0}
 .finds li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}.finds li:first-child{border-top:0}
@@ -309,8 +310,8 @@ textarea.scan-in{min-height:140px;resize:vertical;line-height:1.6}
 .msgview mark{background:#ffd8d4;color:#8a1c14;border-radius:4px;padding:0 2px}
 .drop{border:2px dashed var(--line);border-radius:14px;padding:16px;text-align:center;margin-top:10px}
 .fbar{flex-basis:100%;display:flex;gap:8px;align-items:center;margin-top:8px}
-.fbtn{flex:1;min-height:48px;border-radius:14px;border:2px solid #ff8a80;background:#d6362b;color:#fff;font:inherit;font-weight:700;font-size:16.5px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
-body.focus .fbtn{background:#fff;color:#b42318;border-color:#fff}
+.fbtn{flex:1;min-height:48px;border-radius:14px;border:2px solid #ff8a80;background:#DC2626;color:#fff;font:inherit;font-weight:700;font-size:16.5px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+body.focus .fbtn{background:#fff;color:#B91C1C;border-color:#fff}
 header{flex-wrap:wrap}
 .offl{flex-basis:100%;margin-top:8px;background:#fff5e3;color:#7a4a00;border-radius:10px;padding:6px 12px;font-size:14px;font-weight:600;text-align:center}
 body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!important}
@@ -321,6 +322,32 @@ body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!imp
 .mkwrap{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;text-align:center}
 #masker{-webkit-user-select:none;user-select:none}
 #mkCanvas{max-width:100%;height:auto;display:block;margin:0 auto;touch-action:none;cursor:crosshair}
+@media(min-width:768px){body{font-size:16px}}
+h1,h2,h3,h4,h5,b,strong{font-weight:700}
+.step .h{font-size:16px}.muted{font-size:14.5px}
+@media(min-width:768px){.muted{font-size:15px}}
+.card,.list,.cat,.tool,.warn,.res,details.fq,.poster{border-radius:16px}
+.btn,.chips button,.fi,.scan-in,.yn button{border-radius:12px}
+/* micro-interactions */
+.step{padding:12px 10px;margin:0 -10px;border-radius:12px;transition:background-color .35s ease}
+.step.done{background:var(--ok-soft)}
+.step .h,.step .more{text-decoration:line-through;text-decoration-color:transparent;transition:text-decoration-color .35s ease,color .35s ease}
+.step.done .h,.step.done .more{text-decoration-color:var(--muted)}
+.welcome{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:22px 0 0}
+.avatar{flex:none;width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#1d4673,#0f2a4a);color:#fff;display:grid;place-items:center;font-size:30px;font-weight:700;overflow:hidden;box-shadow:0 0 0 3px var(--card),0 0 0 5px #93c5fd}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.avatar.lg{width:110px;height:110px;font-size:44px;margin:0 auto 10px}
+.welcome q{display:block;font-size:16px;line-height:1.6;font-weight:600;quotes:"“" "”"}
+.welcome .by{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.45}
+.welcome .by b{color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){
+ .step input:checked{animation:ctpop .28s ease}
+ @keyframes ctpop{0%{transform:scale(.75)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
+ [data-sp]:not([hidden]),#scOut>*,.yn3,#ckRes .res{animation:ctfade .28s ease}
+ @keyframes ctfade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+ .btn,.cat,.tool,.chips button,nav.bot button,.sosbar a{transition:transform .12s ease,background-color .2s ease}
+ .btn:active,.tool:active,.chips button:active,.sosbar a:active{transform:scale(.97)}
+}
 @media(prefers-reduced-motion:no-preference){.view.on{animation:in .2s ease}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
 </style>
 <script src="scanners.js" defer></script>
@@ -356,7 +383,7 @@ body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!imp
      <button class="urgent" data-nav="urgent"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>জরুরি: এখনই পদক্ষেপ নিন</button>
      <div class="f5"><div class="hd"><b>প্রথম ৫ মিনিটে করণীয়</b><button class="sayb" id="f5Say" data-say><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>শুনুন</button></div>
       <ol><li>যোগাযোগ বন্ধ করুন — কল কেটে দিন</li><li>কোনো কোড, পিন বা টাকা দেবেন না</li><li>স্ক্রিনশট নিন, তারপর হেল্পলাইনে কল করুন</li></ol></div>
-     <div class="tchips"><button data-nav="scan-link"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>লিংক পরীক্ষা</button><button data-nav="scan-msg"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg>মেসেজ পরীক্ষা</button><button data-nav="scan-file"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg>ফাইল পরীক্ষা</button></div>
+     <div class="tchips"><button data-nav="scan-link"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>লিংক পরীক্ষা</button><button data-nav="scan-msg"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg>মেসেজ পরীক্ষা</button><button data-nav="scan-file"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg>ফাইল পরীক্ষা</button><button data-nav="scan-mask"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg>ছবি ঢাকুন</button></div>
      <div class="badges edu"><span><i></i>সম্পূর্ণ বিনামূল্যে</span><span><i></i>বিজ্ঞাপনমুক্ত</span><span><i></i>কোনো তথ্য সংগ্রহ করা হয় না</span><span><i></i>১৬টি সমস্যার সমাধান</span></div>
     </div>
     <div class="phone" aria-hidden="true"><div class="scr">
@@ -372,6 +399,11 @@ body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!imp
   <div class="band2 focusonly">
    <div class="card emg"><h4>এক চাপে কল করুন</h4><div class="calls" id="focusCalls"></div>
    <p class="muted" style="margin:10px 0 0">নিচে আপনার সমস্যা বেছে নিন — ধাপে ধাপে সমাধান দেখাবে। শুধু জরুরি তথ্য দেখানো হচ্ছে; সব দেখতে উপরের বোতাম আবার চাপুন।</p></div>
+  </div>
+  <div class="welcome edu">
+   <span class="avatar" data-photo>র</span>
+   <div><q>স্বাগত! সাইবার বিপদে আপনাকে নিরাপদ রাখতে আমার এই ক্ষুদ্র প্রয়াস।</q>
+   <span class="by">— <b>মোঃ রবিউল ইসলাম</b><br>প্রভাষক, তথ্য ও যোগাযোগ প্রযুক্তি, ঘাগড়া কলেজ, রাঙ্গামাটি</span></div>
   </div>
   <div class="band2">
    <h3>আপনার সমস্যা বেছে নিন</h3>
@@ -449,7 +481,7 @@ body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!imp
 
 <!-- SCAN -->
 <section class="view" id="v-scan">
-  <div class="chips" id="scTabs"><button data-st="link"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg> লিংক</button><button data-st="msg"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg> মেসেজ</button><button data-st="file"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg> ফাইল</button></div>
+  <div class="chips" id="scTabs"><button data-st="link"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg> লিংক</button><button data-st="msg"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg> মেসেজ</button><button data-st="file"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg> ফাইল</button><button data-st="mask"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg> ছবি ঢাকুন</button></div>
   <div class="card amb" data-sp="link">
    <h4><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>লিংক পরীক্ষক</h4>
    <p class="muted" style="margin:0 0 10px">সন্দেহজনক লিংক এখানে পেস্ট করুন। লিংকটি খোলা হবে না — শুধু ঠিকানাটি পড়ে পরীক্ষা করা হবে।</p>
@@ -471,6 +503,23 @@ body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!imp
    <div class="row" style="margin-top:10px"><button class="btn navy" id="scFileGo">পরীক্ষা করুন</button><button class="btn line" data-clear="scFile">মুছুন</button></div>
    <div class="drop"><label class="btn line" for="scPick" style="cursor:pointer">ফোন থেকে ফাইল বেছে নিন</label><input type="file" id="scPick" hidden><p class="muted" style="margin:8px 0 0">ফাইলটি খোলা বা আপলোড হয় না — শুধু নাম ও শুরুর কয়েকটি বাইট পড়ে আসল ধরন যাচাই করা হয়।</p></div>
    <p class="priv"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>সব পরীক্ষা আপনার ফোনেই হয়</p>
+  </div>
+  <div class="card amb" id="masker" data-sp="mask" hidden>
+    <h4><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/><path d="M14 13h4v3h-4z" fill="currentColor"/></svg>স্ক্রিনশট প্রাইভেসি মাস্কার</h4>
+    <p class="muted" style="margin:0 0 10px">পুলিশ বা অন্য কাউকে স্ক্রিনশট দেওয়ার আগে নিজের ব্যক্তিগত তথ্য ঢেকে দিন। ছবিটি কোথাও আপলোড হয় না — সব কাজ আপনার ফোনেই হয়।</p>
+    <div id="mkPick"><label class="btn navy" for="mkFile" style="cursor:pointer">স্ক্রিনশট বেছে নিন</label></div>
+    <input type="file" id="mkFile" accept="image/*" hidden>
+    <div id="mkTools" hidden>
+      <div class="chips" id="mkModes" style="margin:0"><button data-mk="pixel" class="on">পিক্সেল</button><button data-mk="blur">ঝাপসা</button><button data-mk="black">কালো বক্স</button></div>
+      <p class="muted" style="margin:6px 0 0">যে অংশ ঢাকতে চান, তার ওপর আঙুল বা মাউস দিয়ে টেনে বক্স আঁকুন।</p>
+      <div class="mkwrap"><canvas id="mkCanvas" aria-label="স্ক্রিনশট"></canvas></div>
+      <div class="row"><button class="btn line" id="mkUndo">আগের অবস্থায়</button><button class="btn line" id="mkReset">শুরু থেকে</button><button class="btn navy" id="mkSave">ডাউনলোড করুন</button><button class="btn line" id="mkShare">শেয়ার করুন</button><button class="btn line" id="mkNew">অন্য ছবি</button></div>
+    </div>
+    <div class="warn" style="margin:12px 0 0"><h4>কী ঢাকবেন, কী ঢাকবেন না</h4><ul>
+      <li><b>ঢাকুন:</b> নিজের ব্যালেন্স, অন্য পরিচিতদের নাম-নম্বর, ঠিকানা, পরিচয়পত্র নম্বর, ব্যক্তিগত ছবি।</li>
+      <li><b>ঢাকবেন না:</b> প্রতারকের নম্বর বা আইডি, লেনদেন নম্বর, তারিখ ও সময় — এগুলোই তদন্তের মূল প্রমাণ।</li>
+      <li>সবচেয়ে নিরাপদ পদ্ধতি ‘কালো বক্স’। আসল স্ক্রিনশটটিও মুছবেন না — তদন্তে প্রয়োজন হতে পারে।</li>
+      <li>সংরক্ষিত ছবি থেকে লুকানো তথ্য (যেমন লোকেশন) নিজে থেকেই মুছে যায়।</li></ul></div>
   </div>
   <div id="scOut" aria-live="polite"></div>
   <div class="card"><h4>প্রশ্নের উত্তর দিয়ে যাচাই করতে চান?</h4><p class="muted" style="margin:0 0 10px">কল বা অফার নিয়ে সন্দেহ হলে কয়েকটি সহজ প্রশ্নের উত্তর দিন।</p><button class="btn line" data-nav="checker">এটা কি প্রতারণা? — প্রশ্নোত্তর</button></div>
@@ -549,23 +598,7 @@ body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!imp
     <p style="margin:0">ফোন থেকে <b>*১৬০০১#</b> ডায়াল করে জাতীয় পরিচয়পত্রের শেষ ৪ সংখ্যা দিন। ফিরতি এসএমএসে আপনার নামে নিবন্ধিত নম্বরগুলো দেখাবে — সেবাটি বিনামূল্যে। অচেনা নম্বর থাকলে ‘আমার নামে অচেনা সিম’ গাইড দেখুন।</p>
     <div class="row" style="margin-top:10px"><a class="btn navy" href="tel:*16001%23">এখনই ডায়াল করুন</a><button class="btn line" data-cat="sim">গাইড দেখুন</button></div>
   </div>
-  <div class="card" id="masker">
-    <h4><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/><path d="M14 13h4v3h-4z" fill="currentColor"/></svg>স্ক্রিনশট প্রাইভেসি মাস্কার</h4>
-    <p class="muted" style="margin:0 0 10px">পুলিশ বা অন্য কাউকে স্ক্রিনশট দেওয়ার আগে নিজের ব্যক্তিগত তথ্য ঢেকে দিন। ছবিটি কোথাও আপলোড হয় না — সব কাজ আপনার ফোনেই হয়।</p>
-    <div id="mkPick"><label class="btn navy" for="mkFile" style="cursor:pointer">স্ক্রিনশট বেছে নিন</label></div>
-    <input type="file" id="mkFile" accept="image/*" hidden>
-    <div id="mkTools" hidden>
-      <div class="chips" id="mkModes" style="margin:0"><button data-mk="pixel" class="on">পিক্সেল</button><button data-mk="blur">ঝাপসা</button><button data-mk="black">কালো বক্স</button></div>
-      <p class="muted" style="margin:6px 0 0">যে অংশ ঢাকতে চান, তার ওপর আঙুল বা মাউস দিয়ে টেনে বক্স আঁকুন।</p>
-      <div class="mkwrap"><canvas id="mkCanvas" aria-label="স্ক্রিনশট"></canvas></div>
-      <div class="row"><button class="btn line" id="mkUndo">আগের অবস্থায়</button><button class="btn line" id="mkReset">শুরু থেকে</button><button class="btn navy" id="mkSave">ডাউনলোড করুন</button><button class="btn line" id="mkShare">শেয়ার করুন</button><button class="btn line" id="mkNew">অন্য ছবি</button></div>
-    </div>
-    <div class="warn" style="margin:12px 0 0"><h4>কী ঢাকবেন, কী ঢাকবেন না</h4><ul>
-      <li><b>ঢাকুন:</b> নিজের ব্যালেন্স, অন্য পরিচিতদের নাম-নম্বর, ঠিকানা, পরিচয়পত্র নম্বর, ব্যক্তিগত ছবি।</li>
-      <li><b>ঢাকবেন না:</b> প্রতারকের নম্বর বা আইডি, লেনদেন নম্বর, তারিখ ও সময় — এগুলোই তদন্তের মূল প্রমাণ।</li>
-      <li>সবচেয়ে নিরাপদ পদ্ধতি ‘কালো বক্স’। আসল স্ক্রিনশটটিও মুছবেন না — তদন্তে প্রয়োজন হতে পারে।</li>
-      <li>সংরক্ষিত ছবি থেকে লুকানো তথ্য (যেমন লোকেশন) নিজে থেকেই মুছে যায়।</li></ul></div>
-  </div>
+  <div class="card"><h4><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg>স্ক্রিনশট প্রাইভেসি মাস্কার</h4><p class="muted" style="margin:0 0 10px">পুলিশকে দেওয়ার আগে স্ক্রিনশটের ব্যক্তিগত তথ্য ঢেকে দিন — ফোনেই, আপলোড ছাড়া।</p><button class="btn navy" data-nav="scan-mask">মাস্কার খুলুন</button></div>
 </section>
 
 <!-- LEARN -->
@@ -619,7 +652,8 @@ body.focus .edu,body.focus footer.site,body.focus #topnav .eduN{display:none!imp
 <!-- ABOUT -->
 <section class="view" id="v-about">
   <div class="card">
-    <h4>সাইবারতরী সম্পর্কে</h4>
+    <span class="avatar lg" data-photo>র</span>
+    <h4 style="justify-content:center">সাইবারতরী সম্পর্কে</h4>
     <p style="margin:0 0 8px">সাইবার বিপদে পড়া সাধারণ মানুষ যেন আতঙ্কিত না হয়ে সহজ বাংলায় ধাপে ধাপে সমাধান পান — এই লক্ষ্যে সাইবারতরী তৈরি। অ্যাপটি সম্পূর্ণ বিনামূল্যে, বিজ্ঞাপনমুক্ত এবং ইন্টারনেট ছাড়াও চলে।</p>
     <p class="muted" style="margin:0"><b style="color:var(--ink)">নির্মাতা:</b> মোঃ রবিউল ইসলাম<br>প্রভাষক, তথ্য ও যোগাযোগ প্রযুক্তি, ঘাগড়া কলেজ, রাঙ্গামাটি<br>সাইবার সচেতনতা চ্যানেল: সাইবারতরী</p>
   </div>
@@ -818,7 +852,7 @@ $("#szClose").onclick=()=>$("#sheet").classList.remove("on");
 $("#sheet").addEventListener("click",e=>{if(e.target.id==="sheet")$("#sheet").classList.remove("on");const b=e.target.closest("[data-z]");if(b)setZ(+b.dataset.z);});
 
 /* ================= ROUTING ================= */
-const TITLES={scan:["যাচাই করুন","লিংক, মেসেজ ও ফাইল — ফোনেই পরীক্ষা"],home:["সাইবারতরী","সাইবার বিপদে আপনার নিরাপদ তরী"],urgent:["জরুরি পদক্ষেপ","শান্ত থাকুন — এখনই এই কাজগুলো করুন"],evidence:["প্রমাণ সংগ্রহ ও অভিযোগ","স্ক্রিনশট, লিংক, লেনদেন নম্বর ও হেল্পলাইন"],tools:["নিরাপত্তা টুলস","আগেভাগে নিজেকে সুরক্ষিত রাখুন"],checker:["এটা কি প্রতারণা?","কয়েকটি প্রশ্নে যাচাই করুন"],examples:["প্রতারণার নমুনা","দেখে চিনতে শিখুন"],complaint:["অভিযোগের খসড়া","থানা, সাইবার পুলিশ বা ব্যাংকে জমা দিন"],about:["আমাদের সম্পর্কে","নির্মাতা, যোগাযোগ ও সাধারণ জিজ্ঞাসা"],learn:["সচেতনতা ও শিক্ষা","বিপদের আগেই শিখে রাখুন"],alerts:["নতুন প্রতারণা সতর্কতা","সাম্প্রতিক প্রতারণার ধরন"],poster:["প্রচারের পোস্টার","প্রিন্ট করে লাগান, কিউআর কোড স্ক্যান করুন"],train:["প্রশিক্ষণ","প্রতিষ্ঠানে সাইবার সচেতনতা কর্মশালা"]};
+const TITLES={scan:["লিংক ও ফাইল পরীক্ষা","লিংক, মেসেজ, ফাইল ও ছবি — সব ফোনেই"],home:["সাইবারতরী","সাইবার বিপদে আপনার নিরাপদ তরী"],urgent:["জরুরি পদক্ষেপ","শান্ত থাকুন — এখনই এই কাজগুলো করুন"],evidence:["প্রমাণ সংগ্রহ ও অভিযোগ","স্ক্রিনশট, লিংক, লেনদেন নম্বর ও হেল্পলাইন"],tools:["নিরাপত্তা টুলস","আগেভাগে নিজেকে সুরক্ষিত রাখুন"],checker:["এটা কি প্রতারণা?","কয়েকটি প্রশ্নে যাচাই করুন"],examples:["প্রতারণার নমুনা","দেখে চিনতে শিখুন"],complaint:["অভিযোগের খসড়া","থানা, সাইবার পুলিশ বা ব্যাংকে জমা দিন"],about:["আমাদের সম্পর্কে","নির্মাতা, যোগাযোগ ও সাধারণ জিজ্ঞাসা"],learn:["সচেতনতা ও শিক্ষা","বিপদের আগেই শিখে রাখুন"],alerts:["নতুন প্রতারণা সতর্কতা","সাম্প্রতিক প্রতারণার ধরন"],poster:["প্রচারের পোস্টার","প্রিন্ট করে লাগান, কিউআর কোড স্ক্যান করুন"],train:["প্রশিক্ষণ","প্রতিষ্ঠানে সাইবার সচেতনতা কর্মশালা"]};
 const TAB={home:"home",urgent:"urgent",checker:"scan",scan:"scan",tools:"tools",evidence:"evidence",complaint:"evidence",tools:"tools",detail:"home",examples:"home",about:"home",learn:"home",train:"home",alerts:"home",poster:"home"};
 function route(){
   stopSpeak();
@@ -928,6 +962,9 @@ $("#ckReset").onclick=()=>{ans={};qi=0;st.set("ck",ans);st.set("ckI",0);renderCk
 $("#ckSay").onclick=e=>{const v=verdict();speak(qi<QS.length?`প্রশ্ন ${bn(qi+1)}। ${QS[qi].q} ফলাফল: ${v.h.replace("⚠️","")} ${v.b}`:`${v.h.replace("⚠️","")} ${v.b}`,e.currentTarget);};
 renderCk();
 
+/* ================= OWNER PHOTO (robi.jpg, optional) ================= */
+{const im=new Image();im.onload=()=>document.querySelectorAll("[data-photo]").forEach(a=>{a.textContent="";const c=im.cloneNode();c.alt="মোঃ রবিউল ইসলাম";a.appendChild(c);});im.src="robi.jpg";}
+
 /* ================= FOCUS MODE / OFFLINE ================= */
 window.ctToast=toast;
 function setFocus(on){document.body.classList.toggle("focus",on);st.set("focus",on);const b=$("#focusBtn");b.setAttribute("aria-pressed",on);b.textContent=on?"✓ জরুরি ফোকাস চালু — সব দেখতে চাপুন":"🚨 আমার এখনই সাহায্য দরকার";}
@@ -935,15 +972,15 @@ $("#focusCalls").innerHTML=["e999","cid","pcsw","bkash","nagad","rocket"].map(k=
 $("#focusBtn").onclick=()=>{const on=!document.body.classList.contains("focus");setFocus(on);if(on){go("home");}};
 setFocus(!!st.get("focus",false));
 const netUpd=()=>{$("#offl").hidden=navigator.onLine;};window.addEventListener("online",netUpd);window.addEventListener("offline",netUpd);netUpd();
-const goMask=()=>{go("tools");setTimeout(()=>{const m=$("#masker");if(m)m.scrollIntoView({behavior:"smooth"});},250);};
+const goMask=()=>go("scan-mask");
 $("#toMasker").onclick=goMask;$("#menuMask").onclick=goMask;
 
 /* ================= SCANNERS (on-device) ================= */
 const SEVI={high:"✕",mid:"!",ok:"✓",low:"i"};
-function showScanTab(t){t=["link","msg","file"].includes(t)?t:"link";st.set("scanTab",t);
+function showScanTab(t){t=["link","msg","file","mask"].includes(t)?t:"link";st.set("scanTab",t);
   document.querySelectorAll("#scTabs button").forEach(b=>b.classList.toggle("on",b.dataset.st===t));
   document.querySelectorAll("[data-sp]").forEach(p=>p.hidden=p.dataset.sp!==t);
-  $("#scOut").innerHTML="";const el={link:"#scLink",msg:"#scMsg",file:"#scFile"}[t];if($(el).value.trim())runScan(t);}
+  $("#scOut").innerHTML="";const el={link:"#scLink",msg:"#scMsg",file:"#scFile"}[t];if(el&&$(el).value.trim())runScan(t);}
 $("#scTabs").addEventListener("click",e=>{const b=e.target.closest("[data-st]");if(b)history.replaceState(null,"","#scan-"+b.dataset.st),showScanTab(b.dataset.st);});
 const ADV={
  link:{high:["এই লিংকে চাপ দেবেন না।","চাপ দিয়ে ফেললে কোনো তথ্য দেবেন না; দিয়ে থাকলে এখনই পাসওয়ার্ড বা পিন বদলান।","যে পাঠিয়েছে তাকে ব্লক ও রিপোর্ট করুন।"],mid:["নিশ্চিত না হয়ে চাপ দেবেন না।","প্রতিষ্ঠানের ওয়েবসাইটে যেতে হলে নিজে ঠিকানা লিখে বা অফিসিয়াল অ্যাপ থেকে যান।"],low:["বড় ঝুঁকি দেখা যায়নি, তবুও অচেনা উৎসের লিংকে পিন বা পাসওয়ার্ড দেবেন না।"],cat:"link"},
