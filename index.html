@@ -10,14 +10,14 @@
 <meta property="og:description" content="প্রতারণা, হ্যাক বা হুমকিতে পড়লে এখনই কী করবেন — সহজ বাংলায়, বিনামূল্যে।">
 <meta property="og:type" content="website">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-@font-face{font-family:'Hind Siliguri';font-weight:400;font-display:swap;src:url(fonts/hind-siliguri-bengali-400.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC,U+A8F1}
-@font-face{font-family:'Hind Siliguri';font-weight:600;font-display:swap;src:url(fonts/hind-siliguri-bengali-600.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC,U+A8F1}
-@font-face{font-family:'Hind Siliguri';font-weight:700;font-display:swap;src:url(fonts/hind-siliguri-bengali-700.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC,U+A8F1}
-@font-face{font-family:'Hind Siliguri';font-weight:400;font-display:swap;src:url(fonts/hind-siliguri-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:'Hind Siliguri';font-weight:700;font-display:swap;src:url(fonts/hind-siliguri-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Hind Siliguri';font-weight:400;font-display:swap;src:url(hind-siliguri-bengali-400.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC,U+A8F1}
+@font-face{font-family:'Hind Siliguri';font-weight:600;font-display:swap;src:url(hind-siliguri-bengali-600.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC,U+A8F1}
+@font-face{font-family:'Hind Siliguri';font-weight:700;font-display:swap;src:url(hind-siliguri-bengali-700.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC,U+A8F1}
+@font-face{font-family:'Hind Siliguri';font-weight:400;font-display:swap;src:url(hind-siliguri-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Hind Siliguri';font-weight:700;font-display:swap;src:url(hind-siliguri-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
 /*
 VOICE: calm, clinical, reassuring — a first-aid card for digital emergencies.
 IDEA: an emergency-services triage card: one red action, numbered steps, a ruled warning panel.
@@ -882,7 +882,7 @@ const ALERTS=[
 /* ================= GUIDE PAGES, ANALYTICS ================= */
 const SLUG={social:"facebook-social-media-hack",money:"bkash-nagad-bank-protarona",malware:"mobile-virus-ransomware",phone:"phone-harano-churi",blackmail:"online-blackmail-humki",breach:"password-data-breach",job:"vuya-chakri-biniyog-lottery",shop:"online-shopping-protarona",bully:"vuya-id-hoyrani-bullying",link:"ochena-link",sim:"sim-jaliyati",voice:"vuya-attiyo-police-call",page:"facebook-page-youtube-hack",romance:"prem-bondhutto-protarona",pc:"office-computer-ransomware",child:"shishur-online-nirapotta"};
 const siteBase=()=>location.href.split("#")[0].replace(/index\.html$/,"");
-const guideUrl=c=>siteBase()+"guide/"+SLUG[c.id]+".html";
+const guideUrl=c=>siteBase()+""+SLUG[c.id]+".html";
 /* Visitor counting (optional, privacy-friendly, no cookies): create a free GoatCounter account and put its code here, e.g. "cybertori" */
 const GOATCOUNTER_CODE="";
 const hosted=()=>/^https:$/.test(location.protocol)&&!/claude\.(ai|site)|claudeusercontent/.test(location.hostname);
@@ -1135,7 +1135,7 @@ function drawQR(){const u=$("#pUrl").value.trim()||siteBase();$("#pUrlTxt").text
 function renderPoster(){
   if(!$("#pUrl").value)$("#pUrl").value=st.get("posterUrl","")||(hosted()?siteBase():"");
   $("#pNote").textContent=hosted()?"ঠিকানা স্বয়ংক্রিয়ভাবে বসানো হয়েছে। প্রয়োজনে বদলাতে পারেন।":"আপনার ওয়েবসাইট অনলাইনে প্রকাশের পর সেই ঠিকানা এখানে লিখুন — কিউআর কোড সেই অনুযায়ী তৈরি হবে।";
-  if(!qrLoaded){qrLoaded=true;const sc=document.createElement("script");sc.src="js/qrcode.js";sc.onload=drawQR;sc.onerror=()=>{$("#pNote").textContent="কিউআর কোড তৈরির ফাইল পাওয়া যায়নি।";};document.head.appendChild(sc);}else drawQR();
+  if(!qrLoaded){qrLoaded=true;const sc=document.createElement("script");sc.src="qrcode.js";sc.onload=drawQR;sc.onerror=()=>{$("#pNote").textContent="কিউআর কোড তৈরির ফাইল পাওয়া যায়নি।";};document.head.appendChild(sc);}else drawQR();
 }
 $("#pUrl").addEventListener("input",()=>{st.set("posterUrl",$("#pUrl").value.trim());drawQR();});
 $("#pPrint").onclick=()=>{try{window.print();}catch(e){toast("এখান থেকে প্রিন্ট করা যাচ্ছে না — নিজের ওয়েবসাইট থেকে চেষ্টা করুন");}};
