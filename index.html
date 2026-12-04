@@ -351,6 +351,52 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
 .langbar[hidden]{display:none}.langbar span{flex:1}
 .langbar button{border:0;border-radius:10px;min-height:36px;padding:0 12px;font:inherit;font-weight:700;cursor:pointer}
 .langbar .go{background:#fff;color:#0f2a4a}.langbar .x{background:transparent;color:#fff;font-size:18px}
+header .ht{min-width:0;flex:1}
+header h1{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-break:normal}
+.langbtn{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:4px;white-space:nowrap}.langbtn .ls{display:none}
+@media(max-width:480px){.langbtn .lf{display:none}.langbtn .ls{display:inline}.langbtn{padding:0 10px!important}header h1{font-size:18px}body:not(.at-home) #hSub{display:none}}
+/* ===== v12 calm layout: chips, accordions, roomy tool cards ===== */
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:13.5px;font-weight:700;line-height:1.3;margin:0 0 10px;border:1px solid transparent}
+.pill.g{background:#ECFDF5;color:#047857;border-color:#A7F3D0}
+.pill.r{background:#FFF1F2;color:#BE123C;border-color:#FECDD3}
+.pill.b{background:#EEF2FF;color:#4338CA;border-color:#C7D2FE}
+.redline{display:flex;gap:10px;align-items:flex-start;background:#FFF1F2;border:1px solid #FECDD3;color:#9F1239;border-radius:14px;padding:12px 14px;margin:14px 0 0;font-weight:600;font-size:15px}
+details.acc{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 12px;overflow:hidden}
+details.acc>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;min-height:56px;padding:14px 20px;font-weight:700;font-size:16px}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary .sm{display:block;font-weight:400;font-size:13.5px;color:var(--muted)}
+details.acc>summary::after{content:"";margin-left:auto;flex:none;width:10px;height:10px;border-right:2.5px solid var(--nv);border-bottom:2.5px solid var(--nv);transform:rotate(45deg);transition:transform .2s}
+details.acc[open]>summary::after{transform:rotate(-135deg)}
+details.acc>summary:focus-visible{outline:3px solid var(--nv);outline-offset:-3px}
+details.acc>.ab{padding:4px 20px 20px}
+details.acc>.ab>:first-child{margin-top:0}
+details.acc .card{border:0;padding:0;margin:0 0 12px;background:transparent}
+.accs{margin:28px 0}
+.accs>h3{margin:0 0 12px}
+.blist{list-style:none;padding:0;margin:0}
+.blist li{position:relative;padding:6px 0 6px 26px;line-height:1.55}
+.blist li::before{content:"";position:absolute;left:4px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--nv)}
+.blist.g li::before{background:#10B981}.blist.r li::before{background:#F43F5E}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(min-width:900px){.tgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:8px;font:inherit;color:var(--ink);transition:transform .15s,box-shadow .15s,border-color .15s}
+.tcard:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(15,42,74,.08);border-color:#C7D2FE}
+.tcard .ti{width:44px;height:44px;border-radius:12px;background:#EEF2FF;color:#4338CA;display:grid;place-items:center}
+.tcard .ti svg{width:24px;height:24px}
+.tcard b{font-size:16px}.tcard small{color:var(--muted);font-size:13.5px;line-height:1.4}
+@media(min-width:600px){.tcard{padding:24px}}
+#v-scan [data-sp],#v-tools>.card{padding:24px;margin-bottom:24px;border-radius:18px}
+#v-scan [data-sp] h4,#v-tools>.card h4{margin-bottom:8px}
+#v-scan .scan-in{margin-top:4px}
+#v-scan .row,#v-tools .row{gap:10px}
+#scOut{margin-bottom:24px}
+#scOut .card{padding:24px}
+.top4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:900px){.top4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.welcome.mini{margin:8px 0 0;padding:14px 16px}
+.welcome.mini q{font-size:15px}
+.secH{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.secH h3{margin:0}
 @media(prefers-reduced-motion:no-preference){
  .step input:checked{animation:ctpop .28s ease}
  @keyframes ctpop{0%{transform:scale(.75)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
@@ -379,7 +425,7 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
   <nav class="nav" id="topnav">
     <button data-nav="home">হোম</button><button data-nav="urgent">জরুরি সমাধান</button><button data-nav="scan">লিংক ও ফাইল পরীক্ষা</button><button data-nav="tools">নিরাপত্তা টুলস</button><button data-nav="evidence">অভিযোগ ও গাইড</button><button class="eduN" id="moreBtn">আরও ▾</button>
   </nav>
-  <button class="hb langbtn" id="langBtn" lang="en">🌐 English</button>
+  <button class="hb langbtn" id="langBtn" lang="en">🌐 <span class="lf">English</span><span class="ls">EN</span></button>
   <button class="hb" id="szBtn" aria-label="লেখার আকার" style="white-space:nowrap;font-size:17px">অ+</button>
   <button class="hb menu" id="menuBtn" aria-label="মেনু"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <div class="langbar" id="langBar" hidden lang="en"><span>Visiting from outside Bangladesh?</span><button class="go" id="langBarGo">Switch to English</button><button class="x" id="langBarX" aria-label="Close">✕</button></div>
@@ -394,89 +440,64 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
    <div class="hgrid">
     <div>
      <h2>সাইবার বিপদে, সহজ বাংলায় তাৎক্ষণিক সমাধান</h2>
-     <p class="lead">সমস্যা বেছে নিন — এখনই কী করতে হবে, ধাপে ধাপে দেখাব।</p>
+     <p class="lead">সমস্যা লিখুন বা বেছে নিন — ধাপে ধাপে সমাধান।</p>
      <div class="search">
       <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" autocomplete="off" placeholder="আপনার কী সমস্যা হয়েছে? (যেমন: ফেসবুক হ্যাক, বিকাশ প্রতারণা, অচেনা লিংক...)" aria-label="সমস্যা খুঁজুন">
      </div>
      <div class="results" id="res" hidden></div>
      <button class="urgent" data-nav="urgent"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>জরুরি: এখনই পদক্ষেপ নিন</button>
-     <div class="f5"><div class="hd"><b>প্রথম ৫ মিনিটে করণীয়</b><button class="sayb" id="f5Say" data-say><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>শুনুন</button></div>
-      <ol><li>যোগাযোগ বন্ধ করুন — কল কেটে দিন</li><li>কোনো কোড, পিন বা টাকা দেবেন না</li><li>স্ক্রিনশট নিন, তারপর হেল্পলাইনে কল করুন</li></ol></div>
-     <div class="tchips"><button data-nav="scan-link"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>লিংক পরীক্ষা</button><button data-nav="scan-msg"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg>মেসেজ পরীক্ষা</button><button data-nav="scan-file"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg>ফাইল পরীক্ষা</button><button data-nav="scan-mask"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg>ছবি ঢাকুন</button></div>
-     <div class="badges edu"><span><i></i>সম্পূর্ণ বিনামূল্যে</span><span><i></i>বিজ্ঞাপনমুক্ত</span><span><i></i>কোনো তথ্য সংগ্রহ করা হয় না</span><span><i></i>১৬টি সমস্যার সমাধান</span></div>
+     <div class="f5"><div class="hd"><span class="pill g" style="margin:0">🟢 প্রথম করণীয় — ৫ মিনিটে</span><button class="sayb" id="f5Say" data-say><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>শুনুন</button></div>
+      <ol><li><b>যোগাযোগ বন্ধ করুন</b> — কল কেটে দিন</li><li><b>কোড, পিন বা টাকা দেবেন না</b></li><li><b>স্ক্রিনশট নিন</b> — কিছু মুছবেন না</li><li><b>হেল্পলাইনে কল করুন</b> — জরুরি হলে ৯৯৯</li></ol></div>
+     <div class="redline">🔴 <span>পিন, ওটিপি বা পাসওয়ার্ড কেউ চাইলেই সে প্রতারক — বিকাশ, ব্যাংক, পুলিশ কেউ চায় না।</span></div>
     </div>
-    <div class="phone" aria-hidden="true"><div class="scr">
-     <div class="bar1">বিকাশ / নগদ / ব্যাংক প্রতারণা<small>জরুরি — ধাপ ১ থেকে শুরু করুন</small></div>
-     <div class="pc"><span class="ck"></span><b>ধাপ ১ — সম্পন্ন</b>হেল্পলাইনে কল করে টাকা আটকানোর অনুরোধ</div>
-     <div class="pc"><span class="ck"></span><b>ধাপ ২ — সম্পন্ন</b>পিন বদলানো হয়েছে</div>
-     <div class="pc todo"><span class="ck"></span><b>ধাপ ৩</b>লেনদেনের এসএমএস ও চ্যাটের স্ক্রিনশট রাখুন</div>
-     <div class="pw2"><b>কী করবেন না:</b> প্রতারককে আর কোনো টাকা পাঠাবেন না</div>
-    </div></div>
+    
    </div>
+  </div>
+
+  <div class="band2" id="homeTools">
+   <div class="secH"><h3>ফোনেই পরীক্ষা করুন</h3><span class="pill b" style="margin:0">🔵 ১০০% ফোনে — কিছু আপলোড হয় না</span></div>
+   <div class="tgrid"><button class="tcard" data-nav="scan-link"><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><b>লিংক পরীক্ষক</b><small>লিংকে চাপার আগে যাচাই</small></button><button class="tcard" data-nav="scan-msg"><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg></span><b>মেসেজ বিশ্লেষক</b><small>এসএমএস প্রতারণা কিনা</small></button><button class="tcard" data-nav="scan-file"><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg></span><b>এপিকে / ফাইল গার্ড</b><small>ভুয়া অ্যাপ ও ফাইল ধরুন</small></button><button class="tcard" data-nav="scan-mask"><span class="ti"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg></span><b>স্ক্রিনশট মাস্কার</b><small>ব্যক্তিগত তথ্য ঢাকুন</small></button></div>
   </div>
 
   <div class="band2 focusonly">
    <div class="card emg"><h4>এক চাপে কল করুন</h4><div class="calls" id="focusCalls"></div>
    <p class="muted" style="margin:10px 0 0">নিচে আপনার সমস্যা বেছে নিন — ধাপে ধাপে সমাধান দেখাবে। শুধু জরুরি তথ্য দেখানো হচ্ছে; সব দেখতে উপরের বোতাম আবার চাপুন।</p></div>
   </div>
-  <div class="welcome edu">
-   <span class="avatar" data-photo>র</span>
-   <div><q>স্বাগত! সাইবার বিপদে আপনাকে নিরাপদ রাখতে আমার এই ক্ষুদ্র প্রয়াস।</q>
-   <span class="by">— <b>মোঃ রবিউল ইসলাম</b><br>প্রভাষক, তথ্য ও যোগাযোগ প্রযুক্তি, ঘাগড়া কলেজ, রাঙ্গামাটি</span></div>
-  </div>
   <div class="band2">
-   <h3>আপনার সমস্যা বেছে নিন</h3>
-   <p class="sub edu">প্রতিটি সমস্যার জন্য রয়েছে জরুরিতার ক্রমে সাজানো করণীয়, ‘কী করবেন না’ সতর্কতা আর সঠিক হেল্পলাইন।</p>
-   <div class="cats" id="cats"></div>
-   <h3 style="font-size:19px;margin:22px 0 10px">আরও সমস্যা</h3>
-   <div class="cats sm" id="more"></div>
+   <div class="secH"><h3>আপনার সমস্যা বেছে নিন</h3></div>
+   <div class="cats top4" id="cats"></div>
+   <details class="acc" style="margin-top:14px"><summary>📋 আরও ১২টি সমস্যা দেখুন</summary><div class="ab"><div class="cats sm" id="more"></div></div></details>
   </div>
 
-  <div class="band2 edu">
-   <h3>নতুন প্রতারণা সতর্কতা</h3>
-   <p class="sub">চাপ দিয়ে বিস্তারিত দেখুন</p>
-   <div class="card" id="alertsHome"></div>
-   <button class="btn line" data-nav="alerts">সব সতর্কতা দেখুন</button>
-  </div>
-
-  <div class="band2 edu">
-   <h3>যেভাবে কাজ করে</h3>
-   <div class="how2">
-    <div><span class="bub"><i>১</i><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><b>সমস্যা বেছে নিন</b></div>
-    <div><span class="bub"><i>২</i><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><b>ধাপে ধাপে টিক দিন</b></div>
-    <div><span class="bub"><i>৩</i><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><b>কল ও অভিযোগ করুন</b></div>
-   </div>
-  </div>
-
-  <div class="band2 edu">
-   <h3>কেন সচেতন হওয়া জরুরি</h3>
-   <div class="stats">
-    <div class="stat"><b>প্রায় ১০ জনে ১ জন</b><p>মোবাইল ওয়ালেট ব্যবহারকারী প্রতারণার মুখোমুখি হওয়ার কথা জানিয়েছেন।</p><small>সূত্র: প্রতারণা বিশ্লেষণ, দ্য ডেইলি অবজারভারে প্রকাশিত, মার্চ ২০২৬</small></div>
-    <div class="stat"><b>প্রায় ৮০%</b><p>অনলাইন ভুক্তভোগী কোনো অভিযোগই করেন না।</p><small>সূত্র: সাইবার ক্রাইম অ্যাওয়ারনেস ফাউন্ডেশন, বার্ষিক প্রতিবেদন ২০২৪</small></div>
-    <div class="stat"><b>১,৭৪,৮৩০টি</b><p>অভিযোগ জমা পড়েছে পুলিশের সাইবার সহায়তা ডেস্কে, জানুয়ারি ২০২০ থেকে আগস্ট ২০২৫ পর্যন্ত।</p><small>সূত্র: বাংলাদেশ পুলিশ, ডিজিবাংলাটেক-এ প্রকাশিত</small></div>
-   </div>
-  </div>
-
-  <div class="band2 edu">
-   <h3>সহায়ক সেবা</h3>
-   <div class="tools4 wide">
+  <div class="accs edu">
+   <h3>আরও জানুন</h3>
+   <details class="acc"><summary>⚠️ <span>নতুন প্রতারণা সতর্কতা<span class="sm">সাম্প্রতিক কৌশল, সূত্রসহ</span></span></summary><div class="ab"><div class="card" id="alertsHome"></div>
+   <button class="btn line" data-nav="alerts">সব সতর্কতা দেখুন</button></div></details>
+   <details class="acc"><summary>🧰 <span>সহায়ক সেবা<span class="sm">যাচাই, নমুনা, অভিযোগ, হেল্পলাইন</span></span></summary><div class="ab"><div class="tools4 wide">
     <button class="tool" data-nav="checker"><span class="ico"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v3M11 14h.01"/></svg></span>এটা কি প্রতারণা?</button>
     <button class="tool" data-nav="examples"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span>প্রতারণার নমুনা দেখুন</button>
     <button class="tool" data-nav="complaint"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>অভিযোগের খসড়া তৈরি</button>
     <button class="tool" data-nav="tools"><span class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>পাসওয়ার্ড ও দুই ধাপের যাচাই</button>
     <button class="tool" data-nav="evidence"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>জরুরি হেল্পলাইন</button>
     <button class="tool" data-nav="learn"><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6"/></svg></span>সচেতনতা ও শিক্ষা</button>
-   </div>
+   </div></div></details>
+   <details class="acc"><summary>🧭 <span>যেভাবে কাজ করে<span class="sm">৩ ধাপে সমাধান</span></span></summary><div class="ab"><div class="how2">
+    <div><span class="bub"><i>১</i><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><b>সমস্যা বেছে নিন</b></div>
+    <div><span class="bub"><i>২</i><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><b>ধাপে ধাপে টিক দিন</b></div>
+    <div><span class="bub"><i>৩</i><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><b>কল ও অভিযোগ করুন</b></div>
+   </div></div></details>
+   <details class="acc"><summary>📊 <span>কেন সচেতন হওয়া জরুরি<span class="sm">পরিসংখ্যান ও সূত্র</span></span></summary><div class="ab"><div class="stats">
+    <div class="stat"><b>প্রায় ১০ জনে ১ জন</b><p>মোবাইল ওয়ালেট ব্যবহারকারী প্রতারণার মুখোমুখি হওয়ার কথা জানিয়েছেন।</p><small>সূত্র: প্রতারণা বিশ্লেষণ, দ্য ডেইলি অবজারভারে প্রকাশিত, মার্চ ২০২৬</small></div>
+    <div class="stat"><b>প্রায় ৮০%</b><p>অনলাইন ভুক্তভোগী কোনো অভিযোগই করেন না।</p><small>সূত্র: সাইবার ক্রাইম অ্যাওয়ারনেস ফাউন্ডেশন, বার্ষিক প্রতিবেদন ২০২৪</small></div>
+    <div class="stat"><b>১,৭৪,৮৩০টি</b><p>অভিযোগ জমা পড়েছে পুলিশের সাইবার সহায়তা ডেস্কে, জানুয়ারি ২০২০ থেকে আগস্ট ২০২৫ পর্যন্ত।</p><small>সূত্র: বাংলাদেশ পুলিশ, ডিজিবাংলাটেক-এ প্রকাশিত</small></div>
+   </div></div></details>
+   <details class="acc"><summary>🎓 <span>প্রতিষ্ঠানে প্রশিক্ষণ<span class="sm">স্কুল, কলেজ, অফিসের জন্য কর্মশালা</span></span></summary><div class="ab"><ul class="blist"><li>সহজ বাংলায় সাইবার সচেতনতা কর্মশালা</li><li>বাস্তব উদাহরণ ও হাতে-কলমে অনুশীলন</li></ul><button class="btn navy" data-nav="train" style="margin-top:10px">প্রশিক্ষণের অনুরোধ করুন</button></div></details>
   </div>
-
-  <div class="band2 edu">
-   <div class="cta"><div><h3>আপনার প্রতিষ্ঠানে সাইবার নিরাপত্তা প্রশিক্ষণ</h3><p>স্কুল, কলেজ, অফিস বা কমিউনিটির জন্য সহজ বাংলায় সচেতনতা কর্মশালা।</p></div><button class="btn" data-nav="train">প্রশিক্ষণের অনুরোধ করুন</button></div>
-  </div>
-
-  <div class="warn">
-    <h4><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>সবচেয়ে জরুরি কথা</h4>
-    বিকাশ, নগদ, রকেট, ব্যাংক, পুলিশ বা ৯৯৯ — কেউই কখনো আপনার পিন, ওটিপি বা পাসওয়ার্ড চায় না। কেউ চাইলে সে নিশ্চিতভাবে প্রতারক।
+  <div class="welcome mini edu">
+   <span class="avatar" data-photo>র</span>
+   <div><q>স্বাগত! সাইবার বিপদে আপনাকে নিরাপদ রাখতে আমার এই ক্ষুদ্র প্রয়াস।</q>
+   <span class="by">— <b>মোঃ রবিউল ইসলাম</b><br>প্রভাষক, তথ্য ও যোগাযোগ প্রযুক্তি, ঘাগড়া কলেজ, রাঙ্গামাটি</span></div>
   </div>
 </section>
 
@@ -484,11 +505,11 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
 <section class="view" id="v-urgent">
   <div class="card danger emg">
     <span class="tag red">এই মুহূর্তে আক্রমণ চলছে?</span>
-    <h4>প্রথম ৫ মিনিটে এই তিনটি কাজ করুন</h4>
+    <span class="pill g" style="margin-left:6px">🟢 প্রথম করণীয়</span><h4>প্রথম ৫ মিনিটে এই তিনটি কাজ করুন</h4>
     <ol style="margin:4px 0 12px;padding-left:22px">
-      <li><b>যোগাযোগ বন্ধ করুন।</b> কল কেটে দিন, প্রতারকের মেসেজের উত্তর দেবেন না।</li>
+      <li><b>যোগাযোগ বন্ধ করুন।</b> কল কাটুন, উত্তর দেবেন না।</li>
       <li><b>কোনো কোড, পিন বা টাকা দেবেন না</b> — যত চাপই দিক।</li>
-      <li><b>স্ক্রিনশট নিন</b>, তারপর নিচ থেকে আপনার পরিস্থিতি বেছে নিন।</li>
+      <li><b>স্ক্রিনশট নিন</b> — তারপর নিচে পরিস্থিতি বেছে নিন।</li>
     </ol>
     <div class="row"><a class="btn red" href="tel:999">৯৯৯-এ কল করুন</a><button class="btn line" id="urgSay" data-say>শুনুন</button></div>
   </div>
@@ -504,21 +525,21 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
   <div class="chips" id="scTabs"><button data-st="link"><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg> লিংক</button><button data-st="msg"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg> মেসেজ</button><button data-st="file"><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg> ফাইল</button><button data-st="mask"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg> ছবি ঢাকুন</button></div>
   <div class="card amb" data-sp="link">
    <h4><svg class="i" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>লিংক পরীক্ষক</h4>
-   <p class="muted" style="margin:0 0 10px">সন্দেহজনক লিংক এখানে পেস্ট করুন। লিংকটি খোলা হবে না — শুধু ঠিকানাটি পড়ে পরীক্ষা করা হবে।</p>
+   <span class="pill b">🔵 লিংক খোলা হয় না — শুধু পড়া হয়</span><p class="muted" style="margin:0 0 12px">সন্দেহজনক লিংক পেস্ট করুন।</p>
    <input class="scan-in" id="scLink" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="যেমন: bkash-bonus.top/login">
    <div class="row" style="margin-top:10px"><button class="btn navy" id="scLinkGo">পরীক্ষা করুন</button><button class="btn line" data-paste="scLink">পেস্ট করুন</button><button class="btn line" data-clear="scLink">মুছুন</button></div>
    <p class="priv"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>সব পরীক্ষা আপনার ফোনেই হয় — কিছুই কোথাও পাঠানো হয় না</p>
   </div>
   <div class="card amb" data-sp="msg" hidden>
    <h4><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M12 8v3M12 13.5h.01"/></svg>মেসেজ স্ক্যাম বিশ্লেষক</h4>
-   <p class="muted" style="margin:0 0 10px">সন্দেহজনক এসএমএস, হোয়াটসঅ্যাপ বা মেসেঞ্জারের লেখা এখানে পেস্ট করুন।</p>
+   <span class="pill b">🔵 মেসেজ কোথাও যায় না</span><p class="muted" style="margin:0 0 12px">এসএমএস, হোয়াটসঅ্যাপ বা মেসেঞ্জারের লেখা পেস্ট করুন।</p>
    <textarea class="scan-in" id="scMsg" placeholder="মেসেজটি এখানে পেস্ট করুন..."></textarea>
    <div class="row" style="margin-top:10px"><button class="btn navy" id="scMsgGo">পরীক্ষা করুন</button><button class="btn line" data-paste="scMsg">পেস্ট করুন</button><button class="btn line" data-clear="scMsg">মুছুন</button></div>
    <p class="priv"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>মেসেজটি কোথাও পাঠানো বা সংরক্ষণ করা হয় না</p>
   </div>
   <div class="card amb" data-sp="file" hidden>
    <h4><svg class="i" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg>ভুয়া ফাইল স্ক্যানার</h4>
-   <p class="muted" style="margin:0 0 10px">কেউ ফাইল পাঠালে বা ডাউনলোড হলে তার নাম বা লিংক লিখুন — অথবা ফোন থেকে ফাইলটি বেছে নিন।</p>
+   <span class="pill b">🔵 ফাইল আপলোড হয় না</span><p class="muted" style="margin:0 0 12px">ফাইলের নাম বা লিংক লিখুন — অথবা ফাইলটি বেছে নিন।</p>
    <input class="scan-in" id="scFile" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="যেমন: invoice.pdf.apk">
    <div class="row" style="margin-top:10px"><button class="btn navy" id="scFileGo">পরীক্ষা করুন</button><button class="btn line" data-clear="scFile">মুছুন</button></div>
    <div class="drop"><label class="btn line" for="scPick" style="cursor:pointer">ফোন থেকে ফাইল বেছে নিন</label><input type="file" id="scPick" hidden><p class="muted" style="margin:8px 0 0">ফাইলটি খোলা বা আপলোড হয় না — শুধু নাম ও শুরুর কয়েকটি বাইট পড়ে আসল ধরন যাচাই করা হয়।</p></div>
@@ -526,7 +547,7 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
   </div>
   <div class="card amb" id="masker" data-sp="mask" hidden>
     <h4><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/><path d="M14 13h4v3h-4z" fill="currentColor"/></svg>স্ক্রিনশট প্রাইভেসি মাস্কার</h4>
-    <p class="muted" style="margin:0 0 10px">পুলিশ বা অন্য কাউকে স্ক্রিনশট দেওয়ার আগে নিজের ব্যক্তিগত তথ্য ঢেকে দিন। ছবিটি কোথাও আপলোড হয় না — সব কাজ আপনার ফোনেই হয়।</p>
+    <span class="pill b">🔵 ছবি আপলোড হয় না</span><p class="muted" style="margin:0 0 12px">পুলিশকে দেওয়ার আগে ব্যক্তিগত তথ্য ঢেকে দিন।</p>
     <div id="mkPick"><label class="btn navy" for="mkFile" style="cursor:pointer">স্ক্রিনশট বেছে নিন</label></div>
     <input type="file" id="mkFile" accept="image/*" hidden>
     <div id="mkTools" hidden>
@@ -535,15 +556,15 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
       <div class="mkwrap"><canvas id="mkCanvas" aria-label="স্ক্রিনশট"></canvas></div>
       <div class="row"><button class="btn line" id="mkUndo">আগের অবস্থায়</button><button class="btn line" id="mkReset">শুরু থেকে</button><button class="btn navy" id="mkSave">ডাউনলোড করুন</button><button class="btn line" id="mkShare">শেয়ার করুন</button><button class="btn line" id="mkNew">অন্য ছবি</button></div>
     </div>
-    <div class="warn" style="margin:12px 0 0"><h4>কী ঢাকবেন, কী ঢাকবেন না</h4><ul>
+    <details class="acc" style="margin:16px 0 0"><summary>🛈 <span>কী ঢাকবেন, কী ঢাকবেন না</span></summary><div class="ab"><ul class="blist">
       <li><b>ঢাকুন:</b> নিজের ব্যালেন্স, অন্য পরিচিতদের নাম-নম্বর, ঠিকানা, পরিচয়পত্র নম্বর, ব্যক্তিগত ছবি।</li>
       <li><b>ঢাকবেন না:</b> প্রতারকের নম্বর বা আইডি, লেনদেন নম্বর, তারিখ ও সময় — এগুলোই তদন্তের মূল প্রমাণ।</li>
       <li>সবচেয়ে নিরাপদ পদ্ধতি ‘কালো বক্স’। আসল স্ক্রিনশটটিও মুছবেন না — তদন্তে প্রয়োজন হতে পারে।</li>
-      <li>সংরক্ষিত ছবি থেকে লুকানো তথ্য (যেমন লোকেশন) নিজে থেকেই মুছে যায়।</li></ul></div>
+      <li>সংরক্ষিত ছবি থেকে লুকানো তথ্য (যেমন লোকেশন) নিজে থেকেই মুছে যায়।</li></ul></div></details>
   </div>
   <div id="scOut" aria-live="polite"></div>
   <div class="card"><h4>প্রশ্নের উত্তর দিয়ে যাচাই করতে চান?</h4><p class="muted" style="margin:0 0 10px">কল বা অফার নিয়ে সন্দেহ হলে কয়েকটি সহজ প্রশ্নের উত্তর দিন।</p><button class="btn line" data-nav="checker">এটা কি প্রতারণা? — প্রশ্নোত্তর</button></div>
-  <p class="foot">এই পরীক্ষা পরিচিত কৌশল ধরতে পারে, কিন্তু সব প্রতারণা নয়। ‘কম ঝুঁকি’ দেখালেও অচেনা উৎসকে কখনো পিন, ওটিপি বা টাকা দেবেন না।</p>
+  <p class="foot">⚠️ সব প্রতারণা ধরা পড়ে না — ‘কম ঝুঁকি’ হলেও অচেনা কাউকে পিন, ওটিপি বা টাকা দেবেন না।</p>
 </section>
 
 <!-- CHECKER -->
@@ -585,7 +606,7 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
 
 <!-- EVIDENCE -->
 <section class="view" id="v-evidence">
-  <div class="card"><h4>প্রমাণ সংগ্রহ ও অভিযোগ</h4><p class="muted" style="margin:0">ভালো প্রমাণ থাকলে পুলিশ, ব্যাংক বা প্ল্যাটফর্ম দ্রুত ব্যবস্থা নিতে পারে। কিছু ডিলিট করার আগে প্রমাণ রাখুন।</p></div>
+  <div class="card"><h4>প্রমাণ সংগ্রহ ও অভিযোগ</h4><ul class="blist g"><li><b>কিছু মুছবেন না</b> — আগে প্রমাণ রাখুন</li><li>ভালো প্রমাণ = দ্রুত ব্যবস্থা</li></ul></div>
   <div class="chips" id="evTabs"></div>
   <div id="evBody"></div>
   <button class="btn navy full" data-nav="complaint" style="margin-bottom:8px">অভিযোগের খসড়া তৈরি করুন</button>
@@ -615,7 +636,7 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
   </div>
   <div class="card">
     <h4><svg class="i" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg>আপনার নামে কয়টি সিম আছে?</h4>
-    <p style="margin:0">ফোন থেকে <b>*১৬০০১#</b> ডায়াল করে জাতীয় পরিচয়পত্রের শেষ ৪ সংখ্যা দিন। ফিরতি এসএমএসে আপনার নামে নিবন্ধিত নম্বরগুলো দেখাবে — সেবাটি বিনামূল্যে। অচেনা নম্বর থাকলে ‘আমার নামে অচেনা সিম’ গাইড দেখুন।</p>
+    <ul class="blist g"><li>ডায়াল করুন <b>*১৬০০১#</b></li><li>এনআইডির শেষ ৪ সংখ্যা দিন</li><li>এসএমএসে আপনার নামের সব সিম আসবে — বিনামূল্যে</li><li>অচেনা নম্বর থাকলে ‘আমার নামে অচেনা সিম’ গাইড দেখুন</li></ul>
     <div class="row" style="margin-top:10px"><a class="btn navy" href="tel:*16001%23">এখনই ডায়াল করুন</a><button class="btn line" data-cat="sim">গাইড দেখুন</button></div>
   </div>
   <div class="card"><h4><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg>স্ক্রিনশট প্রাইভেসি মাস্কার</h4><p class="muted" style="margin:0 0 10px">পুলিশকে দেওয়ার আগে স্ক্রিনশটের ব্যক্তিগত তথ্য ঢেকে দিন — ফোনেই, আপলোড ছাড়া।</p><button class="btn navy" data-nav="scan-mask">মাস্কার খুলুন</button></div>
@@ -623,39 +644,38 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
 
 <!-- LEARN -->
 <section class="view" id="v-learn">
-  <div class="card"><h4>সচেতনতা ও শিক্ষা</h4><p class="muted" style="margin:0">বিপদে পড়ার আগেই শিখে রাখুন। প্রতিটি বিষয়ে চাপ দিয়ে পড়ুন — পরিবার ও বন্ধুদের সাথে শেয়ার করুন।</p></div>
+  <div class="card"><h4>সচেতনতা ও শিক্ষা</h4><p class="muted" style="margin:0">বিপদের আগেই শিখুন — বিষয়ে চাপ দিয়ে পড়ুন।</p></div>
   <div id="artList"></div>
   <button class="btn navy full" data-nav="examples" style="margin-top:8px">প্রতারণার বাস্তব নমুনা দেখুন</button>
 </section>
 
 <!-- TRAIN -->
 <section class="view" id="v-train">
-  <div class="card"><h4>সাইবার নিরাপত্তা প্রশিক্ষণ</h4><p style="margin:0">স্কুল, কলেজ, অফিস, ব্যাংক বা কমিউনিটির জন্য সহজ বাংলায় সাইবার সচেতনতা কর্মশালা। বাস্তব উদাহরণ, হাতে-কলমে অনুশীলন আর প্রশ্নোত্তরের মাধ্যমে শেখানো হয়।</p></div>
-  <div class="card"><h4>যে বিষয়গুলো শেখানো হয়</h4><ul>
-   <li>সোশ্যাল ইঞ্জিনিয়ারিং ও প্রতারণা চেনার কৌশল</li><li>মোবাইল ব্যাংকিং ও অনলাইন লেনদেনের নিরাপত্তা</li><li>সামাজিক মাধ্যমে গোপনীয়তা ও অ্যাকাউন্ট সুরক্ষা</li><li>শক্তিশালী পাসওয়ার্ড ও দুই ধাপের যাচাই</li><li>ব্ল্যাকমেইল ও হয়রানি হলে করণীয়</li><li>শিশু ও কিশোরদের অনলাইন নিরাপত্তা (অভিভাবক ও শিক্ষকদের জন্য)</li><li>অফিসে র‍্যানসমওয়্যার ও ফিশিং প্রতিরোধ</li></ul></div>
-  <div class="card"><h4>যাদের জন্য</h4><ul><li>শিক্ষার্থী — স্কুল, কলেজ ও বিশ্ববিদ্যালয়</li><li>শিক্ষক ও অভিভাবক</li><li>অফিস ও ব্যবসা প্রতিষ্ঠানের কর্মী</li><li>সাধারণ মানুষ ও কমিউনিটি সংগঠন</li></ul></div>
-  <div class="card">
-   <h4>প্রশিক্ষণের অনুরোধ</h4>
-   <p class="muted" style="margin:0 0 6px">ফর্ম পূরণ করে ‘ইমেইল তৈরি করুন’ চাপুন — আপনার ইমেইল অ্যাপে বার্তাটি তৈরি হয়ে যাবে, শুধু পাঠিয়ে দিন।</p>
+  <div class="card" style="padding:20px;margin-bottom:12px"><h4>সাইবার নিরাপত্তা প্রশিক্ষণ</h4><ul class="blist g"><li>স্কুল, কলেজ, অফিস ও কমিউনিটির জন্য</li><li>বাস্তব উদাহরণ, হাতে-কলমে অনুশীলন, প্রশ্নোত্তর</li></ul></div>
+  <details class="acc"><summary>📚 <span>যে বিষয়গুলো শেখানো হয়</span></summary><div class="ab"><ul class="blist">
+   <li>সোশ্যাল ইঞ্জিনিয়ারিং ও প্রতারণা চেনার কৌশল</li><li>মোবাইল ব্যাংকিং ও অনলাইন লেনদেনের নিরাপত্তা</li><li>সামাজিক মাধ্যমে গোপনীয়তা ও অ্যাকাউন্ট সুরক্ষা</li><li>শক্তিশালী পাসওয়ার্ড ও দুই ধাপের যাচাই</li><li>ব্ল্যাকমেইল ও হয়রানি হলে করণীয়</li><li>শিশু ও কিশোরদের অনলাইন নিরাপত্তা (অভিভাবক ও শিক্ষকদের জন্য)</li><li>অফিসে র‍্যানসমওয়্যার ও ফিশিং প্রতিরোধ</li></ul></div></details>
+  <details class="acc"><summary>👥 <span>যাদের জন্য</span></summary><div class="ab"><ul class="blist"><li>শিক্ষার্থী — স্কুল, কলেজ ও বিশ্ববিদ্যালয়</li><li>শিক্ষক ও অভিভাবক</li><li>অফিস ও ব্যবসা প্রতিষ্ঠানের কর্মী</li><li>সাধারণ মানুষ ও কমিউনিটি সংগঠন</li></ul></div></details>
+  <details class="acc"><summary>📝 <span>প্রশিক্ষণের অনুরোধ<span class="sm">ফর্ম পূরণ করে ইমেইল পাঠান</span></span></summary><div class="ab">
+   <p class="muted" style="margin:0 0 6px">ফর্ম পূরণ → ‘ইমেইল তৈরি করুন’ → পাঠিয়ে দিন।</p>
    <label class="f" for="t-org">প্রতিষ্ঠানের নাম</label><input class="fi" id="t-org">
    <div class="two"><div><label class="f" for="t-name">যোগাযোগকারীর নাম</label><input class="fi" id="t-name"></div><div><label class="f" for="t-phone">মোবাইল নম্বর</label><input class="fi" id="t-phone" inputmode="tel"></div></div>
    <div class="two"><div><label class="f" for="t-type">প্রতিষ্ঠানের ধরন</label><select class="fi" id="t-type"><option>স্কুল / কলেজ</option><option>বিশ্ববিদ্যালয়</option><option>অফিস / ব্যবসা</option><option>ব্যাংক / আর্থিক প্রতিষ্ঠান</option><option>কমিউনিটি / সংগঠন</option></select></div><div><label class="f" for="t-count">আনুমানিক অংশগ্রহণকারী</label><input class="fi" id="t-count" inputmode="numeric"></div></div>
    <label class="f" for="t-msg">আপনার প্রয়োজন</label><textarea class="fi" id="t-msg" placeholder="কোন বিষয়ে, কবে, কোথায় প্রশিক্ষণ চান..."></textarea>
    <div class="row" style="margin-top:14px"><button class="btn navy" id="tSend">ইমেইল তৈরি করুন</button><button class="btn line" id="tCopy">বার্তা কপি করুন</button></div>
    <p class="muted" style="margin:10px 0 0">ইমেইল ঠিকানা: <b id="tMail" style="color:var(--ink)"></b></p>
-  </div>
+  </div></details>
 </section>
 
 <!-- ALERTS -->
 <section class="view" id="v-alerts">
-  <div class="card"><h4>নতুন প্রতারণা সতর্কতা</h4><p class="muted" style="margin:0">পুলিশ ও সংবাদমাধ্যমে প্রকাশিত সাম্প্রতিক প্রতারণার ধরন। প্রতিটির সাথে সূত্র দেওয়া আছে।</p></div>
+  <div class="card"><h4>নতুন প্রতারণা সতর্কতা</h4><p class="muted" style="margin:0">সাম্প্রতিক কৌশল — চাপ দিলে বিস্তারিত ও সূত্র।</p></div>
   <div class="card" id="alertsAll"></div>
   <button class="btn line full" id="alShare">সতর্কতাগুলো পরিবারকে পাঠান</button>
 </section>
 
 <!-- POSTER -->
 <section class="view" id="v-poster">
-  <div class="card noprint"><h4>প্রচারের পোস্টার</h4><p class="muted" style="margin:0">এই পোস্টার প্রিন্ট করে কলেজ, কোচিং, দোকান বা ডিজিটাল সেন্টারে লাগান। কিউআর কোড স্ক্যান করলেই সাইবারতরী খুলবে।</p>
+  <div class="card noprint" style="padding:20px"><h4>প্রচারের পোস্টার</h4><details class="acc" style="margin:8px 0 12px"><summary>🖨️ <span>প্রিন্ট করার নিয়ম</span></summary><div class="ab"><ul class="blist"><li>ওয়েবসাইটের ঠিকানা ঠিক আছে কিনা দেখুন</li><li>‘প্রিন্ট করুন’ চাপুন — A4 কাগজে</li><li>কলেজ, কোচিং, দোকান বা ডিজিটাল সেন্টারে লাগান</li><li>কিউআর স্ক্যান করলেই সাইবারতরী খুলবে</li></ul></div></details>
    <label class="f" for="pUrl">ওয়েবসাইটের ঠিকানা</label><input class="fi" id="pUrl" inputmode="url">
    <p class="muted" id="pNote" style="margin:6px 0 0"></p>
    <div class="row" style="margin-top:10px"><button class="btn navy" id="pPrint">প্রিন্ট করুন</button></div></div>
@@ -674,12 +694,12 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
   <div class="card">
     <span class="avatar lg" data-photo>র</span>
     <h4 style="justify-content:center">সাইবারতরী সম্পর্কে</h4>
-    <p style="margin:0 0 8px">সাইবার বিপদে পড়া সাধারণ মানুষ যেন আতঙ্কিত না হয়ে সহজ বাংলায় ধাপে ধাপে সমাধান পান — এই লক্ষ্যে সাইবারতরী তৈরি। অ্যাপটি সম্পূর্ণ বিনামূল্যে, বিজ্ঞাপনমুক্ত এবং ইন্টারনেট ছাড়াও চলে।</p>
+    <ul class="blist g" style="margin:0 0 12px"><li><b>উদ্দেশ্য:</b> সাইবার বিপদে আতঙ্ক নয়, ধাপে ধাপে সমাধান</li><li><b>বিনামূল্যে</b> · <b>বিজ্ঞাপনমুক্ত</b> · <b>ইন্টারনেট ছাড়াও চলে</b></li></ul>
     <p class="muted" style="margin:0"><b style="color:var(--ink)">নির্মাতা:</b> মোঃ রবিউল ইসলাম<br>প্রভাষক, তথ্য ও যোগাযোগ প্রযুক্তি, ঘাগড়া কলেজ, রাঙ্গামাটি<br>সাইবার সচেতনতা চ্যানেল: সাইবারতরী</p>
   </div>
-  <div class="card"><h4>আপনার গোপনীয়তা</h4><ul><li>অ্যাপটি আপনার কোনো তথ্য সংগ্রহ বা কোথাও পাঠায় না।</li><li>টিক চিহ্ন, ফর্মের লেখা ও লেখার আকার শুধু আপনার ফোনে সংরক্ষিত থাকে।</li><li>পাসওয়ার্ড পরীক্ষকে লেখা পাসওয়ার্ড কোথাও সংরক্ষণ হয় না।</li></ul></div>
-  <div class="card"><h4>দায়মুক্তি</h4><p class="muted" style="margin:0">এই অ্যাপের তথ্য সাধারণ সহায়তার জন্য; এটি আইনি পরামর্শ নয়। হেল্পলাইন নম্বর ও সেবা পরিবর্তন হতে পারে — সংশ্লিষ্ট প্রতিষ্ঠানের অফিসিয়াল উৎসে যাচাই করুন। গুরুতর ক্ষেত্রে সরাসরি পুলিশ বা আইনজীবীর সাহায্য নিন।</p></div>
-  <div class="card"><h4>যোগাযোগ</h4><p style="margin:0 0 10px">ভুল তথ্য, নতুন প্রতারণার ধরন বা পরামর্শ জানাতে ইমেইল করুন। মনে রাখবেন — এটি জরুরি সেবা নয়; বিপদে সরাসরি ৯৯৯ বা হেল্পলাইনে কল করুন।</p><div class="row"><a class="btn navy" id="cMail" href="#">ইমেইল করুন</a></div><p class="muted" style="margin:10px 0 0">ইমেইল ঠিকানা: <b id="cMailTxt" style="color:var(--ink)"></b></p></div>
+  <details class="acc"><summary>🔒 <span>আপনার গোপনীয়তা<span class="sm">কোনো তথ্য সংগ্রহ হয় না</span></span></summary><div class="ab"><ul class="blist"><li>অ্যাপটি আপনার কোনো তথ্য সংগ্রহ বা কোথাও পাঠায় না।</li><li>টিক চিহ্ন, ফর্মের লেখা ও লেখার আকার শুধু আপনার ফোনে সংরক্ষিত থাকে।</li><li>পাসওয়ার্ড পরীক্ষকে লেখা পাসওয়ার্ড কোথাও সংরক্ষণ হয় না।</li></ul></div></details>
+  <details class="acc"><summary>⚖️ <span>দায়মুক্তি<span class="sm">আইনি পরামর্শ নয়</span></span></summary><div class="ab"><ul class="blist"><li>সাধারণ সহায়তার জন্য — আইনি পরামর্শ নয়</li><li>হেল্পলাইন নম্বর বদলাতে পারে — অফিসিয়াল উৎসে যাচাই করুন</li><li>গুরুতর ক্ষেত্রে সরাসরি পুলিশ বা আইনজীবীর কাছে যান</li></ul></div></details>
+  <details class="acc"><summary>✉️ <span>যোগাযোগ<span class="sm">ভুল তথ্য বা পরামর্শ জানান</span></span></summary><div class="ab"><ul class="blist" style="margin:0 0 10px"><li>ভুল তথ্য, নতুন প্রতারণা বা পরামর্শ জানাতে ইমেইল করুন</li><li><b>এটি জরুরি সেবা নয়</b> — বিপদে ৯৯৯ বা হেল্পলাইনে কল করুন</li></ul><div class="row"><a class="btn navy" id="cMail" href="#">ইমেইল করুন</a></div><p class="muted" style="margin:10px 0 0">ইমেইল ঠিকানা: <b id="cMailTxt" style="color:var(--ink)"></b></p></div></details>
   <h3 class="sec">সাধারণ জিজ্ঞাসা</h3>
   <div id="faq"></div>
   <p class="foot" id="verified2"></p>
@@ -892,6 +912,7 @@ function route(){
   $("#back").classList.toggle("on",view!=="home");
   if(cat){renderDetail(cat);$("#hTitle").textContent=cat.title;$("#hSub").textContent=cat.urgent?"জরুরি — ধাপ ১ থেকে শুরু করুন":"ধাপে ধাপে সমাধান";}
   else{$("#hTitle").textContent=TITLES[view][0];$("#hSub").textContent=TITLES[view][1];}
+  document.body.classList.toggle("at-home",!cat&&view==="home");
   if(view==="home")renderHome();
   if(view==="poster")renderPoster();
   if(view==="scan")showScanTab(scanTab);
@@ -910,8 +931,8 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-nav]");if(
 function progress(c){const d=st.get("done_"+c.id,[]).length;return d?`<span class="pg">${bn(c.steps.length)}টির মধ্যে ${bn(d)}টি ধাপ সম্পন্ন</span>`:"";}
 function renderHome(){
   const card=c=>`<button class="cat" data-cat="${c.id}" style="--c:${COL[c.id]}"><span class="ico">${svg(c.id)}</span><b>${c.title}</b>${progress(c)}</button>`;
-  $("#cats").innerHTML=CATS.filter(c=>c.main).map(card).join("");
-  $("#more").innerHTML=CATS.filter(c=>!c.main).map(card).join("");
+  const TOP=["money","social","blackmail","phone"];$("#cats").innerHTML=TOP.map(id=>CATS.find(c=>c.id===id)).filter(Boolean).map(card).join("");
+  $("#more").innerHTML=CATS.filter(c=>!TOP.includes(c.id)).map(card).join("");
 }
 $("#urgSay").onclick=e=>speak("প্রথম ৫ মিনিটে এই তিনটি কাজ করুন। এক, যোগাযোগ বন্ধ করুন। কল কেটে দিন, প্রতারকের মেসেজের উত্তর দেবেন না। দুই, কোনো কোড, পিন বা টাকা দেবেন না, যত চাপই দিক। তিন, স্ক্রিনশট নিন, তারপর আপনার পরিস্থিতি বেছে নিন। জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।",e.currentTarget);
 $("#urgList").innerHTML=URG.map(u=>`<button data-cat="${u.c}"><span class="ico r">${svg(u.c)}</span><span style="flex:1"><b>${u.t}</b><span class="s">${u.d}</span></span>${CHEV}</button>`).join("");
@@ -932,18 +953,19 @@ function renderDetail(c){
   const done=st.get("done_"+c.id,[]);
   $("#v-detail").innerHTML=`
    <div class="card ${c.urgent?'emg':''}"><span class="tag ${c.urgent?'red':'calm'}">${c.urgent?'জরুরি — এখনই শুরু করুন':'ধাপে ধাপে করুন'}</span>
-    <h4><span class="ico" style="background:color-mix(in srgb,${COL[c.id]} 14%,transparent);color:${COL[c.id]}">${svg(c.id)}</span>${c.title}</h4><p class="muted" style="margin:0">${c.intro}</p>
+    <h4><span class="ico" style="background:color-mix(in srgb,${COL[c.id]} 14%,transparent);color:${COL[c.id]}">${svg(c.id)}</span>${c.title}</h4>
     <div class="calls">${c.hl.filter(k=>HL[k].t).slice(0,3).map(k=>`<a href="tel:${HL[k].t}">${CALL}<span>${SHORT[k]||HL[k].n}<small>${bn(HL[k].t)}</small></span></a>`).join("")}</div>
     <div class="qa"><button class="btn line" data-say>শুনুন</button><button class="btn line" id="dShare">পরিবারকে পাঠান</button></div></div>
-   <div class="card"><h4>করণীয় তালিকা</h4>
+   <div class="card" style="padding:20px"><span class="pill g">🟢 প্রথম করণীয় — ক্রম অনুযায়ী</span>
     <div class="bar"><i id="dBar"></i></div><p class="muted" id="dTxt" style="margin:0 0 4px"></p>
     <ol class="steps" id="dSteps">${c.steps.map((s,i)=>`<li class="step ${done.includes(i)?'done':''}"><input type="checkbox" id="s${i}" data-i="${i}" ${done.includes(i)?'checked':''}><div style="flex:1"><label for="s${i}"><span class="n">ধাপ ${bn(i+1)}</span><span class="h t">${splitStep(s)[0]}</span></label>${splitStep(s)[1]?`<button class="tg" data-tg="${i}">বিস্তারিত ▾</button><span class="more t" id="m${i}" hidden>${splitStep(s)[1]}</span>`:""}</div></li>`).join("")}</ol>
     ${c.links?`<div class="row" style="margin-top:8px">${c.links.map(l=>`<a class="btn navy" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div>`:""}
-    ${c.tip?`<p class="muted" style="margin:12px 0 0">টিপস: ${c.tip}</p>`:""}
+    ${c.tip?`<p style="margin:14px 0 0;font-size:15px">💡 <b>টিপস:</b> ${c.tip}</p>`:""}
    </div>
-   <div class="warn"><h4><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>কী করবেন না (সতর্কতা)</h4><ul class="nolist">${c.donts.map(d=>`<li><span>${d}</span></li>`).join("")}</ul></div>
-   ${c.evidence?`<div class="card"><h4>প্রমাণ সংগ্রহ — যা সংরক্ষণ করবেন</h4><ul class="evd">${c.evidence.map(x=>`<li><span>${x}</span></li>`).join("")}</ul><button class="btn line" data-nav="evidence" style="margin-top:8px">স্ক্রিনশট ও লিংক রাখার নিয়ম</button></div>`:""}
-   <div class="card"><h4>যাদের সাথে যোগাযোগ করবেন</h4>${c.hl.map(hlHTML).join("")}</div>
+   <div class="card" style="padding:20px;border-color:#FECDD3;margin-bottom:14px"><span class="pill r">🔴 কী করবেন না</span><ul class="nolist">${c.donts.map(d=>`<li><span>${d}</span></li>`).join("")}</ul></div>
+   <details class="acc"><summary>ⓘ <span>আরও জানুন — এটা কী?</span></summary><div class="ab"><p style="margin:0">${c.intro}</p></div></details>
+   ${c.evidence?`<details class="acc"><summary>📸 <span>প্রমাণ সংগ্রহ — যা সংরক্ষণ করবেন</span></summary><div class="ab"><ul class="evd">${c.evidence.map(x=>`<li><span>${x}</span></li>`).join("")}</ul><button class="btn line" data-nav="evidence" style="margin-top:8px">স্ক্রিনশট ও লিংক রাখার নিয়ম</button></div></details>`:""}
+   <details class="acc"><summary>📞 <span>যাদের সাথে যোগাযোগ করবেন</span></summary><div class="ab">${c.hl.map(hlHTML).join("")}</div></details>
    <div class="card edu"><div class="helpful"><b style="margin-right:6px">এই গাইড কি কাজে লেগেছে?</b><button class="btn line" data-help="yes">হ্যাঁ</button><button class="btn line" data-help="no">না</button></div><p class="muted" id="hMsg" style="margin:8px 0 0" hidden></p></div>
    <div class="row" style="margin-bottom:8px"><button class="btn navy" id="dComp">অভিযোগের খসড়া তৈরি করুন</button><button class="btn line" data-nav="evidence">প্রমাণ সংগ্রহের নিয়ম</button><button class="btn line" id="dReset">টিক মুছে ফেলুন</button></div>`;
   const fullText=()=>`${c.title}।\n${plain(c.intro)}\n\nকরণীয়:\n${c.steps.map((s,i)=>`ধাপ ${bn(i+1)}: ${plain(s)}`).join("\n")}\n\nকী করবেন না:\n${c.donts.map(d=>"• "+d).join("\n")}`;
@@ -989,7 +1011,7 @@ renderCk();
 /* ================= OWNER PHOTO (robi.jpg, optional) ================= */
 /* language switch */
 {const setLang=l=>{st.set("lang",l);const u=new URL(location.href);u.searchParams.set("lang",l);location.replace(u.pathname+u.search+u.hash);};
- const lb=$("#langBtn"); if(CT_LANG==="en"){lb.textContent="🌐 বাংলা";lb.lang="bn";lb.setAttribute("aria-label","বাংলায় দেখুন");lb.setAttribute("data-noi18n","");}else lb.setAttribute("aria-label","View in English");
+ const lb=$("#langBtn"); if(CT_LANG==="en"){lb.innerHTML="🌐 <span class=\"lf\">বাংলা</span><span class=\"ls\">বাং</span>";lb.lang="bn";lb.setAttribute("aria-label","বাংলায় দেখুন");lb.setAttribute("data-noi18n","");}else lb.setAttribute("aria-label","View in English");
  lb.onclick=()=>setLang(CT_LANG==="en"?"bn":"en");
  const bar=$("#langBar"); bar.setAttribute("data-noi18n","");
  const nonBn=!/^bn\b/i.test(navigator.language||"")&&!/^bn/i.test((navigator.languages||[]).join(","));
@@ -1047,7 +1069,7 @@ $("#v-scan").addEventListener("click",async e=>{const p=e.target.closest("[data-
 $("#scPick").addEventListener("change",async e=>{const f=e.target.files&&e.target.files[0];if(!f||!window.CT_SCAN)return;$("#scFile").value=f.name;
   try{const r=await CT_SCAN.scanFile(f);$("#scOut").innerHTML=resultHTML("file",r,`<div class="dest">ফাইল: <b>${esc(f.name)}</b><br><span class="muted">আকার: ${bn((f.size/1024/1024).toFixed(2))} মেগাবাইট</span></div>`);bindSay("file",r);}
   catch(err){toast("ফাইলটি পড়া যায়নি");}e.target.value="";});
-$("#f5Say").onclick=e=>speak("প্রথম ৫ মিনিটে করণীয়। এক, যোগাযোগ বন্ধ করুন, কল কেটে দিন। দুই, কোনো কোড, পিন বা টাকা দেবেন না। তিন, স্ক্রিনশট নিন, তারপর হেল্পলাইনে কল করুন। জরুরি প্রয়োজনে ৯৯৯।",e.currentTarget);
+$("#f5Say").onclick=e=>speak("প্রথম করণীয়। এক, যোগাযোগ বন্ধ করুন, কল কেটে দিন। দুই, কোড, পিন বা টাকা দেবেন না। তিন, স্ক্রিনশট নিন, কিছু মুছবেন না। চার, হেল্পলাইনে কল করুন, জরুরি হলে ৯৯৯।",e.currentTarget);
 
 /* ================= EXAMPLES ================= */
 $("#exList").innerHTML=EX.map((x,i)=>`<div class="card"><span class="sample">নমুনা ${bn(i+1)}</span>
