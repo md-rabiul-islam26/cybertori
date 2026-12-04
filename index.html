@@ -460,11 +460,6 @@ details.acc .card{border:0;padding:0;margin:0 0 12px;background:transparent}
      </div>
      <div class="results" id="res" hidden></div>
      <button class="urgent" data-nav="urgent"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18h.01"/></svg>জরুরি: এখনই পদক্ষেপ নিন</button>
-     <div class="focusonly">
-     <div class="f5"><div class="hd"><span class="pill g" style="margin:0">🟢 প্রথম করণীয় — ৫ মিনিটে</span><button class="sayb" id="f5Say" data-say><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>শুনুন</button></div>
-      <ol><li><b>যোগাযোগ বন্ধ করুন</b> — কল কেটে দিন</li><li><b>কোড, পিন বা টাকা দেবেন না</b></li><li><b>স্ক্রিনশট নিন</b> — কিছু মুছবেন না</li><li><b>হেল্পলাইনে কল করুন</b> — জরুরি হলে ৯৯৯</li></ol></div>
-     <div class="redline">🔴 <span>পিন, ওটিপি বা পাসওয়ার্ড কেউ চাইলেই সে প্রতারক — বিকাশ, ব্যাংক, পুলিশ কেউ চায় না।</span></div>
-     </div>
     </div>
     <aside class="creator edu" aria-label="নির্মাতার বার্তা">
      <span class="avatar" data-photo>র</span>
@@ -521,7 +516,7 @@ details.acc .card{border:0;padding:0;margin:0 0 12px;background:transparent}
 <section class="view" id="v-urgent">
   <div class="card danger emg">
     <span class="tag red">এই মুহূর্তে আক্রমণ চলছে?</span>
-    <span class="pill g" style="margin-left:6px">🟢 প্রথম করণীয়</span><h4>প্রথম ৫ মিনিটে এই তিনটি কাজ করুন</h4>
+    <h4>প্রথম ৫ মিনিটে এই তিনটি কাজ করুন</h4>
     <ol style="margin:4px 0 12px;padding-left:22px">
       <li><b>যোগাযোগ বন্ধ করুন।</b> কল কাটুন, উত্তর দেবেন না।</li>
       <li><b>কোনো কোড, পিন বা টাকা দেবেন না</b> — যত চাপই দিক।</li>
@@ -968,14 +963,11 @@ $("#q").addEventListener("input",e=>{
 function renderDetail(c){
   const done=st.get("done_"+c.id,[]);
   $("#v-detail").innerHTML=`
-   <div class="f5 inguide"><div class="hd"><span class="pill g" style="margin:0">🟢 প্রথম করণীয় — ৫ মিনিটে</span><button class="sayb" id="dF5Say" data-say><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>শুনুন</button></div>
-      <ol><li><b>যোগাযোগ বন্ধ করুন</b> — কল কেটে দিন</li><li><b>কোড, পিন বা টাকা দেবেন না</b></li><li><b>স্ক্রিনশট নিন</b> — কিছু মুছবেন না</li><li><b>হেল্পলাইনে কল করুন</b> — জরুরি হলে ৯৯৯</li></ol></div>
-   <div class="redline">🔴 <span>পিন, ওটিপি বা পাসওয়ার্ড কেউ চাইলেই সে প্রতারক — বিকাশ, ব্যাংক, পুলিশ কেউ চায় না।</span></div>
    <div class="card ${c.urgent?'emg':''}"><span class="tag ${c.urgent?'red':'calm'}">${c.urgent?'জরুরি — এখনই শুরু করুন':'ধাপে ধাপে করুন'}</span>
     <h4><span class="ico" style="background:color-mix(in srgb,${COL[c.id]} 14%,transparent);color:${COL[c.id]}">${svg(c.id)}</span>${c.title}</h4>
     <div class="calls">${c.hl.filter(k=>HL[k].t).slice(0,3).map(k=>`<a href="tel:${HL[k].t}">${CALL}<span>${SHORT[k]||HL[k].n}<small>${bn(HL[k].t)}</small></span></a>`).join("")}</div>
     <div class="qa"><button class="btn line" data-say>শুনুন</button><button class="btn line" id="dShare">পরিবারকে পাঠান</button></div></div>
-   <div class="card" style="padding:20px"><span class="pill g">🟢 প্রথম করণীয় — ক্রম অনুযায়ী</span>
+   <div class="card" style="padding:20px"><span class="pill g">🟢 করণীয় — ক্রম অনুযায়ী</span>
     <div class="bar"><i id="dBar"></i></div><p class="muted" id="dTxt" style="margin:0 0 4px"></p>
     <ol class="steps" id="dSteps">${c.steps.map((s,i)=>`<li class="step ${done.includes(i)?'done':''}"><input type="checkbox" id="s${i}" data-i="${i}" ${done.includes(i)?'checked':''}><div style="flex:1"><label for="s${i}"><span class="n">ধাপ ${bn(i+1)}</span><span class="h t">${splitStep(s)[0]}</span></label>${splitStep(s)[1]?`<button class="tg" data-tg="${i}">বিস্তারিত ▾</button><span class="more t" id="m${i}" hidden>${splitStep(s)[1]}</span>`:""}</div></li>`).join("")}</ol>
     ${c.links?`<div class="row" style="margin-top:8px">${c.links.map(l=>`<a class="btn navy" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div>`:""}
@@ -998,7 +990,6 @@ function renderDetail(c){
   if(hv)hShow(hv);
   document.querySelectorAll("[data-help]").forEach(b=>b.onclick=()=>{const v=b.dataset.help;if(!st.get("help_"+c.id,null))track("helpful-"+v+"/"+c.id,"গাইড মূল্যায়ন");st.set("help_"+c.id,v);hShow(v);});
   $("#v-detail .qa [data-say]").onclick=e=>speak(fullText(),e.currentTarget);
-  $("#dF5Say").onclick=e=>$("#f5Say").onclick(e);
   $("#dComp").onclick=()=>{$("#f-type").value=c.id;saveForm();go("complaint");};
   upd();
 }
@@ -1091,7 +1082,6 @@ $("#v-scan").addEventListener("click",async e=>{const p=e.target.closest("[data-
 $("#scPick").addEventListener("change",async e=>{const f=e.target.files&&e.target.files[0];if(!f||!window.CT_SCAN)return;$("#scFile").value=f.name;
   try{const r=await CT_SCAN.scanFile(f);$("#scOut").innerHTML=resultHTML("file",r,`<div class="dest">ফাইল: <b>${esc(f.name)}</b><br><span class="muted">আকার: ${bn((f.size/1024/1024).toFixed(2))} মেগাবাইট</span></div>`);bindSay("file",r);}
   catch(err){toast("ফাইলটি পড়া যায়নি");}e.target.value="";});
-$("#f5Say").onclick=e=>speak("প্রথম করণীয়। এক, যোগাযোগ বন্ধ করুন, কল কেটে দিন। দুই, কোড, পিন বা টাকা দেবেন না। তিন, স্ক্রিনশট নিন, কিছু মুছবেন না। চার, হেল্পলাইনে কল করুন, জরুরি হলে ৯৯৯।",e.currentTarget);
 
 /* ================= EXAMPLES ================= */
 $("#exList").innerHTML=EX.map((x,i)=>`<div class="card"><span class="sample">নমুনা ${bn(i+1)}</span>

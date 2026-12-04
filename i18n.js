@@ -564,7 +564,8 @@
 "সাম্প্রতিক কৌশল — চাপ দিলে বিস্তারিত ও সূত্র।": "Recent tricks — tap for details and source.",
 "বিপদের আগেই শিখুন — বিষয়ে চাপ দিয়ে পড়ুন।": "Learn before trouble — tap a topic to read.",
 "নির্মাতার বার্তা": "A message from the creator",
-"প্রভাষক, তথ্য ও যোগাযোগ প্রযুক্তি, ঘাগড়া কলেজ, রাঙামাটি": "Lecturer in ICT, Ghagra College, Rangamati"
+"প্রভাষক, তথ্য ও যোগাযোগ প্রযুক্তি, ঘাগড়া কলেজ, রাঙামাটি": "Lecturer in ICT, Ghagra College, Rangamati",
+"🟢 করণীয় — ক্রম অনুযায়ী": "🟢 What to do — in order"
 });
 
   PATTERNS.push(
