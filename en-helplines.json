@@ -1,0 +1,113 @@
+{
+ "order": [
+  "e999",
+  "cid",
+  "pcsw",
+  "gd",
+  "bkash",
+  "nagad",
+  "rocket",
+  "bb",
+  "btrc",
+  "consumer",
+  "h109",
+  "child",
+  "kpr",
+  "h333",
+  "cirt"
+ ],
+ "list": {
+  "e999": {
+   "n": "National Emergency Service",
+   "d": "Police, ambulance, fire — 24 hours, free",
+   "t": "999",
+   "short": "999 emergency"
+  },
+  "cid": {
+   "n": "Cyber Police Centre, CID",
+   "d": "Complaints about all kinds of cybercrime",
+   "t": "01320010148",
+   "short": "Cyber Police"
+  },
+  "pcsw": {
+   "n": "Police Cyber Support for Women",
+   "d": "Help for women facing cyber harassment and blackmail — female officers, identity kept confidential",
+   "t": "01320000888",
+   "m": "cybersupport.women@police.gov.bd",
+   "short": "Women's Cyber Support"
+  },
+  "gd": {
+   "n": "Online GD Help",
+   "d": "Problems registering or filing a GD in the police ‘Online GD’ app — 24 hours",
+   "t": "01320001428",
+   "short": "Online GD"
+  },
+  "btrc": {
+   "n": "BTRC Complaint Centre",
+   "d": "Complaints about mobile operators and SIMs",
+   "t": "100",
+   "short": "BTRC"
+  },
+  "bkash": {
+   "n": "bKash Helpline",
+   "d": "Official number — but scammers can fake this number too, so never give a PIN or code on any call",
+   "t": "16247",
+   "short": "bKash"
+  },
+  "nagad": {
+   "n": "Nagad Helpline",
+   "d": "Official number — this number can be faked too; never give a PIN or code on any call",
+   "t": "16167",
+   "short": "Nagad"
+  },
+  "rocket": {
+   "n": "Rocket Helpline",
+   "d": "Dutch-Bangla Bank mobile banking",
+   "t": "16216",
+   "short": "Rocket"
+  },
+  "bb": {
+   "n": "Bangladesh Bank — Customer Complaints",
+   "d": "If a bank or mobile-banking provider doesn't resolve it (office hours)",
+   "t": "16236",
+   "m": "bb.cipc@bb.org.bd",
+   "short": "Bangladesh Bank"
+  },
+  "consumer": {
+   "n": "Directorate of National Consumer Rights Protection",
+   "d": "Online shopping fraud — complain within 30 days",
+   "t": "16121",
+   "short": "Consumer Rights"
+  },
+  "h109": {
+   "n": "Women & Children Violence Prevention Helpline",
+   "d": "24 hours, free",
+   "t": "109",
+   "short": "Women & Children"
+  },
+  "child": {
+   "n": "Child Helpline",
+   "d": "Child protection — 24 hours, free",
+   "t": "1098",
+   "short": "Child Helpline"
+  },
+  "kpr": {
+   "n": "Kaan Pete Roi — Emotional Support",
+   "d": "Talk confidentially when you feel low, scared or anxious — daily 3 PM to 3 AM",
+   "t": "09612119911",
+   "short": "Kaan Pete Roi"
+  },
+  "h333": {
+   "n": "National Information & Service",
+   "d": "Government information, advice and complaints",
+   "t": "333",
+   "short": "Info Service"
+  },
+  "cirt": {
+   "n": "BGD e-GOV CIRT (National Cyber Incident Response Team)",
+   "d": "Report cyber attacks on organisations, websites or servers",
+   "u": "https://www.cirt.gov.bd/incident-reporting/",
+   "short": "CIRT"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "d": "August 2026",
+  "t": "OTP fraud posing as banks, bKash and mobile operators is rising",
+  "p": "Scammers pose as representatives of banks, bKash, Nagad, Rocket, mobile operators and other organisations to obtain OTPs. Whatever they claim, hang up if they ask for a code.",
+  "s": "The Daily Observer, 31 August 2026",
+  "c": "money"
+ },
+ {
+  "d": "November 2025",
+  "t": "Cloned 999 number used to ask for PINs",
+  "p": "Scammers clone the National Emergency Service 999 number to ask for mobile-banking PINs or demand money claiming ‘a case has been filed’. Police say 999 never asks for PINs or banking details.",
+  "s": "Police Headquarters, BSS, 5 November 2025",
+  "c": "voice"
+ },
+ {
+  "d": "Recent",
+  "t": "Official numbers can be faked",
+  "p": "Scammers have faked the numbers of the bKash helpline, police officers, UNOs and Deputy Commissioners. Don't trust a familiar number on screen — if asked for a PIN, code or money, hang up and contact them yourself.",
+  "s": "Reports by DMP, Prothom Alo and bdnews24",
+  "c": "voice"
+ },
+ {
+  "d": "Recent",
+  "t": "Fake IDs using photos of police and government officials",
+  "p": "Fake social media accounts use the names and photos of senior police or government officials to ask for money or favours. An official's photo on a profile doesn't mean the account is theirs.",
+  "s": "Police Headquarters, The Financial Express",
+  "c": "bully"
+ },
+ {
+  "d": "Recent",
+  "t": "Fake traffic-fine SMS",
+  "p": "Fake SMS and links ask you to pay digital traffic-case fines. DMP Traffic Division says it never asks for PINs, passwords or OTPs.",
+  "s": "Dhaka Metropolitan Police, bdnews24",
+  "c": "link"
+ }
+]

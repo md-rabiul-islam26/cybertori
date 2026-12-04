@@ -1,0 +1,36 @@
+{
+ "fb": {
+  "t": "Facebook",
+  "s": [
+   "Open the Facebook app and tap your profile picture or menu.",
+   "Go to ‘Settings & privacy’ → ‘Settings’ → ‘Accounts Centre’.",
+   "Choose ‘Password and security’ → ‘Two-factor authentication’.",
+   "Pick your account and choose the ‘Authentication app’ method (safer than SMS).",
+   "Scan the code in Google Authenticator and confirm with the 6-digit code.",
+   "Write down the ‘recovery codes’ and keep them somewhere safe (on paper)."
+  ]
+ },
+ "wa": {
+  "t": "WhatsApp",
+  "s": [
+   "Open WhatsApp → three dots (⋮) → ‘Settings’.",
+   "Choose ‘Account’ → ‘Two-step verification’.",
+   "Tap ‘Turn on’ and set a memorable 6-digit PIN.",
+   "Add an email address so you can reset the PIN if you forget it.",
+   "Under ‘Settings’ → ‘Linked devices’, log out any unknown device.",
+   "Never tell anyone your WhatsApp 6-digit verification code."
+  ]
+ },
+ "gm": {
+  "t": "Gmail",
+  "s": [
+   "In the Gmail app tap your profile picture → ‘Manage your Google Account’.",
+   "Open the ‘Security’ tab.",
+   "Under ‘How you sign in to Google’, tap ‘2-Step Verification’.",
+   "Follow the steps to verify your phone number and turn it on.",
+   "For extra safety add an ‘Authenticator’ or ‘Passkey’.",
+   "Get ‘Backup codes’ and keep them safely on paper.",
+   "On the same page, remove any unknown device under ‘Your devices’."
+  ]
+ }
+}

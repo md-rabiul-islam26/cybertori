@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Is someone asking for your OTP, PIN or password?",
+  "w": 10
+ },
+ {
+  "q": "Are they asking you to tap an unknown link, install an app or share your screen?",
+  "w": 6
+ },
+ {
+  "q": "Are they asking you to send money first (fee, charge, tax, delivery cost)?",
+  "w": 6
+ },
+ {
+  "q": "Are they claiming to be a bank, bKash, office or police from an ordinary mobile number?",
+  "w": 5
+ },
+ {
+  "q": "Are they rushing or frightening you (account closure, case, arrest)?",
+  "w": 4
+ },
+ {
+  "q": "Is there an unexpected prize, lottery or easy-money offer?",
+  "w": 4
+ },
+ {
+  "q": "Are they saying ‘money was sent to you by mistake, please return it’?",
+  "w": 4
+ },
+ {
+  "q": "Is a ‘relative’ or ‘friend’ asking for urgent money from a new number or ID?",
+  "w": 4
+ },
+ {
+  "q": "Are they asking for a photo of your national ID, a selfie or your fingerprint?",
+  "w": 4
+ },
+ {
+  "q": "Are they asking you to keep it secret or not tell anyone?",
+  "w": 3
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "c": "money",
+  "t": "Money is being taken or was just taken",
+  "d": "From bKash, Nagad, Rocket or a bank"
+ },
+ {
+  "c": "blackmail",
+  "t": "Someone is blackmailing or threatening me now",
+  "d": "Threatening to leak photos/videos for money"
+ },
+ {
+  "c": "money",
+  "t": "Someone is asking for my PIN or OTP on the phone",
+  "d": "Hang up, then tap here"
+ },
+ {
+  "c": "voice",
+  "t": "A ‘relative’ or ‘police’ urgently wants money",
+  "d": "Verify first, then anything else"
+ },
+ {
+  "c": "social",
+  "t": "My account was just hacked",
+  "d": "Facebook, WhatsApp or email"
+ },
+ {
+  "c": "phone",
+  "t": "My phone was just stolen or snatched",
+  "d": "Block the SIM and money accounts first"
+ },
+ {
+  "c": "link",
+  "t": "I entered my password or card details on a link",
+  "d": "Change your password now"
+ },
+ {
+  "c": "pc",
+  "t": "Office computer files are locked",
+  "d": "Disconnect it from the network"
+ }
+]

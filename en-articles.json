@@ -1,0 +1,71 @@
+[
+ {
+  "t": "Why never share your OTP and PIN",
+  "p": [
+   "An OTP is a one-time secret key. Anyone who wants to enter your account or withdraw money needs that key — so scammers invent stories to get it.",
+   "bKash, Nagad, Rocket, banks, police or mobile operators never ask for your OTP or PIN by phone.",
+   "‘A code was sent to your number by mistake’, ‘tell the code to get cashback’, ‘give the code to keep your account active’ — all familiar scam lines.",
+   "Simple rule: the code is yours, and only you should ever use it."
+  ]
+ },
+ {
+  "t": "Easy ways to make a strong password",
+  "p": [
+   "The longer the password, the safer. Use at least 12 characters.",
+   "Join three or four random words and add numbers and symbols — long, but easy to remember.",
+   "Never use your name, birth year, mobile number or ‘123456’-type passwords.",
+   "Use a different password for every account — if one leaks, the others stay safe.",
+   "Turn on two-step verification for your most important accounts (email, Facebook, WhatsApp)."
+  ]
+ },
+ {
+  "t": "How to spot fake links and websites",
+  "p": [
+   "Pause before tapping: is the message rushing you, frightening you or tempting you?",
+   "Look carefully at the address — extra letters, numbers or odd endings after the real name are suspicious.",
+   "If asked to log in, go through the official app or type the address yourself, not via the link.",
+   "Never install apps (APK files) from unknown links.",
+   "If you entered information by mistake, follow the ‘I Tapped a Suspicious Link’ guide right away."
+  ]
+ },
+ {
+  "t": "Protect yourself on social media",
+  "p": [
+   "Set your phone number, address, birthday and friends list to ‘Only me’ or ‘Friends’.",
+   "Think before accepting friend requests from strangers — many scams start with fake IDs.",
+   "Never share private photos with strangers on video calls or messages.",
+   "Post ‘away from home’ updates after you return.",
+   "Check ‘Where you're logged in’ now and then and remove unknown devices."
+  ]
+ },
+ {
+  "t": "AI-cloned voices and faces — stay alert",
+  "p": [
+   "AI can now copy someone's voice — and even their face on video — from a few clips.",
+   "So if you get an ‘I'm in trouble, send money now’ call, verify first instead of trusting the voice.",
+   "Hang up and call the known old number yourself.",
+   "Agree on a secret ‘code word’ in your family and ask for it in any emergency call.",
+   "Don't keep your and your children's videos, voice and phone numbers open to everyone."
+  ]
+ },
+ {
+  "t": "Children's online safety — for parents",
+  "p": [
+   "Talk openly with your child so they tell you without fear if something bad happens online.",
+   "Give age-appropriate apps and games; Google Family Link can manage time and apps.",
+   "Teach them: never talk to, send photos to or meet strangers.",
+   "They shouldn't post their school name, address or daily routine on social media.",
+   "In danger, call Child Helpline 1098 and see the ‘Children's Online Safety’ guide."
+  ]
+ },
+ {
+  "t": "Rules for safe mobile banking",
+  "p": [
+   "Change your PIN regularly and never enter it in front of others.",
+   "Download apps only from the Play Store or App Store.",
+   "Double-check the number before sending money.",
+   "If told ‘money was sent by mistake’, check your balance; return it only through the helpline.",
+   "bKash's official number is 16247, Nagad's 16167, Rocket's 16216. But scammers can fake these numbers too — whatever the screen shows, if someone asks for a PIN or code, hang up and call the helpline yourself."
+  ]
+ }
+]

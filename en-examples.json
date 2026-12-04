@@ -1,0 +1,112 @@
+[
+ {
+  "src": "SMS — from an ordinary mobile number",
+  "msg": "Dear customer, your bKash account has been temporarily suspended. To reactivate, contact this number within 24 hours: 017XXXXXXXX",
+  "flags": [
+   "Came from an ordinary mobile number — real bKash SMS arrive under the name ‘bKash’",
+   "‘Within 24 hours’ — creating urgency",
+   "Asks you to call a different number"
+  ],
+  "right": "Open the bKash app or call 16247 yourself.",
+  "cat": "money"
+ },
+ {
+  "src": "Phone call — claiming ‘bKash head office’",
+  "msg": "Hello, I'm calling from bKash head office. ৳5,000 cashback was credited to your account by mistake. A code will arrive on your phone — just tell me the code to confirm the money.",
+  "flags": [
+   "Head office never calls from an ordinary number",
+   "‘Just tell me the code’ — asking for an OTP means fraud",
+   "Lure of unexpected money"
+  ],
+  "right": "Hang up. Never tell anyone a code.",
+  "cat": "money"
+ },
+ {
+  "src": "SMS followed by a call",
+  "msg": "(Fake SMS) ৳3,000 cash-in to your account.\n(Call shortly after) Brother, I sent money to your number by mistake, please return it, I'm in big trouble.",
+  "flags": [
+   "The SMS came from an ordinary number",
+   "No money actually arrived in your balance",
+   "Emotional pressure"
+  ],
+  "right": "Check your balance in the app. If money really arrived, return it through the helpline, not directly.",
+  "cat": "money"
+ },
+ {
+  "src": "Facebook ad",
+  "msg": "Earn ৳2,000–5,000 daily from home on your phone! Just like videos. Registration fee only ৳500. Join today, limited seats!",
+  "flags": [
+   "Unrealistic income for little work",
+   "Asks for a ‘registration fee’ first",
+   "‘Limited seats’ — urgency"
+  ],
+  "right": "Real jobs never charge money upfront. Report the ad.",
+  "cat": "job"
+ },
+ {
+  "src": "SMS or phone call",
+  "msg": "Congratulations! Your number won ৳10 lakh in the mobile operator's annual lottery. Send ৳2,500 tax to this number to claim the prize.",
+  "flags": [
+   "You never entered any lottery",
+   "Money demanded before the prize",
+   "Asks you to send money to an unknown number"
+  ],
+  "right": "Don't reply; block the number.",
+  "cat": "job"
+ },
+ {
+  "src": "Facebook Messenger — from an account named ‘Support Team’",
+  "msg": "Warning: your page will be permanently disabled within 24 hours for copyright violation. To appeal, log in at the link below. [fake link]",
+  "flags": [
+   "Facebook doesn't ask you to log in via Messenger links",
+   "Threat of page closure",
+   "Unofficial link"
+  ],
+  "right": "Don't tap the link. Check the ‘Support Inbox’ in the Facebook app for real problems.",
+  "cat": "page"
+ },
+ {
+  "src": "WhatsApp — from a friend's account",
+  "msg": "Bro, my six-digit code went to your number by mistake. Please send it, it's urgent.",
+  "flags": [
+   "The code is actually your WhatsApp verification code",
+   "Your friend's account is already hacked",
+   "‘Urgent’ — pressure"
+  ],
+  "right": "Don't share the code. Call your friend directly and tell them their account is hacked.",
+  "cat": "social"
+ },
+ {
+  "src": "Phone call — in a familiar voice",
+  "msg": "Mum, I'm in big trouble, there's been an accident. Send ৳20,000 to this number right now. Please don't tell anyone.",
+  "flags": [
+   "Call from an unknown number",
+   "‘Right now’ and ‘don't tell anyone’ — pressure and secrecy",
+   "Voices can be faked"
+  ],
+  "right": "Hang up and call your child's own number. Ask the family code word.",
+  "cat": "voice"
+ },
+ {
+  "src": "SMS",
+  "msg": "Your parcel is held because the address is incomplete. Pay ৳50 delivery charge to update the address: [fake link]",
+  "flags": [
+   "You're not expecting any parcel",
+   "Small amount used to steal card details or PIN",
+   "Unknown link"
+  ],
+  "right": "Don't tap the link. If you ordered something, check with the shop or courier's official number.",
+  "cat": "link"
+ },
+ {
+  "src": "Phone call — claiming to be ‘from the police station’",
+  "msg": "I'm calling from the police station. A case has been filed against you and an arrest warrant goes out tonight. To avoid trouble, send money to this bKash number now.",
+  "flags": [
+   "Police never ask for money by phone",
+   "Threat of arrest",
+   "Money demanded to a bKash number"
+  ],
+  "right": "Hang up. If in doubt, contact your local police station yourself or call 999.",
+  "cat": "voice"
+ }
+]

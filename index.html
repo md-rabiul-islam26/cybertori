@@ -20,6 +20,12 @@
 @font-face{font-family:'Hind Siliguri';font-weight:700;font-display:swap;src:url(hind-siliguri-bengali-700.woff2) format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC,U+A8F1}
 @font-face{font-family:'Hind Siliguri';font-weight:400;font-display:swap;src:url(hind-siliguri-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:'Hind Siliguri';font-weight:700;font-display:swap;src:url(hind-siliguri-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(inter-latin-400.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(inter-latin-600.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;font-display:swap;src:url(inter-latin-700.woff2) format('woff2')}
+html.en body,html.en button,html.en input,html.en select,html.en textarea,html.en #pdfStage{font-family:"Inter","Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+html.en ol{list-style-type:decimal}
+html.en h1,html.en h2,html.en h3,html.en h4{letter-spacing:-.01em}
 /*
 VOICE: calm, clinical, reassuring — a first-aid card for digital emergencies.
 IDEA: an emergency-services triage card: one red action, numbered steps, a ruled warning panel.
@@ -340,6 +346,11 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
 .welcome q{display:block;font-size:16px;line-height:1.6;font-weight:600;quotes:"“" "”"}
 .welcome .by{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.45}
 .welcome .by b{color:var(--ink)}
+.langbtn{white-space:nowrap;font-size:14px!important;width:auto!important;padding:0 12px;background:#fff!important;color:#0f2a4a!important;font-weight:700}
+.langbar{flex-basis:100%;display:flex;align-items:center;gap:8px;margin-top:8px;background:rgba(255,255,255,.12);border-radius:12px;padding:6px 6px 6px 12px;font-family:"Inter",system-ui,sans-serif;font-size:14px}
+.langbar[hidden]{display:none}.langbar span{flex:1}
+.langbar button{border:0;border-radius:10px;min-height:36px;padding:0 12px;font:inherit;font-weight:700;cursor:pointer}
+.langbar .go{background:#fff;color:#0f2a4a}.langbar .x{background:transparent;color:#fff;font-size:18px}
 @media(prefers-reduced-motion:no-preference){
  .step input:checked{animation:ctpop .28s ease}
  @keyframes ctpop{0%{transform:scale(.75)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
@@ -350,6 +361,13 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
 }
 @media(prefers-reduced-motion:no-preference){.view.on{animation:in .2s ease}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
 </style>
+<script>
+(function(){var p=new URLSearchParams(location.search).get("lang"),l=null;
+ try{if(p==="en"||p==="bn"){localStorage.setItem("ct_lang",JSON.stringify(p));}l=JSON.parse(localStorage.getItem("ct_lang")||"null");}catch(e){}
+ if(p==="en"||p==="bn")l=p; window.CT_LANG=(l==="en")?"en":"bn"; document.documentElement.lang=window.CT_LANG;
+ if(window.CT_LANG==="en")document.documentElement.classList.add("en");})();
+</script>
+<script src="i18n.js"></script>
 <script src="scanners.js" defer></script>
 <script src="masker.js" defer></script>
 </head>
@@ -361,8 +379,10 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
   <nav class="nav" id="topnav">
     <button data-nav="home">হোম</button><button data-nav="urgent">জরুরি সমাধান</button><button data-nav="scan">লিংক ও ফাইল পরীক্ষা</button><button data-nav="tools">নিরাপত্তা টুলস</button><button data-nav="evidence">অভিযোগ ও গাইড</button><button class="eduN" id="moreBtn">আরও ▾</button>
   </nav>
+  <button class="hb langbtn" id="langBtn" lang="en">🌐 English</button>
   <button class="hb" id="szBtn" aria-label="লেখার আকার" style="white-space:nowrap;font-size:17px">অ+</button>
   <button class="hb menu" id="menuBtn" aria-label="মেনু"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="langbar" id="langBar" hidden lang="en"><span>Visiting from outside Bangladesh?</span><button class="go" id="langBarGo">Switch to English</button><button class="x" id="langBarX" aria-label="Close">✕</button></div>
   <div class="fbar"><button class="fbtn" id="focusBtn" aria-pressed="false">🚨 আমার এখনই সাহায্য দরকার</button></div>
   <div class="offl" id="offl" hidden>আপনি এখন অফলাইনে — জরুরি গাইড, হেল্পলাইন ও টুলস তবুও কাজ করবে</div>
 </header>
@@ -706,7 +726,7 @@ h1,h2,h3,h4,h5,b,strong{font-weight:700}
 const DATA_FILES=["site","helplines","categories","urgent","examples","evidence_guides","twofa","questions","articles","faq","alerts"];
 let D={};
 try{
-  const got=await Promise.all(DATA_FILES.map(f=>fetch(""+f+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(f);return r.json();})));
+  const got=await Promise.all(DATA_FILES.map(f=>fetch((CT_LANG==="en"?"en-":"")+f+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(f);return r.json();})));
   DATA_FILES.forEach((f,i)=>D[f]=got[i]);
 }catch(e){
   document.querySelector(".wrap").innerHTML='<div class="card" style="margin-top:20px"><h4>তথ্য লোড করা যায়নি</h4><p style="margin:0 0 10px">ইন্টারনেট সংযোগ দেখে পাতাটি আবার খুলুন। জরুরি প্রয়োজনে সরাসরি কল করুন:</p><a class="btn red" href="tel:999">৯৯৯</a></div>';
@@ -739,7 +759,7 @@ const CHEV='<svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>';
 const VERIFIED=D.site.verified;
 const HL=D.helplines.list;
 const HL_ORDER=D.helplines.order;
-const bn=s=>String(s).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+const bn=s=>CT_LANG==="en"?String(s):String(s).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
 const hlHTML=k=>{const h=HL[k];return `<div class="hl"><div class="tx"><b>${h.n}</b><span>${h.d}</span></div>${h.t?`<span class="num">${bn(h.t)}</span><a class="btn red" href="tel:${h.t}" aria-label="${h.n} — কল করুন">${CALL}</a>`:""}${h.u?`<a class="btn navy" href="${h.u}" target="_blank" rel="noopener">রিপোর্ট পেজ খুলুন</a>`:""}${h.m?`<a class="btn line" href="mailto:${h.m}">ইমেইল</a>`:""}</div>`};
 
 /* ================= CATEGORIES ================= */
@@ -772,7 +792,7 @@ async function pdfLetter(t,btn){
       part.getContext("2d").drawImage(cv,0,y,cv.width,part.height,0,0,cv.width,part.height);
       if(p)pdf.addPage();pdf.addImage(part.toDataURL("image/jpeg",.92),"JPEG",0,0,W,part.height*W/cv.width);
     }
-    const d=new Date();pdf.save(`obhijog-${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}.pdf`);
+    const d=new Date();pdf.save(`${CT_LANG==='en'?'complaint':'obhijog'}-${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}.pdf`);
     toast("PDF ডাউনলোড হয়েছে");
   }catch(e){toast("PDF তৈরি করা গেল না — ‘প্রিন্ট করুন’ চাপুন, তারপর ‘PDF হিসেবে সংরক্ষণ’ বেছে নিন");}
   btn.textContent=old;btn.disabled=false;
@@ -818,12 +838,15 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const plain=h=>{const d=document.createElement("div");d.innerHTML=h;return d.textContent};
 const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t.h);t.h=setTimeout(()=>t.classList.remove("on"),2000)};
 const AB=()=>window.AndroidBridge||null;
+const T=x=>window.ctT?ctT(x):x;
 function copyText(t){
+  t=T(t);
   const b=AB(); if(b&&b.copy){b.copy(t);toast("কপি হয়েছে");return;}
   const fb=()=>{const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("কপি হয়েছে — এখন যেকোনো জায়গায় পেস্ট করুন");}catch(e){toast("কপি করা যায়নি");}ta.remove();};
   if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(()=>toast("কপি হয়েছে — এখন যেকোনো জায়গায় পেস্ট করুন"),fb);}else fb();
 }
 function shareText(t){
+  t=T(t);
   const b=AB(); if(b&&b.share){b.share(t);return;}
   if(navigator.share){navigator.share({text:t}).catch(()=>copyText(t));}else copyText(t);
 }
@@ -832,12 +855,13 @@ let speaking=false;
 function stopSpeak(){const b=AB();if(b&&b.stop)b.stop();try{speechSynthesis.cancel()}catch(e){}speaking=false;document.querySelectorAll("[data-say]").forEach(x=>x.textContent="শুনুন");}
 function speak(text,btn){
   if(speaking){stopSpeak();return;}
+  text=T(text); const EN_=CT_LANG==="en";
   const b=AB();
   if(b&&b.speak){ if(b.speak(text)){speaking=true;if(btn)btn.textContent="থামান";} else toast("ফোনে বাংলা কণ্ঠ পাওয়া যায়নি। সেটিংস → টেক্সট-টু-স্পিচ থেকে গুগলের বাংলা ভাষা যোগ করুন।"); return; }
   if(!("speechSynthesis" in window)){toast("এই ব্রাউজারে পড়ে শোনানোর সুবিধা নেই");return;}
-  const v=speechSynthesis.getVoices().find(x=>/^bn/i.test(x.lang));
+  const v=speechSynthesis.getVoices().find(x=>(EN_?/^en/i:/^bn/i).test(x.lang));
   if(!v){toast("এই ডিভাইসে বাংলা কণ্ঠ পাওয়া যায়নি। ফোনের সেটিংস → টেক্সট-টু-স্পিচ থেকে বাংলা যোগ করুন।");return;}
-  const parts=text.split(/(?<=[।?!])\s+/).filter(Boolean);
+  const parts=text.split(/(?<=[।?!.])\s+/).filter(Boolean);
   speechSynthesis.cancel();
   parts.forEach((p,i)=>{const u=new SpeechSynthesisUtterance(p);u.voice=v;u.lang=v.lang;u.rate=.95;if(i===parts.length-1)u.onend=()=>stopSpeak();speechSynthesis.speak(u);});
   speaking=true; if(btn)btn.textContent="থামান";
@@ -929,7 +953,7 @@ function renderDetail(c){
   $("#dSteps").addEventListener("click",e=>{const b=e.target.closest("[data-tg]");if(!b)return;const m=$("#m"+b.dataset.tg);m.hidden=!m.hidden;b.textContent=m.hidden?"বিস্তারিত ▾":"কম দেখান ▴";});
   $("#dShare").onclick=()=>shareText(fullText()+"\n\nবিস্তারিত: "+guideUrl(c)+"\n— সাইবারতরী");
   const hv=st.get("help_"+c.id,null);
-  const hShow=v=>{const m=$("#hMsg");m.hidden=false;m.innerHTML=v==="yes"?"ধন্যবাদ! পরিচিতদের সাথে শেয়ার করলে তারাও উপকৃত হবেন।":`দুঃখিত। কোথায় সমস্যা হয়েছে জানালে আমরা গাইডটি উন্নত করব — <a href="mailto:${CONTACT}?subject=${encodeURIComponent("গাইড নিয়ে মতামত: "+c.title)}">মতামত পাঠান</a>।`;document.querySelectorAll("[data-help]").forEach(b=>b.classList.toggle("navy",b.dataset.help===v));};
+  const hShow=v=>{const m=$("#hMsg");m.hidden=false;m.innerHTML=v==="yes"?"ধন্যবাদ! পরিচিতদের সাথে শেয়ার করলে তারাও উপকৃত হবেন।":`দুঃখিত। কোথায় সমস্যা হয়েছে জানালে আমরা গাইডটি উন্নত করব — <a href="mailto:${CONTACT}?subject=${encodeURIComponent((CT_LANG==="en"?"Guide feedback: ":"গাইড নিয়ে মতামত: ")+c.title)}">মতামত পাঠান</a>।`;document.querySelectorAll("[data-help]").forEach(b=>b.classList.toggle("navy",b.dataset.help===v));};
   if(hv)hShow(hv);
   document.querySelectorAll("[data-help]").forEach(b=>b.onclick=()=>{const v=b.dataset.help;if(!st.get("help_"+c.id,null))track("helpful-"+v+"/"+c.id,"গাইড মূল্যায়ন");st.set("help_"+c.id,v);hShow(v);});
   $("#v-detail [data-say]").onclick=e=>speak(fullText(),e.currentTarget);
@@ -963,7 +987,15 @@ $("#ckSay").onclick=e=>{const v=verdict();speak(qi<QS.length?`প্রশ্ন
 renderCk();
 
 /* ================= OWNER PHOTO (robi.jpg, optional) ================= */
-{const im=new Image();im.onload=()=>document.querySelectorAll("[data-photo]").forEach(a=>{a.textContent="";const c=im.cloneNode();c.alt="মোঃ রবিউল ইসলাম";a.appendChild(c);});im.src="robi.jpg";}
+/* language switch */
+{const setLang=l=>{st.set("lang",l);const u=new URL(location.href);u.searchParams.set("lang",l);location.replace(u.pathname+u.search+u.hash);};
+ const lb=$("#langBtn"); if(CT_LANG==="en"){lb.textContent="🌐 বাংলা";lb.lang="bn";lb.setAttribute("aria-label","বাংলায় দেখুন");lb.setAttribute("data-noi18n","");}else lb.setAttribute("aria-label","View in English");
+ lb.onclick=()=>setLang(CT_LANG==="en"?"bn":"en");
+ const bar=$("#langBar"); bar.setAttribute("data-noi18n","");
+ const nonBn=!/^bn\b/i.test(navigator.language||"")&&!/^bn/i.test((navigator.languages||[]).join(","));
+ if(CT_LANG==="bn"&&!st.get("langBarX",false)&&nonBn)bar.hidden=false;
+ $("#langBarGo").onclick=()=>setLang("en"); $("#langBarX").onclick=()=>{bar.hidden=true;st.set("langBarX",true);};}
+{const im=new Image();im.onload=()=>document.querySelectorAll("[data-photo]").forEach(a=>{a.textContent="";const c=im.cloneNode();c.alt=CT_LANG==="en"?"Md. Rabiul Islam":"মোঃ রবিউল ইসলাম";a.appendChild(c);});im.src="robi.jpg";}
 
 /* ================= FOCUS MODE / OFFLINE ================= */
 window.ctToast=toast;
@@ -1004,7 +1036,7 @@ function runScan(kind){
   if(kind==="msg"){const v=$("#scMsg").value;const r=CT_SCAN.scanMsg(v);if(!r){out.innerHTML="";return;}
     let shown=esc(v);[...new Set(r.hits)].filter(Boolean).sort((a,b)=>b.length-a.length).forEach(h=>{const e2=esc(h);shown=shown.split(e2).join(`\u0000${e2}\u0001`);});
     shown=shown.replace(/\u0000/g,"<mark>").replace(/\u0001/g,"</mark>");
-    out.innerHTML=resultHTML("msg",r,`<div class="msgview">${shown}</div>`);bindSay("msg",r);}
+    out.innerHTML=resultHTML("msg",r,`<div class="msgview" data-noi18n>${shown}</div>`);bindSay("msg",r);}
   if(kind==="file"){const v=$("#scFile").value;const r=CT_SCAN.scanName(v);if(!r){out.innerHTML="";return;}out.innerHTML=resultHTML("file",r,`<div class="dest">ফাইলের নাম:<br><b>${esc(r.name)}</b></div>`);bindSay("file",r);}
 }
 let scT;[["#scLink","link"],["#scMsg","msg"],["#scFile","file"]].forEach(([id,k])=>{$(id).addEventListener("input",()=>{clearTimeout(scT);scT=setTimeout(()=>runScan(k),350);});});
@@ -1032,7 +1064,20 @@ const saveForm=()=>{const d={};FIELDS.forEach(k=>d[k]=$("#f-"+k).value);st.set("
 const sv=st.get("form",{});FIELDS.forEach(f=>{const el=$("#f-"+f);if(sv[f]!=null&&sv[f]!=="")el.value=sv[f];el.addEventListener("input",saveForm);el.addEventListener("change",saveForm);});
 const fd=s=>{if(!s)return "____";const[y,m,d]=s.split("-");return bn(`${d}/${m}/${y}`)};
 const today=()=>{const t=new Date();return bn(`${String(t.getDate()).padStart(2,"0")}/${String(t.getMonth()+1).padStart(2,"0")}/${t.getFullYear()}`)};
+function letterEN(){
+  const v=k=>$("#f-"+k).value.trim(), B="________";
+  const to=v("to"),pl=v("place")||B;
+  const rec={thana:`To\nThe Officer-in-Charge\n${pl}`,cyber:`To\nThe Officer on Duty\nCyber Police Centre\n${pl}`,mfs:`To\nCustomer Complaints Department\n${pl}`,bank:`To\nThe Branch Manager\n${pl}`}[to];
+  const c=CATS.find(x=>x.id===v("type")),tt=c?c.ct:"Cybercrime";
+  const subj=to==="thana"?`Subject: General Diary / complaint regarding ${tt}.`:`Subject: Complaint and request for remedy regarding ${tt}.`;
+  const tm=v("time")?` at about ${v("time")}`:"";
+  const facts=[];if(v("who"))facts.push(`Number/ID/link of the accused: ${v("who")}`);if(v("amt"))facts.push(`Amount lost: Tk ${v("amt")}`);if(v("trx"))facts.push(`Transaction ID: ${v("trx")}`);
+  const req={thana:"I therefore request you to record this as a General Diary and take the necessary legal action.",cyber:"I therefore request you to investigate the matter, identify the accused and take the necessary legal action.",mfs:"I therefore request you to investigate the above transaction, suspend the accused account and arrange the return of my money.",bank:"I therefore request you to investigate the above unauthorised transaction, refund my money and take the necessary action."}[to];
+  const ph=v("phone")||B;
+  return `Date: ${today()}\n\n${rec}\n\n${subj}\n\nDear Sir/Madam,\nI, the undersigned ${v("name")||B}, father/husband: ${v("father")||B}, address: ${v("addr")||B}, mobile: ${ph}, wish to state that on ${fd(v("date"))}${tm} I became the victim of an incident related to ${tt}.\n\nDetails of the incident:\n${v("detail")||B}\n${facts.length?"\nRelated information:\n"+facts.map(f=>"• "+f).join("\n")+"\n":""}\nScreenshots and other evidence are attached.\n\n${req}\n\nYours faithfully,\n\n(Signature)\n${v("name")||B}\nMobile: ${ph}\n\nAttachments: screenshots / transaction SMS / other evidence`;
+}
 function letter(){
+  if(CT_LANG==="en")return letterEN();
   const v=k=>$("#f-"+k).value.trim(), B="________";
   const to=v("to"),pl=v("place")||B;
   const rec={thana:`বরাবর,\nঅফিসার ইনচার্জ\n${pl}`,cyber:`বরাবর,\nদায়িত্বপ্রাপ্ত কর্মকর্তা\nসাইবার পুলিশ সেন্টার\n${pl}`,mfs:`বরাবর,\nগ্রাহক অভিযোগ বিভাগ\n${pl}`,bank:`বরাবর,\nশাখা ব্যবস্থাপক\n${pl}`}[to];
@@ -1111,9 +1156,9 @@ $("#artList").innerHTML=ART.map((a,i)=>`<details class="fq art"><summary>${a.t}<
 $("#artList").addEventListener("click",e=>{const b=e.target.closest("[data-art]");if(!b)return;const a=ART[+b.dataset.art],t=a.t+"।\n"+a.p.join("\n");if(b.dataset.act==="share")shareText(t+"\n\n— সাইবারতরী");else{b.setAttribute("data-say","");speak(t,b);}});
 $("#faq").innerHTML=FAQ.map(f=>`<details class="fq"><summary>${f[0]}</summary><div>${f[1]}</div></details>`).join("");
 $("#tMail").textContent=$("#cMailTxt").textContent=CONTACT;
-$("#cMail").href="mailto:"+CONTACT+"?subject="+encodeURIComponent("সাইবারতরী — মতামত");
-const tBody=()=>{const v=k=>$("#t-"+k).value.trim();return `প্রশিক্ষণের অনুরোধ — সাইবারতরী\n\nপ্রতিষ্ঠান: ${v("org")}\nধরন: ${v("type")}\nযোগাযোগকারী: ${v("name")}\nমোবাইল: ${v("phone")}\nআনুমানিক অংশগ্রহণকারী: ${v("count")}\n\nপ্রয়োজন:\n${v("msg")}`;};
-$("#tSend").onclick=()=>{if(!$("#t-org").value.trim()||!$("#t-phone").value.trim()){toast("প্রতিষ্ঠানের নাম ও মোবাইল নম্বর দিন");return;}location.href="mailto:"+CONTACT+"?subject="+encodeURIComponent("প্রশিক্ষণের অনুরোধ — "+$("#t-org").value.trim())+"&body="+encodeURIComponent(tBody());toast("ইমেইল অ্যাপ না খুললে ‘বার্তা কপি করুন’ চাপুন");};
+$("#cMail").href="mailto:"+CONTACT+"?subject="+encodeURIComponent(T("সাইবারতরী — মতামত"));
+const tBody=()=>{const v=k=>$("#t-"+k).value.trim();if(CT_LANG==="en")return `Training request — CyberTori\n\nInstitution: ${v("org")}\nType: ${$("#t-type").selectedOptions[0]?$("#t-type").selectedOptions[0].textContent:v("type")}\nContact person: ${v("name")}\nMobile: ${v("phone")}\nExpected participants: ${v("count")}\n\nNeeds:\n${v("msg")}`;return `প্রশিক্ষণের অনুরোধ — সাইবারতরী\n\nপ্রতিষ্ঠান: ${v("org")}\nধরন: ${v("type")}\nযোগাযোগকারী: ${v("name")}\nমোবাইল: ${v("phone")}\nআনুমানিক অংশগ্রহণকারী: ${v("count")}\n\nপ্রয়োজন:\n${v("msg")}`;};
+$("#tSend").onclick=()=>{if(!$("#t-org").value.trim()||!$("#t-phone").value.trim()){toast("প্রতিষ্ঠানের নাম ও মোবাইল নম্বর দিন");return;}location.href="mailto:"+CONTACT+"?subject="+encodeURIComponent(T("প্রশিক্ষণের অনুরোধ —")+" "+$("#t-org").value.trim())+"&body="+encodeURIComponent(tBody());toast("ইমেইল অ্যাপ না খুললে ‘বার্তা কপি করুন’ চাপুন");};
 $("#tCopy").onclick=()=>copyText(tBody());
 const alHTML=a=>`<details class="alert"><summary><span class="dt">${a.d}</span><b>${a.t}</b></summary><div class="ab"><p>${a.p}</p><small>সূত্র: ${a.s}</small><div style="margin-top:6px"><button class="btn line" data-cat="${a.c}" style="min-height:40px;padding:4px 12px;font-size:15px">কী করবেন দেখুন</button></div></div></details>`;
 $("#alertsHome").innerHTML=ALERTS.slice(0,3).map(alHTML).join("");

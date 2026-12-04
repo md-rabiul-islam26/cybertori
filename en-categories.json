@@ -1,0 +1,628 @@
+[
+ {
+  "id": "social",
+  "main": 1,
+  "title": "Facebook / Social Media Hacked",
+  "sub": "Can't get into Facebook, Instagram, WhatsApp or email",
+  "ct": "Hacking and misuse of a social media/email account",
+  "intro": "Most hacked accounts can be recovered with the right steps. Secure your email first — every other account is recovered through it.",
+  "kw": "facebook fb hack hacked instagram insta whatsapp messenger email gmail login account id code recover",
+  "steps": [
+   "<b>Secure your email first.</b> Change your Gmail/email password now. If the email is also hacked, recover it first through Google's account recovery page.",
+   "<b>Go to Facebook's official recovery page</b> (button below) — ideally from another safe phone or computer.",
+   "<b>Look for Facebook's email in your inbox.</b> If a message about a changed email or password has a ‘This wasn't me’ link, tap it — this may reverse the change.",
+   "<b>If WhatsApp is hacked,</b> log in again with your own number and enter the 6-digit SMS code — this logs the hacker out. If the hacker set a two-step PIN, you may have to wait a few days.",
+   "<b>Once back in, set a new strong password immediately</b> and log out every unknown device under ‘Where you're logged in’ or ‘Linked devices’.",
+   "<b>Remove any email or phone number the hacker added</b> and turn on two-step verification (see the Tools tab).",
+   "<b>Warn friends and family through another channel</b> — nobody should send money or codes to ‘you’.",
+   "<b>If recovery fails,</b> use the ID-verification option. If the account is used for fraud or harassment, report to the Cyber Police."
+  ],
+  "donts": [
+   "Don't pay the hacker to ‘return the account’ — they never do.",
+   "Don't give passwords or codes to strangers or pages offering to ‘recover your ID’.",
+   "Don't reuse the same password.",
+   "Don't log in through links in messages like ‘copyright violation — page will be closed’ or ‘get a blue badge’."
+  ],
+  "links": [
+   [
+    "Facebook official recovery page",
+    "https://www.facebook.com/hacked"
+   ],
+   [
+    "Google account recovery page",
+    "https://accounts.google.com/signin/recovery"
+   ]
+  ],
+  "hl": [
+   "cid",
+   "pcsw"
+  ],
+  "color": "#1877f2",
+  "slug": "facebook-social-media-hack",
+  "evidence": [
+   "Your profile link",
+   "Screenshots of posts/messages the hacker sent (ask friends)",
+   "Security emails from Facebook or Google",
+   "Date and time you lost access"
+  ]
+ },
+ {
+  "id": "money",
+  "main": 1,
+  "urgent": 1,
+  "title": "bKash / Nagad / Bank Fraud",
+  "sub": "Money was taken, or I shared my PIN/OTP",
+  "ct": "Financial fraud via mobile banking/bank",
+  "intro": "The sooner you report, the better the chance of stopping the money. The first few hours matter most — start Step 1 now.",
+  "kw": "bkash nagad rocket upay bank money taka fraud scam scammer pin otp card transaction cashback head office wrong transfer sent by mistake",
+  "steps": [
+   "<b>Call your provider's helpline right now</b> — bKash 16247, Nagad 16167, Rocket 16216, or the number on the back of your bank card. Give the amount, time, scammer's number and transaction ID, and ask them to block the money.",
+   "<b>If you shared your PIN or OTP, change your PIN immediately.</b> For a bank card, ask them to block the card.",
+   "<b>Keep all evidence</b> — the transfer SMS, transaction ID, call log and chat screenshots.",
+   "<b>File a General Diary (GD) or complaint</b> — at the police station or through the police ‘Online GD’ app. Also inform the Cyber Police Centre.",
+   "<b>If the provider doesn't resolve it,</b> complain to Bangladesh Bank's customer helpline (16236).",
+   "<b>Report the scammer's number to your provider</b> so others are not cheated."
+  ],
+  "donts": [
+   "Don't send the scammer any more money — ‘I'll refund you, just pay a charge first’ is an old trick.",
+   "Never tell anyone your PIN, OTP or the 3 digits on the back of your card.",
+   "Don't delete messages or call logs — keep screenshots as evidence.",
+   "Beware of strangers who promise to ‘recover your money’ — that is a second scam.",
+   "Don't trust calls claiming to be from ‘head office’ — even an official-looking number can be faked."
+  ],
+  "hl": [
+   "bkash",
+   "nagad",
+   "rocket",
+   "bb",
+   "cid",
+   "e999"
+  ],
+  "color": "#e2136e",
+  "slug": "bkash-nagad-bank-protarona",
+  "evidence": [
+   "Transfer SMS and transaction ID",
+   "Scammer's mobile number",
+   "Call-log screenshot (with date and time)",
+   "Chat or message screenshots",
+   "Complaint number from the helpline"
+  ]
+ },
+ {
+  "id": "malware",
+  "main": 1,
+  "title": "Virus or Ransomware on Phone",
+  "sub": "Phone acting strangely, unknown app, or files locked",
+  "ct": "Data theft via malicious app/virus",
+  "intro": "Fake apps can read your SMS and OTPs. Turn off the internet quickly and remove the harmful app.",
+  "kw": "virus malware ransomware app apk file locked ads slow hang screen share remote anydesk",
+  "steps": [
+   "<b>Turn off mobile data and Wi-Fi now</b> so the app can't send your data.",
+   "<b>Go to Settings → Apps and uninstall unknown or recently installed apps.</b> Always remove apps downloaded from links and any screen-share/remote-control app you didn't install yourself.",
+   "<b>If an app won't uninstall,</b> go to Settings → Security → ‘Device admin apps’, turn off its permission, then uninstall.",
+   "<b>Open Play Store → profile picture → Play Protect → Scan.</b>",
+   "<b>From another safe device,</b> change your bKash/Nagad PIN and your bank, email and Facebook passwords.",
+   "<b>If files are locked for ransom (ransomware),</b> photograph the screen, then factory-reset the phone if you have backups of important files.",
+   "<b>Check recent bKash, Nagad and bank transactions.</b> If you see unknown ones, follow the ‘bKash / Nagad / Bank Fraud’ guide."
+  ],
+  "donts": [
+   "Don't pay the ransom — there's no guarantee you'll get files back.",
+   "Never install apps (APK files) from unknown links.",
+   "Don't keep ‘Install from unknown sources’ turned on.",
+   "Don't log in to bank or bKash on the infected phone."
+  ],
+  "hl": [
+   "cid",
+   "bkash",
+   "nagad"
+  ],
+  "color": "#7c3aed",
+  "slug": "mobile-virus-ransomware",
+  "evidence": [
+   "Screenshot of the link or message the app came from",
+   "App name",
+   "Photo of the ransom note or strange message",
+   "SMS of any unknown transactions"
+  ]
+ },
+ {
+  "id": "phone",
+  "main": 1,
+  "urgent": 1,
+  "title": "Mobile Phone Lost or Stolen",
+  "sub": "My phone has bKash, Facebook, photos…",
+  "ct": "Mobile phone lost/stolen",
+  "intro": "Your SIM and accounts are at risk along with the phone. Block the SIM and money accounts first, then the rest.",
+  "kw": "phone mobile lost stolen snatched imei find device",
+  "steps": [
+   "<b>Call your mobile operator and block the SIM.</b> This stops anyone receiving your OTPs.",
+   "<b>Call the bKash, Nagad, Rocket and bank helplines to temporarily block your accounts.</b>",
+   "<b>Open Google ‘Find My Device’ from another device</b> (button below). Lock the phone, show a contact number on screen, and erase it if you won't get it back.",
+   "<b>Change your email, Facebook and WhatsApp passwords</b> and log out of all devices.",
+   "<b>File a General Diary (GD)</b> — at the police station or in the police ‘Online GD’ app. Give the phone's IMEI number (on the box or receipt).",
+   "<b>Get a replacement SIM with the same number</b> at your operator's centre."
+  ],
+  "donts": [
+   "Don't send money to callers who say ‘we found your phone, pay us’.",
+   "Never give an OTP or PIN to someone offering to return the phone.",
+   "Don't delay blocking the SIM."
+  ],
+  "links": [
+   [
+    "Google Find My Device",
+    "https://www.google.com/android/find"
+   ]
+  ],
+  "tip": "Dial <b>*#06#</b> now and write down your phone's IMEI number.",
+  "hl": [
+   "e999",
+   "gd",
+   "btrc",
+   "bkash",
+   "nagad",
+   "rocket"
+  ],
+  "color": "#0d9488",
+  "slug": "phone-harano-churi",
+  "evidence": [
+   "Phone's IMEI number (from box or receipt)",
+   "Purchase receipt",
+   "Place and time of loss",
+   "SIM-block complaint number"
+  ]
+ },
+ {
+  "id": "blackmail",
+  "main": 1,
+  "urgent": 1,
+  "title": "Online Blackmail or Threats",
+  "sub": "Threatening to leak photos/videos for money or more",
+  "ct": "Blackmail with threats to publish private photos/videos",
+  "intro": "This is not your fault, and you are not alone. Stay calm — the right steps can protect you, and police keep these complaints confidential.",
+  "kw": "blackmail threat photo video leak video call private sextortion",
+  "steps": [
+   "<b>Don't send any money, photos or videos.</b> Paying once only makes the demands grow.",
+   "<b>Don't delete the chat.</b> First screenshot the blackmailer's profile link, name, messages and dates (see the Complaint tab).",
+   "<b>Then block them</b> and report them on Facebook, Instagram or WhatsApp.",
+   "<b>Tell the police.</b> Women can contact Police Cyber Support for Women (01320000888) — staffed by female officers. Otherwise, the Cyber Police Centre or 999.",
+   "<b>If you are 18 or older,</b> use StopNCII — it stops your images spreading on major platforms without uploading them anywhere.",
+   "<b>If you are under 18,</b> tell a parent or trusted teacher and call 1098 or 109.",
+   "<b>Talk to someone you trust.</b> If you feel very low, you can talk confidentially to ‘Kaan Pete Roi’."
+  ],
+  "donts": [
+   "Don't send the blackmailer money or more photos.",
+   "Don't delete messages or chats — keep screenshots as evidence.",
+   "Don't threaten or abuse them back in anger.",
+   "Don't pay strangers claiming they will ‘delete the photos’ — that is also a scam."
+  ],
+  "links": [
+   [
+    "StopNCII (18+)",
+    "https://stopncii.org"
+   ],
+   [
+    "Take It Down (for under-18s)",
+    "https://takeitdown.ncmec.org"
+   ]
+  ],
+  "hl": [
+   "pcsw",
+   "cid",
+   "e999",
+   "h109",
+   "child",
+   "kpr"
+  ],
+  "color": "#d6362b",
+  "slug": "online-blackmail-humki",
+  "evidence": [
+   "Blackmailer's profile link and username",
+   "Screenshots of threats and money demands (with dates)",
+   "Number or account money was demanded to",
+   "Screenshot of your report"
+  ]
+ },
+ {
+  "id": "breach",
+  "main": 1,
+  "title": "Password Leak or Data Breach",
+  "sub": "My password or personal data has leaked",
+  "ct": "Leak and misuse of password/personal data",
+  "intro": "When a website leaks data, scammers try that password on your other accounts. Changing passwords quickly reduces the risk.",
+  "kw": "password leak breach data leaked nid hacked database",
+  "steps": [
+   "<b>Change the password on the site or app that was breached, right now.</b>",
+   "<b>Change it everywhere else you used the same password</b> — especially email, Facebook and bank.",
+   "<b>Use a different, long password for every account.</b> A password-manager app can help you remember them.",
+   "<b>Turn on two-step verification for email, Facebook and WhatsApp.</b>",
+   "<b>Check ‘Where you're logged in’ on your accounts</b> and log out unknown devices.",
+   "<b>If your national ID leaked,</b> dial *16001# to check for unknown SIMs in your name; if bank details leaked, tell your bank.",
+   "<b>Stay alert</b> — after a leak, scammers may know your name and address and send convincing fake calls or messages."
+  ],
+  "donts": [
+   "Don't tap ‘your data has leaked, log in here’ links — go straight to the official app.",
+   "Don't make a ‘new’ password by slightly changing the old one (e.g. adding a digit).",
+   "Don't pay anyone to ‘delete’ leaked data."
+  ],
+  "hl": [
+   "cid",
+   "bb",
+   "h333"
+  ],
+  "color": "#b7791f",
+  "slug": "password-data-breach",
+  "evidence": [
+   "Screenshot of the breach notice or message",
+   "List of accounts that used the same password",
+   "Unknown-login alerts"
+  ]
+ },
+ {
+  "id": "job",
+  "title": "Fake Job / Investment / Lottery",
+  "sub": "Took money upfront and disappeared",
+  "ct": "Financial fraud through fake job/investment/lottery offers",
+  "intro": "‘Earn from home’, ‘guaranteed profit’ or ‘you won a prize’ — almost always a scam. Stop now and don't pay any more.",
+  "kw": "job investment profit lottery prize gift earn from home online income task crypto refer commission",
+  "steps": [
+   "<b>Don't send any more money</b> — whatever they call it: ‘registration fee’, ‘tax’, ‘unlock charge’, ‘withdrawal fee’.",
+   "<b>If you already paid, tell your provider's helpline now</b> (bKash 16247, Nagad 16167, Rocket 16216) and report the scammer's number.",
+   "<b>Save all evidence</b> — ad, page, group, chats and transactions.",
+   "<b>File a complaint or Online GD</b> and inform the Cyber Police Centre.",
+   "<b>Report the page or group to Facebook as a scam.</b>",
+   "<b>If you sent your ID photo or a selfie,</b> dial *16001# to check whether a new SIM was registered in your name."
+  ],
+  "donts": [
+   "Don't trust small early ‘profits’ — that's how they get the big amount.",
+   "Real employers never ask for money before hiring.",
+   "Don't recruit others into ‘refer and earn commission’ schemes.",
+   "Don't pay new people promising to ‘recover your money’ — that's a second scam."
+  ],
+  "hl": [
+   "bkash",
+   "nagad",
+   "rocket",
+   "cid",
+   "gd"
+  ],
+  "color": "#ea580c",
+  "slug": "vuya-chakri-biniyog-lottery",
+  "evidence": [
+   "Link and screenshot of the ad, page or group",
+   "Chats and call log",
+   "All transaction SMS and IDs",
+   "Number you sent money to"
+  ]
+ },
+ {
+  "id": "shop",
+  "title": "Online Shopping Fraud",
+  "sub": "Never received it, got a fake product, or the page vanished",
+  "ct": "Online shopping fraud",
+  "intro": "Consumer-rights complaints must be filed within 30 days of the incident — don't wait.",
+  "kw": "online shopping order product page delivery parcel advance fake product facebook page",
+  "steps": [
+   "<b>Contact the seller in writing (by message)</b> and ask for the product or a refund.",
+   "<b>Keep evidence</b> — page link, ad, order screenshots, payment proof and photos of what you received.",
+   "<b>Complain to the Directorate of National Consumer Rights Protection</b> — get advice on hotline 16121 and submit a written complaint.",
+   "<b>If the page took an advance and disappeared,</b> complain to the police and report the number to the bKash/Nagad helpline.",
+   "<b>Report the page to Facebook</b> and warn others with a review."
+  ],
+  "donts": [
+   "Don't pay the full amount in advance to new or unknown pages — pay on delivery if possible.",
+   "If a ‘delivery charge due’ link arrives, don't enter card details or PIN.",
+   "Don't rush because of a very low price."
+  ],
+  "hl": [
+   "consumer",
+   "cid",
+   "bkash",
+   "nagad"
+  ],
+  "color": "#16a34a",
+  "slug": "online-shopping-protarona",
+  "evidence": [
+   "Page or website link",
+   "Order and conversation screenshots",
+   "Payment proof",
+   "Photos of the product received"
+  ]
+ },
+ {
+  "id": "bully",
+  "title": "Fake ID / Harassment / Bullying",
+  "sub": "Fake profile in my name, abusive comments or online harassment",
+  "ct": "Online harassment and impersonation through a fake ID",
+  "intro": "Don't reply — keep evidence and report. Harassment is never your fault.",
+  "kw": "fake id fake profile harassment bullying abuse comment insult edited photo defamation troll",
+  "steps": [
+   "<b>Don't reply or argue.</b> Harassers want a reaction.",
+   "<b>Keep evidence</b> — profile link, post/comment links and dated screenshots.",
+   "<b>For a fake ID:</b> go to the profile → three dots (⋯) → ‘Report’ → ‘Pretending to be someone’ → ‘Me’. Ask friends to report too.",
+   "<b>Block them</b> and tighten privacy — set friends list, phone number and photos to ‘Only me’ or ‘Friends’.",
+   "<b>File a complaint</b> — women: Police Cyber Support for Women; others: Cyber Police Centre or police station.",
+   "<b>If it's stressful,</b> talk to family or someone you trust; ‘Kaan Pete Roi’ also offers confidential support."
+  ],
+  "donts": [
+   "Don't abuse or threaten back — you could get into legal trouble yourself.",
+   "Don't delete or report anything before saving evidence.",
+   "Don't keep your phone number and address public."
+  ],
+  "hl": [
+   "pcsw",
+   "cid",
+   "e999",
+   "kpr"
+  ],
+  "color": "#9333ea",
+  "slug": "vuya-id-hoyrani-bullying",
+  "evidence": [
+   "Fake ID or harasser's profile link",
+   "Screenshots of posts, comments and messages (with dates)",
+   "Screenshot of your report"
+  ]
+ },
+ {
+  "id": "link",
+  "title": "I Tapped a Suspicious Link",
+  "sub": "I entered my password, PIN or card details on a link",
+  "ct": "Data theft through a fake (phishing) link",
+  "intro": "Just opening a link usually does little harm. The risk rises if you typed something in or downloaded something — follow the steps below accordingly.",
+  "kw": "link suspicious link phishing fake website click login page message url",
+  "steps": [
+   "<b>Close the page now.</b> If you only opened it and didn't type or download anything, the risk is usually low — still check the next steps.",
+   "<b>If you entered a password,</b> change it now from the official app and log out of all devices.",
+   "<b>If you entered a PIN, OTP or card details,</b> call the helpline immediately and block the account or card.",
+   "<b>If a file or app downloaded,</b> follow the ‘Virus or Ransomware on Phone’ guide.",
+   "<b>Turn on two-step verification</b> — your account stays safe even if the password is stolen.",
+   "<b>Tell the sender another way</b> — if someone you know sent it, their account may be hacked. Report the message."
+  ],
+  "donts": [
+   "Don't enter anything more on that page.",
+   "If asked to ‘log in again to verify’, go to the official app, not the link.",
+   "Don't forward the link to anyone."
+  ],
+  "hl": [
+   "bkash",
+   "nagad",
+   "cid"
+  ],
+  "color": "#0891b2",
+  "slug": "ochena-link",
+  "evidence": [
+   "Screenshot of the link or message",
+   "List of what information you entered",
+   "Any unknown transactions or login alerts afterwards"
+  ]
+ },
+ {
+  "id": "sim",
+  "title": "Unknown SIM in My Name / SIM Fraud",
+  "sub": "Unknown SIMs on my NID, or my SIM suddenly stopped working",
+  "ct": "SIM registration fraud using my national ID",
+  "intro": "If someone registers a SIM with your ID, crimes committed with it may be blamed on you. Check and act quickly.",
+  "kw": "sim unknown sim nid national id registration sim blocked no network fingerprint swap",
+  "steps": [
+   "<b>Dial *16001#</b> and enter the last 4 digits of your national ID. A reply SMS lists every number registered in your name (free).",
+   "<b>If there's an unknown number,</b> take your ID to that operator's customer care centre and have it de-registered.",
+   "<b>File a General Diary (GD)</b> — it protects you if a SIM in your name is used for a crime.",
+   "<b>If your own SIM suddenly stops working</b> (others have network, you don't), it may be SIM-swap fraud. Call the operator immediately and block bKash, Nagad and bank accounts.",
+   "<b>If the operator doesn't help,</b> complain to BTRC on 100.",
+   "<b>Note who you gave your ID photo or fingerprint to</b> — it helps your complaint."
+  ],
+  "donts": [
+   "Never give your ID photo or fingerprint to strangers in the name of ‘SIM renewal’, ‘gifts’ or ‘aid’.",
+   "Be careful if a street seller says ‘give your fingerprint again, it failed’ — one print may register two SIMs.",
+   "Don't register SIMs in your name for others."
+  ],
+  "hl": [
+   "btrc",
+   "gd",
+   "e999",
+   "bkash",
+   "nagad"
+  ],
+  "color": "#4f46e5",
+  "slug": "sim-jaliyati",
+  "evidence": [
+   "Screenshot of the *16001# reply SMS",
+   "List of unknown numbers",
+   "Who you gave your ID photo to — name, place, date"
+  ]
+ },
+ {
+  "id": "voice",
+  "urgent": 1,
+  "title": "Fake Relative / Police Call",
+  "sub": "A familiar voice urgently wants money, or someone threatens a case",
+  "ct": "Fraud impersonating a relative/law-enforcement",
+  "intro": "AI can now copy a familiar voice — even a face on video. Don't trust the voice; verify first.",
+  "kw": "relative son daughter brother in danger accident hospital police rab case arrest court voice video call ai deepfake",
+  "steps": [
+   "<b>Hang up — don't rush.</b> ‘Send it now or something bad happens’ — that pressure is the core trick.",
+   "<b>Call your relative's old, known number yourself.</b> If you can't reach them, call another family member or someone close to them.",
+   "<b>Agree on a secret ‘code word’ in your family.</b> Ask for it in any emergency call — a scammer won't know it.",
+   "<b>If ‘police, RAB or court’ demand money to avoid a case,</b> know that they never ask for money by phone. Contact your local police station yourself or call 999.",
+   "<b>If you already sent money,</b> follow the ‘bKash / Nagad / Bank Fraud’ guide immediately.",
+   "<b>Write down the number, time and what was said,</b> and inform the Cyber Police Centre."
+  ],
+  "donts": [
+   "Don't trust a voice or video alone — they can be faked.",
+   "If told ‘don't tell anyone’, be more suspicious and tell your family.",
+   "Don't send ‘bail’, ‘fines’ or ‘treatment costs’ to unknown numbers."
+  ],
+  "hl": [
+   "e999",
+   "cid",
+   "bkash",
+   "nagad"
+  ],
+  "color": "#a16207",
+  "slug": "vuya-attiyo-police-call",
+  "evidence": [
+   "Number the call came from",
+   "Date, time and what was said",
+   "bKash/Nagad number money was demanded to",
+   "Call recording, if any"
+  ]
+ },
+ {
+  "id": "page",
+  "title": "Facebook Page / YouTube Channel Hacked",
+  "sub": "I lost control of my business page or channel",
+  "ct": "Hacking and misuse of a Facebook page/YouTube channel",
+  "intro": "Pages and channels run through your personal account, so recover your own account and email first, then the page or channel.",
+  "kw": "page facebook page youtube channel business admin sponsor crypto live",
+  "steps": [
+   "<b>Recover your own Facebook profile or Google account first</b> (see the ‘Facebook / Social Media Hacked’ guide) and change your email password.",
+   "<b>For a Facebook page,</b> report through the official recovery page. If another trusted admin exists, have them remove unknown admins.",
+   "<b>For a YouTube channel,</b> recover the channel's Google account, then follow the YouTube Help Centre's ‘hacked channel’ guidance.",
+   "<b>Once back in,</b> set a new password, turn on two-step verification, and remove unknown admins, managers and connected apps.",
+   "<b>Tell your audience through another channel</b> — hackers often run fake investment or crypto lives.",
+   "<b>If the page or channel is used for fraud,</b> complain to the Cyber Police Centre."
+  ],
+  "donts": [
+   "Don't open files sent as ‘sponsorship’ or ‘brand deal’ (PDF, video editor, game) — this is the main channel-theft trick.",
+   "Don't log in via ‘copyright’ or ‘support team’ message links.",
+   "Don't pay for ‘page recovery’ services."
+  ],
+  "links": [
+   [
+    "Facebook official recovery page",
+    "https://www.facebook.com/hacked"
+   ],
+   [
+    "Google account recovery page",
+    "https://accounts.google.com/signin/recovery"
+   ],
+   [
+    "YouTube Help Centre",
+    "https://support.google.com/youtube"
+   ]
+  ],
+  "hl": [
+   "cid"
+  ],
+  "color": "#dc2626",
+  "slug": "facebook-page-youtube-hack",
+  "evidence": [
+   "Page or channel link",
+   "Screenshots of the hacker's posts or lives",
+   "Security emails from the platform",
+   "Screenshot of suspicious files or ‘sponsor’ messages"
+  ]
+ },
+ {
+  "id": "romance",
+  "title": "Romance or Friendship Scam",
+  "sub": "Met online, now asking money for a gift or emergency",
+  "ct": "Financial fraud through an online relationship",
+  "intro": "Scammers build trust for months, then ask for money. Recognising it is smart — there's nothing to be ashamed of.",
+  "kw": "love friend relationship foreigner gift customs airport parcel marriage dating romance",
+  "steps": [
+   "<b>Don't send any more money.</b> ‘Your gift is stuck at customs’, ‘I'm in trouble at the airport’, ‘let's invest together’ — all common tricks.",
+   "<b>Check the profile photo</b> — search it with Google Lens. If it appears under another name or as someone else's photo, the ID is fake.",
+   "<b>Keep all evidence</b> — chats, profile link and transaction details.",
+   "<b>If you sent money,</b> tell your provider's helpline and complain to the police or Cyber Police.",
+   "<b>If you sent private photos and they now threaten you,</b> follow the ‘Online Blackmail or Threats’ guide.",
+   "<b>Talk to someone you trust.</b> Feeling hurt is normal; ‘Kaan Pete Roi’ can help if needed."
+  ],
+  "donts": [
+   "Never send money to someone you've never met in person or on video.",
+   "Don't send private photos or videos.",
+   "Don't believe ‘just pay once more and everything will be fine’."
+  ],
+  "hl": [
+   "cid",
+   "pcsw",
+   "bkash",
+   "nagad",
+   "kpr"
+  ],
+  "color": "#db2777",
+  "slug": "prem-bondhutto-protarona",
+  "evidence": [
+   "Profile link and photos",
+   "Screenshots of all chats",
+   "Transaction SMS and IDs",
+   "Number you sent money to"
+  ]
+ },
+ {
+  "id": "pc",
+  "urgent": 1,
+  "title": "Attack on an Office or Business Computer",
+  "sub": "Ransomware — files locked, ransom note shown",
+  "ct": "Ransomware/cyber attack on an organisation's computer",
+  "intro": "Isolating the infected computer quickly protects other computers and backups. Don't panic and pay the ransom.",
+  "kw": "computer office business organisation server laptop ransomware files locked ransom website hacked",
+  "steps": [
+   "<b>Disconnect the infected computer from the network</b> — unplug the network cable, turn off Wi-Fi. But don't shut it down — it may hold evidence investigators need.",
+   "<b>Disconnect other computers, servers and backup drives</b> from the network.",
+   "<b>Photograph the ransom note and the renamed files.</b>",
+   "<b>Inform your organisation's IT person.</b> Government or critical organisations should report to BGD e-GOV CIRT.",
+   "<b>File a complaint with the Cyber Police Centre.</b>",
+   "<b>Restore data from a clean backup</b> and change all passwords.",
+   "<b>For the future,</b> keep regular offline backups, software updates and antivirus."
+  ],
+  "donts": [
+   "Don't pay the ransom — there's no guarantee of getting files back.",
+   "Don't connect backup drives to the infected computer.",
+   "Don't download ‘file unlocking software’ from unknown sites."
+  ],
+  "hl": [
+   "cirt",
+   "cid",
+   "e999"
+  ],
+  "color": "#475569",
+  "slug": "office-computer-ransomware",
+  "evidence": [
+   "Photo of the ransom note",
+   "Photo of renamed/encrypted files",
+   "When you first noticed — date and time",
+   "List of affected computers"
+  ]
+ },
+ {
+  "id": "child",
+  "title": "Children's Online Safety (for Parents)",
+  "sub": "My child is being harassed, trapped or endangered online",
+  "ct": "Online crime against a child",
+  "intro": "If your child tells you about a danger, the most important thing is to stay calm and stand by them. Scolding means they won't tell you next time.",
+  "kw": "child children kid son daughter school game parent mother father",
+  "steps": [
+   "<b>Stay calm and don't scold your child.</b> Tell them they did the right thing by telling you.",
+   "<b>Screenshot the offender's profile link and chats.</b> But never save or send any explicit image of a child yourself — show it directly to the police.",
+   "<b>Block and report the offender.</b>",
+   "<b>Get help</b> — Child Helpline 1098, 109, 999 or the Cyber Police Centre.",
+   "<b>If the child's private images spread,</b> use the ‘Take It Down’ service.",
+   "<b>If the child is frightened or upset,</b> get help from a counsellor if needed.",
+   "<b>To prevent it,</b> give age-appropriate apps, use Google Family Link, and talk openly about not chatting with or sending photos to strangers."
+  ],
+  "donts": [
+   "Don't punish by taking the phone away — they'll hide things in future.",
+   "Don't contact or bargain with the offender yourself.",
+   "Don't post the child's photo or story on social media."
+  ],
+  "links": [
+   [
+    "Take It Down",
+    "https://takeitdown.ncmec.org"
+   ]
+  ],
+  "hl": [
+   "child",
+   "h109",
+   "e999",
+   "cid"
+  ],
+  "color": "#059669",
+  "slug": "shishur-online-nirapotta",
+  "evidence": [
+   "Offender's profile link and username",
+   "Chat screenshots — but never save or send any explicit image of a child yourself",
+   "Date and which app it happened on"
+  ]
+ }
+]

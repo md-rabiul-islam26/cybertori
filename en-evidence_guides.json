@@ -1,0 +1,59 @@
+[
+ {
+  "k": "shot",
+  "t": "Screenshots",
+  "s": [
+   "On Android press Power and Volume Down together; on iPhone press the Side button and Volume Up together.",
+   "Make sure the scammer's name, photo and the time of each message are visible in chat screenshots.",
+   "For long chats take continuous screenshots from start to end — don't skip any in between.",
+   "Screenshot the call log so the number, date and time are visible.",
+   "Keep the images in a separate folder on your phone and copy them to Google Drive or elsewhere."
+  ]
+ },
+ {
+  "k": "link",
+  "t": "Links & profiles",
+  "s": [
+   "Go to the scammer's Facebook profile → three dots (⋯) next to the name → ‘Copy link’.",
+   "Save the copied link in a note or by messaging it to yourself.",
+   "A name isn't enough — names change, but the profile link rarely does.",
+   "For a fake website, copy the full address from the browser's address bar and screenshot the page.",
+   "Scammers often delete their IDs quickly — save these right away."
+  ]
+ },
+ {
+  "k": "trx",
+  "t": "Transaction IDs",
+  "s": [
+   "When you send money by bKash, Nagad or Rocket, the SMS contains a transaction ID — screenshot it.",
+   "Also screenshot the details from the app's ‘Transactions’ or ‘Statement’ section.",
+   "Write down: amount, date and time, the number you sent to, and the transaction ID.",
+   "For a bank card, save the relevant line from online banking or your bank statement.",
+   "When you call a helpline, also note the complaint number they give you."
+  ]
+ },
+ {
+  "k": "report",
+  "t": "How to file a complaint",
+  "s": [
+   "Gather all evidence (screenshots, links, transaction IDs); print them if possible.",
+   "Go to the police station and file a General Diary (GD) or written complaint. Take your national ID.",
+   "Clearly write the date, time, how contact happened and how much was lost. You can use this site's ‘Complaint draft’.",
+   "Always get a received copy with the GD or complaint number.",
+   "You can also complain to the Cyber Police Centre or (for women) Police Cyber Support for Women via their helpline or Facebook page.",
+   "For money matters, file separate complaints with the provider and, if needed, Bangladesh Bank."
+  ]
+ },
+ {
+  "k": "rights",
+  "t": "Your rights",
+  "s": [
+   "Anyone can file a General Diary (GD) at a police station — there is no fee.",
+   "In most areas you can now file a GD from home through the police ‘Online GD’ app or website. You register once in the app; for help call 01320001428.",
+   "After filing, you are entitled to the GD number and a received copy — use it to follow progress later.",
+   "If the station doesn't help, call 999 or contact the district Superintendent of Police office.",
+   "For blackmail or harassment complaints you can ask for your identity to be kept confidential; Police Cyber Support for Women maintains confidentiality.",
+   "This is general information — consult a lawyer before any case or legal action."
+  ]
+ }
+]
